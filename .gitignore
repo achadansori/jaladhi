@@ -1,0 +1,24 @@
+# colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# compiled by the scripts
+analysis/build/
+arduino/uji/build/
+video/gazebo/build/
+
+# logs of the FreeCAD scripts
+cad/*.log
+
+# written again by the scripts
+uji/hasil/*.log
+video/.bingkai/
+video/rekaman/
+video/suara.wav
+vision/unggah/
+vision/model/*.onnx
+
+__pycache__/
+.pytest_cache/
+*.FCBak

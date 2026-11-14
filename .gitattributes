@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.FCStd binary
+*.npy binary
+*.npz binary
+*.onnx binary
+*.pt binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
+
+# generated files: not in the language statistics, and folded in diffs
+*.obj linguist-generated
+*.ipynb linguist-generated
+analysis/data/* linguist-vendored
+uji/hasil/*.json linguist-generated
+analysis/hasil.json linguist-generated
+analysis/massa.json linguist-generated
+video/data.json linguist-generated
