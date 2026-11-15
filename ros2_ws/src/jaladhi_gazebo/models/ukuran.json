@@ -1,0 +1,100 @@
+{
+ "perahu": {
+  "label": "Perahu kayu 11,5 m",
+  "lo": [
+   -5.9,
+   -1.714,
+   -0.8
+  ],
+  "hi": [
+   6.02,
+   1.714,
+   3.11
+  ],
+  "triangles": 21718
+ },
+ "jukung": {
+  "label": "Jukung bercadik 6,2 m",
+  "lo": [
+   -3.895,
+   -1.85,
+   -0.219
+  ],
+  "hi": [
+   3.27,
+   1.85,
+   2.597
+  ],
+  "triangles": 6448
+ },
+ "tunda": {
+  "label": "Kapal tunda 22 m",
+  "lo": [
+   -10.912,
+   -3.738,
+   -2.598
+  ],
+  "hi": [
+   11.077,
+   3.738,
+   9.7
+  ],
+  "triangles": 23578
+ },
+ "pelampung_merah": {
+  "label": "Pelampung suar merah",
+  "lo": [
+   -1.189,
+   -1.19,
+   -2.5
+  ],
+  "hi": [
+   1.19,
+   1.19,
+   4.12
+  ],
+  "triangles": 7020
+ },
+ "pelampung_hijau": {
+  "label": "Pelampung suar hijau",
+  "lo": [
+   -1.189,
+   -1.19,
+   -2.5
+  ],
+  "hi": [
+   1.19,
+   1.19,
+   4.2
+  ],
+  "triangles": 6660
+ },
+ "pelampung_tambat": {
+  "label": "Pelampung tambat",
+  "lo": [
+   -0.605,
+   -0.606,
+   -1.4
+  ],
+  "hi": [
+   0.606,
+   0.606,
+   0.836
+  ],
+  "triangles": 3816
+ },
+ "anjungan": {
+  "label": "Anjungan lepas pantai",
+  "lo": [
+   -19.168,
+   -11.727,
+   -8.05
+  ],
+  "hi": [
+   17.642,
+   17.68,
+   25.666
+  ],
+  "triangles": 4088
+ }
+}

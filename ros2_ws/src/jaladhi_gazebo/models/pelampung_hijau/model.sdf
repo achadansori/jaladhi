@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="pelampung_hijau">
+    <static>true</static>
+    <link name="body">
+      <visual name="pelampung_hijau">
+        <geometry><mesh><uri>model://pelampung_hijau/meshes/pelampung_hijau.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

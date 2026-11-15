@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="jukung">
+    <static>true</static>
+    <link name="body">
+      <visual name="jukung">
+        <geometry><mesh><uri>model://jukung/meshes/jukung.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

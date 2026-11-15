@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="pelampung_tambat">
+    <static>true</static>
+    <link name="body">
+      <visual name="pelampung_tambat">
+        <geometry><mesh><uri>model://pelampung_tambat/meshes/pelampung_tambat.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
