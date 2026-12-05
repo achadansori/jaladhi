@@ -1,0 +1,7 @@
+# Latitude and longitude in degrees, speed in m/s (0 = cruise speed). An empty list clears the route.
+float64[] latitude
+float64[] longitude
+float32 speed
+---
+bool success
+string message
