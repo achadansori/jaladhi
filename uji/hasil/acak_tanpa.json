@@ -1,0 +1,10399 @@
+{
+ "ringkas": {
+  "kasus": 400,
+  "tabrakan": 337,
+  "jarak_aman": 0,
+  "sampai_tujuan": 400,
+  "persen_aman": 0.0,
+  "persen_tabrakan": 84.2,
+  "kasus_satu_kapal": 135,
+  "aturan": {
+   "berhadapan": {
+    "kasus": 20,
+    "patuh": 0,
+    "jarak_median": 0.0,
+    "jarak_min": 0.0
+   },
+   "disusul": {
+    "kasus": 7,
+    "patuh": 7,
+    "jarak_median": 0.0,
+    "jarak_min": 0.0
+   },
+   "menyusul": {
+    "kasus": 4,
+    "patuh": 0,
+    "jarak_median": 0.0,
+    "jarak_min": 0.0
+   },
+   "silang kanan": {
+    "kasus": 55,
+    "patuh": 0,
+    "jarak_median": 0.0,
+    "jarak_min": 0.0
+   },
+   "silang kiri": {
+    "kasus": 49,
+    "patuh": 49,
+    "jarak_median": 0.0,
+    "jarak_min": 0.0
+   }
+  }
+ },
+ "kasus": [
+  {
+   "seed": 4000,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 6.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4001,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.2,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 11.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 27.3
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4002,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.7,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.8
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 3.8
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4003,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4004,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4005,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 8.1
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4006,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.2,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4007,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.4,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4008,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4009,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4010,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4011,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4012,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4013,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4014,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 18.3
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4015,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4016,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4017,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.2,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4018,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4019,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 5.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4020,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4021,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 20.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 21.7
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4022,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.1
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 1.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4023,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.4,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 19.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4024,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.2,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 9.1
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4025,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.1,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 19.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 24.0
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4026,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 22.5
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4027,
+   "laut": "selat_ombak",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4028,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4029,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4030,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 18.9
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4031,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4032,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4033,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4034,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4035,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.3,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4036,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 16.3
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 19.5
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4037,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4038,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4039,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.1,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4040,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.2,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4041,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4042,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 16.8
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4043,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 3.5
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4044,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 7.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 26.2
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4045,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4046,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 3.9
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 6.6
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4047,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4048,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4049,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 2.2,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.1
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4050,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 3.2
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4051,
+   "laut": "datar",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4052,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4053,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4054,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 7.3
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4055,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4056,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 13.7
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4057,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 25.0
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4058,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4059,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 4.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4060,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4061,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 22.9
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 22.3
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4062,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 12.4
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4063,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 23.3
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 13.8
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4064,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 25.9
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4065,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 18.7
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4066,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4067,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4068,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4069,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.2,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 15.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4070,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.4,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 2.9
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 7.7
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4071,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.1,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 11.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 6.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4072,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4073,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.2,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4074,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4075,
+   "laut": "datar",
+   "waktu": 142.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 28.2
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 23.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4076,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4077,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 19.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 10.6
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4078,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4079,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4080,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4081,
+   "laut": "selat_tenang",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4082,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 24.3
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 11.2
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4083,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4084,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 4.7
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 1.3
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4085,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4086,
+   "laut": "jawa",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4087,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4088,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4089,
+   "laut": "jawa",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4090,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4091,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.7,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 18.2
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4092,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.9,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 26.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4093,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 21.6
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4094,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.7,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 9.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4095,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4096,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4097,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4098,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.2,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 16.7
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4099,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 6.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4100,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 21.1
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4101,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 17.4
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4102,
+   "laut": "selat_tenang",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 11.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 26.1
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4103,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.1,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4104,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 24.3
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4105,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 20.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4106,
+   "laut": "datar",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4107,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4108,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 21.5
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4109,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4110,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4111,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 17.7
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4112,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4113,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 7.8
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4114,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4115,
+   "laut": "jawa",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.9,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.9,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4116,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 21.9
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4117,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 8.1
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4118,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.9
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4119,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.8
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 23.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4120,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 13.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4121,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 12.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 18.8
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4122,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 9.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4123,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 14.7
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 20.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4124,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 12.4
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 2.2
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4125,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 27.3
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 14.7
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4126,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4127,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 8.9
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 24.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4128,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4129,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 3.3,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 23.8
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4130,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 14.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4131,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4132,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4133,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4134,
+   "laut": "selat_ombak",
+   "waktu": 143.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.2,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4135,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 17.4
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4136,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4137,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 21.9
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4138,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4139,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 2.7,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4140,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4141,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.4,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4142,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4143,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 25.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.8
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4144,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4145,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4146,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4147,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4148,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 15.8
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4149,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4150,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 21.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 10.6
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4151,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 22.4
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 9.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4152,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 28.7
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 4.5
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4153,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4154,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 21.4
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4155,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4156,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 12.2
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4157,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.7
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4158,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.2,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 16.2
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4159,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4160,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4161,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.4,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4162,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 7.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 10.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4163,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4164,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4165,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4166,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.8,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 1.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4167,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 23.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4168,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.7,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4169,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4170,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.3,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4171,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4172,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 7.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 17.4
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4173,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 4.1
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 7.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4174,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4175,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.4,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 17.0
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4176,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 22.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4177,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.2
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 22.6
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4178,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 23.7
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 13.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4179,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 1.3
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4180,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4181,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.1,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.6
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4182,
+   "laut": "jawa",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.1,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4183,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 2.3
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4184,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.7
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 20.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4185,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4186,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4187,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4188,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 5.1
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4189,
+   "laut": "selat_tenang",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4190,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 16.2
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4191,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 16.7
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4192,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.7,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 14.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 19.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4193,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 1.9
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4194,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 10.5
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 1.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4195,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 2.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 24.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4196,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.9,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 20.8
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 16.9
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4197,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.4
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4198,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4199,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4200,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4201,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.1
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4202,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 14.4
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4203,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4204,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4205,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 18.2
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4206,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4207,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4208,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4209,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 17.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4210,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 20.6
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4211,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 18.7
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 10.3
+    }
+   ],
+   "simpang": 0.9,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4212,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 1.4
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4213,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4214,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.1,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 2.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4215,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4216,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4217,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 24.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 2.1
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4218,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 3.1
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4219,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 5.9
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4220,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4221,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4222,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4223,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 3.4,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 8.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4224,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4225,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 21.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4226,
+   "laut": "datar",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4227,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 1.7
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4228,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 23.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4229,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4230,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.7,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4231,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 18.1
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 5.7
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4232,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 2.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4233,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4234,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4235,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 1.6
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4236,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4237,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4238,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 22.6
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4239,
+   "laut": "selat_tenang",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 6.8
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 6.6
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4240,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.9,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4241,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 5.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 12.6
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4242,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 4.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4243,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4244,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 3.5
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4245,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 24.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4246,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 13.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 1.6
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4247,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.6,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 22.3
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 0.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4248,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4249,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 11.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 20.3
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4250,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 1.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 8.8
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4251,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.1,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4252,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 5.7
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4253,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 7.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4254,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.2,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4255,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4256,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 14.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4257,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 4.1
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 24.9
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4258,
+   "laut": "selat_tenang",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4259,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 3.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4260,
+   "laut": "jawa",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 13.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 14.0
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4261,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.4,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4262,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4263,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 2.6,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 9.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4264,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4265,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 26.1
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 7.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4266,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4267,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 15.6
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4268,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.7,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4269,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.6,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 3.0
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4270,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4271,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 17.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 16.2
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4272,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 2.5,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 11.4
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4273,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4274,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4275,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 10.2
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4276,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 19.8
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4277,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 3.9
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4278,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.9,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 14.2
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4279,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 6.1
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4280,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 21.1
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4281,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 3.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 25.4
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4282,
+   "laut": "jawa",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 12.1
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 17.7
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4283,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.3,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4284,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 24.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 23.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4285,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.1,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 10.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 3.1
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4286,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 3.1
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 13.6
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4287,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 2.2
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 20.4
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4288,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 1.3
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 7.3
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4289,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.4,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 6.3
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 5.4
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4290,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.8,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4291,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 14.2
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4292,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4293,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 8.5
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 14.3
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4294,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4295,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 21.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 26.2
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4296,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 20.6
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4297,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4298,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.1,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 17.8
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 20.8
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4299,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4300,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 23.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4301,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4302,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 21.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 8.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4303,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4304,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 6.8
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 11.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4305,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4306,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 18.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 17.5
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4307,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4308,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4309,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4310,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4311,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 23.2
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4312,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4313,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 15.1
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 8.9
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4314,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 16.1
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4315,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 21.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 13.5
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4316,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.6,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4317,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 9.4
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4318,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4319,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 9.4
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4320,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4321,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4322,
+   "laut": "datar",
+   "waktu": 142.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 4.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4323,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 3.2
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4324,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4325,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.3,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 16.0
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 19.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4326,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 11.6
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4327,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 8.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4328,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 14.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4329,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 10.1
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4330,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4331,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 24.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 15.8
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4332,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 1.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 14.4
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4333,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 15.0
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4334,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 23.0
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 10.9
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4335,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.2,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4336,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4337,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 22.5
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4338,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 23.4
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4339,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.3,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4340,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 3.0
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4341,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.5,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4342,
+   "laut": "selat_ombak",
+   "waktu": 144.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.9,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4343,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.5,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 0.0
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.1
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4344,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 20.7
+    },
+    {
+     "nama": "diam2",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 2.7
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4345,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 23.3
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4346,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4347,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 15.0
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4348,
+   "laut": "datar",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 13.7
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 6.9
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4349,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4350,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.9,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4351,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4352,
+   "laut": "selat_tenang",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.8,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4353,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4354,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 1.4
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 18.2
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4355,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 7.8
+    }
+   ],
+   "simpang": 0.8,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4356,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 27.6
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4357,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4358,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4359,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4360,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4361,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 13.8
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4362,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 1.3,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 12.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 26.2
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4363,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.2,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4364,
+   "laut": "selat_ombak",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 22.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 9.0
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4365,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 12.8
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4366,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4367,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4368,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4369,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.6,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 6.2
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4370,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4371,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "menyusul",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4372,
+   "laut": "datar",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4373,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4374,
+   "laut": "selat_tenang",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 4.4
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4375,
+   "laut": "jawa",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 17.5
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 0.6
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4376,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4377,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 12.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4378,
+   "laut": "selat_ombak",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4379,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4380,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 2.6
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 16.2
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4381,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 0.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 16.9
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4382,
+   "laut": "datar",
+   "waktu": 143.1,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.1,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4383,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 18.1
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4384,
+   "laut": "selat_ombak",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.7,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4385,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4386,
+   "laut": "jawa",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 8.7
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 7.2
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4387,
+   "laut": "selat_ombak",
+   "waktu": 143.2,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 11.2
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_hijau",
+     "bergerak": false,
+     "jarak": 17.0
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4388,
+   "laut": "jawa",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 27.5
+    },
+    {
+     "nama": "diam2",
+     "model": "pelampung_tambat",
+     "bergerak": false,
+     "jarak": 22.0
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4389,
+   "laut": "jawa",
+   "waktu": 143.3,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4390,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4391,
+   "laut": "selat_tenang",
+   "waktu": 142.9,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.2,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4392,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "disusul",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4393,
+   "laut": "selat_ombak",
+   "waktu": 143.8,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.1,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.5,
+   "tabrakan": false,
+   "aman": false
+  },
+  {
+   "seed": 4394,
+   "laut": "selat_tenang",
+   "waktu": 143.0,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    }
+   ],
+   "simpang": 0.3,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4395,
+   "laut": "selat_ombak",
+   "waktu": 143.7,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "tunda",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "perahu",
+     "bergerak": false,
+     "jarak": 15.0
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4396,
+   "laut": "selat_ombak",
+   "waktu": 143.6,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "memotong di depan haluan"
+    }
+   ],
+   "simpang": 0.7,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4397,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": null
+    },
+    {
+     "nama": "kapal2",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kiri",
+     "pelanggaran": null
+    },
+    {
+     "nama": "diam1",
+     "model": "pelampung_merah",
+     "bergerak": false,
+     "jarak": 22.7
+    },
+    {
+     "nama": "diam2",
+     "model": "jukung",
+     "bergerak": false,
+     "jarak": 23.7
+    }
+   ],
+   "simpang": 0.4,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4398,
+   "laut": "jawa",
+   "waktu": 143.5,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "perahu",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "silang kanan",
+     "pelanggaran": "tidak memberi ruang"
+    }
+   ],
+   "simpang": 1.0,
+   "tabrakan": true,
+   "aman": false
+  },
+  {
+   "seed": 4399,
+   "laut": "jawa",
+   "waktu": 143.4,
+   "selesai": true,
+   "kapal": [
+    {
+     "nama": "kapal1",
+     "model": "jukung",
+     "bergerak": true,
+     "jarak": 0.0,
+     "aturan": "berhadapan",
+     "pelanggaran": "berpapasan di sisi kanan"
+    }
+   ],
+   "simpang": 0.6,
+   "tabrakan": true,
+   "aman": false
+  }
+ ]
+}
