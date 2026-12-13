@@ -1,0 +1,36 @@
+{
+ "skenario": "berhadapan",
+ "label": "Aturan 14: perahu datang dari depan",
+ "laut": "selat_tenang",
+ "waktu_sim": 167.0,
+ "jarak_lambung": {
+  "perahu": 16.52
+ },
+ "aturan": {
+  "perahu": {
+   "aturan": "berhadapan",
+   "pelanggaran": null
+  }
+ },
+ "galat_waypoint": [
+  0.53
+ ],
+ "simpangan_maks": 20.8,
+ "galat_posisi_rms": 0.034,
+ "galat_sikap_rms_deg": [
+  0.09,
+  0.12,
+  0.65
+ ],
+ "yolo": {
+  "gambar": 2462,
+  "per_detik": 14.7,
+  "ms": 74.2,
+  "horizon_ketemu": 1.0,
+  "koreksi_horizon_px": 0.56
+ },
+ "selesai": true,
+ "catatan": "",
+ "laju_waktu": 0.64,
+ "penghindaran": true
+}
