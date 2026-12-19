@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="turbin">
+    <static>true</static>
+    <link name="l">
+      <visual name="v">
+        <geometry><mesh><uri>model://turbin/meshes/turbin.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
