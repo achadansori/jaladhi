@@ -2,7 +2,7 @@
 
     cad/run_cad.sh jaladhi.py
 
-Writes jaladhi.FCStd, png/*.png and ../analysis/massa.json. Units mm; x forward from midship,
+Writes jaladhi.FCStd, png/*.png and ../analysis/mass.json. Units mm; x forward from midship,
 y port, z up from the keel line. hull_form.py holds the hull lines, components.py the bought parts.
 
 Change the numbers below and run it again, then run export_gazebo.py to renew the simulation. For
@@ -44,12 +44,12 @@ X_LIDAR, Z_LIDAR = X_MAST + 85, 640  # bottom of the RPLIDAR; its laser plane is
 Z_CAM = Z_MAST + 38  # optical axes of the five cameras
 R_CAM = 125          # radius of the ring of lenses; closer and the housings would touch
 # Five cameras of 70.4 degrees see all around (COLREG Rule 5, look-out). With three, vessels from
-# astern stayed unseen: uji/kamera.py
+# astern stayed unseen: evaluation/camera_count.py
 # x, y, yaw in degrees
 CAMERAS = {
     k: (X_MAST + R_CAM * math.cos(math.radians(a)), R_CAM * math.sin(math.radians(a)), a)
     for k, a in (
-        ("front", 0), ("port", 72), ("starboard", -72), ("port_aft", 144), ("starboard_aft", -144)
+        ("front", 0), ("left", 72), ("right", -72), ("rear_left", 144), ("rear_right", -144)
     )
 }
 # x, y, direction of the thrust
@@ -141,9 +141,9 @@ def put(name, label, parts, pl=at(), mass=None, density=None, source=""):
     vol = sum(s.Volume for s in shapes)
     if mass is None:
         mass = vol / 1000 * density
-        source = source or "volume x massa jenis"
-    comp.addProperty("App::PropertyFloat", "Massa_g", "Jaladhi").Massa_g = round(mass, 1)
-    comp.addProperty("App::PropertyString", "Sumber", "Jaladhi").Sumber = source
+        source = source or "volume x density"
+    comp.addProperty("App::PropertyFloat", "Mass_g", "Jaladhi").Mass_g = round(mass, 1)
+    comp.addProperty("App::PropertyString", "Source", "Jaladhi").Source = source
     cg = V()
     solids = [q for s in shapes for q in (s.Solids or [s])]
     vol = sum(q.Volume for q in solids)
@@ -240,16 +240,16 @@ def hulls():
     )
     lx, _, lcy, lcz, ldy, ldz = hf.lines(181)
     stem = [(a * 1000, 0, b * 1000) for a, b in zip(*[q[-34::6] for q in (lx, hf.lines(181)[1])])]
-    for tag, word, s in (("Port", "kiri", 1), ("Starboard", "kanan", -1)):
-        group("Hull" + tag, f"Lambung {word}")
+    for tag, word, s in (("Port", "port", 1), ("Starboard", "starboard", -1)):
+        group("Hull" + tag, f"Hull, {word}")
         pl = at(0, s * HALF, 0)
         body = skin.cut(top)
         put(
             f"Hull{tag}Skin",
-            f"Kulit lambung {word}",
+            f"Hull shell, {word}",
             [
-                ("", f"Kulit balsa dan fiberglass {word}", body, c.HULL),
-                ("Deck", f"Geladak {word}", many(*split), c.DECKC),
+                ("", f"Balsa and fibreglass shell, {word}", body, c.HULL),
+                ("Deck", f"Deck, {word}", many(*split), c.DECKC),
             ],
             pl,
             mass=area * SANDWICH * 1000,
@@ -257,34 +257,34 @@ def hulls():
         )
         put(
             f"Hull{tag}Walls",
-            f"Sekat kedap {word}",
-            [("", f"Sekat {word}", walls, WHITE)],
+            f"Watertight bulkheads, {word}",
+            [("", f"Bulkheads, {word}", walls, WHITE)],
             pl,
             density=0.45,
-            source="triplek balsa (k)",
+            source="balsa plywood (k)",
         )
         put(
             f"Hull{tag}Foam",
-            f"Busa apung {word}",
-            [("", f"Busa PU {word}", foam, (0.95, 0.88, 0.55))],
+            f"Buoyancy foam, {word}",
+            [("", f"PU foam, {word}", foam, (0.95, 0.88, 0.55))],
             pl,
             density=DENSITY["foam"],
         )
         put(
             f"Hull{tag}Bumper",
-            f"Karet haluan {word}",
-            [("", f"Karet EPDM {word}", tube(stem, 20, 60), (0.12, 0.12, 0.12))],
+            f"Bow fender, {word}",
+            [("", f"EPDM rubber, {word}", tube(stem, 20, 60), (0.12, 0.12, 0.12))],
             pl,
             density=DENSITY["rubber"],
         )
         skeg = prism(SKEG, 12, frame((0, 6, 0), X, Z)).cut(outer)
         put(
             f"Hull{tag}Skeg",
-            f"Skeg {word}",
-            [("", f"Skeg {word}", skeg, c.HULL)],
+            f"Skeg, {word}",
+            [("", f"Skeg, {word}", skeg, c.HULL)],
             pl,
             density=0.75,
-            source="triplek laut + fiberglass (k)",
+            source="marine plywood + fibreglass (k)",
         )
         rim = box(x0 - 14, -w - 10, 296, x1 + 14, w + 10, 312).cut(box(x0, -w, 290, x1, w, 320))
         lid = rbox(x0 - 20, -w - 16, 314, x1 + 20, w + 16, 334, 10).cut(
@@ -302,12 +302,12 @@ def hulls():
         )
         put(
             f"Hull{tag}Hatch",
-            f"Palka baterai {word}",
+            f"Battery hatch, {word}",
             [
-                ("Rim", f"Bibir palka {word}", rim, c.HULL),
-                ("Lid", f"Tutup palka {word}", lid, c.HULL),
-                ("Seal", f"Karet palka {word}", seal, RUBBER),
-                ("Latch", f"Kancing palka {word}", latch, STEEL),
+                ("Rim", f"Hatch coaming, {word}", rim, c.HULL),
+                ("Lid", f"Hatch lid, {word}", lid, c.HULL),
+                ("Seal", f"Hatch seal, {word}", seal, RUBBER),
+                ("Latch", f"Hatch latches, {word}", latch, STEEL),
             ],
             pl,
             mass=520,
@@ -336,18 +336,18 @@ def hulls():
             )
         put(
             f"Hull{tag}Name",
-            f"Tulisan {word}",
-            [("", f"JALADHI {word}", many(*letters), WHITE)],
+            f"Lettering, {word}",
+            [("", f"JALADHI, {word}", many(*letters), WHITE)],
             pl,
             mass=8,
-            source="stiker (k)",
+            source="sticker (k)",
         )
 
 
 # Frame
 
 def frame_and_deck():
-    group("Frame", "Rangka aluminium 4040")
+    group("Frame", "Aluminium frame 4040")
 
     def beam(name, label, p, axis, length, caps=(0, 1)):
         ends = [
@@ -356,35 +356,35 @@ def frame_and_deck():
         put(
             name,
             f"{label} 4040 x {length:.0f}",
-            [("", f"Profil {label.lower()}", c.profile(p, axis, length), ALU)] + (
-                [("Caps", "Tutup profil", many(*ends), BLACK)] if ends else []
+            [("", f"Profile, {label.lower()}", c.profile(p, axis, length), ALU)] + (
+                [("Caps", "Profile caps", many(*ends), BLACK)] if ends else []
             ),
             mass=PROFILE * length,
-            source="item 8 40x40 light, 1,74 kg/m",
+            source="item 8 40x40 light, 1.74 kg/m",
         )
 
-    for x, tag, word in ((X_AFT, "Aft", "belakang"), (X_FWD, "Fwd", "depan")):
-        beam(f"Beam{tag}", f"Balok melintang {word}", (x, -HALF - 20, Z_BEAM), Y, 2 * HALF + 40)
+    for x, tag, word in ((X_AFT, "Aft", "aft"), (X_FWD, "Fwd", "forward")):
+        beam(f"Beam{tag}", f"Crossbeam {word}", (x, -HALF - 20, Z_BEAM), Y, 2 * HALF + 40)
         z = hf.section(x / 1000)[2, 1] * 1000
-        for s, side_, ws in ((1, "Port", "kiri"), (-1, "Stbd", "kanan")):
-            known(f"Foot{tag}{side_}", "Pelat kaki", c.foot_plate(), "Foot", at(x, s * HALF, z))
+        for s, side_, ws in ((1, "Port", "port"), (-1, "Stbd", "starboard")):
+            known(f"Foot{tag}{side_}", "Foot plate", c.foot_plate(), "Foot", at(x, s * HALF, z))
             beam(
-                f"Post{tag}{side_}", f"Tiang {word} {ws}", (x, s * HALF, z + 5), Z,
+                f"Post{tag}{side_}", f"Post {word} {ws}", (x, s * HALF, z + 5), Z,
                 Z_BEAM - 20 - z - 5, (),
             )
             for k, turn_ in (("A", 0), ("B", 180)):
                 known(
                     f"Knee{tag}{side_}{k}",
-                    "Siku tiang",
+                    "Post bracket",
                     c.angle_bracket(),
                     "Bracket",
                     App.Placement(
                         V(x + (20 if k == "A" else -20), s * HALF, z + 5), App.Rotation(Z, turn_)
                     ),
                 )
-    for s, tag, word in ((1, "Port", "kiri"), (-1, "Stbd", "kanan")):
+    for s, tag, word in ((1, "Port", "port"), (-1, "Stbd", "starboard")):
         beam(
-            f"Rail{tag}", f"Balok memanjang {word}", (X_AFT + 20, s * 230, Z_BEAM), X,
+            f"Rail{tag}", f"Longitudinal beam {word}", (X_AFT + 20, s * 230, Z_BEAM), X,
             X_FWD - X_AFT - 40, (),
         )
         for x, k, deg in ((X_AFT + 20, "Aft", 0), (X_FWD - 20, "Fwd", 180)):
@@ -392,7 +392,7 @@ def frame_and_deck():
                 V(x, s * 210, Z_BEAM),
                 App.Rotation(V(1 if deg == 0 else -1, 0, 0), V(), V(0, -s, 0), "XZY"),
             )
-            known(f"Corner{k}{tag}", "Siku rangka", c.angle_bracket(), "Bracket", pl)
+            known(f"Corner{k}{tag}", "Frame bracket", c.angle_bracket(), "Bracket", pl)
     plate = rbox(X_AFT - 20, -262, Z_DECK - 3, X_FWD + 20, 262, Z_DECK, 12)
     screws = many(
         *[
@@ -403,48 +403,48 @@ def frame_and_deck():
     )
     put(
         "DeckPlate",
-        "Pelat geladak ACP 3 mm",
-        [("", "Pelat ACP", plate, WHITE), ("Screws", "Baut pelat", screws, STEEL)],
+        "ACP deck plate 3 mm",
+        [("", "ACP plate", plate, WHITE), ("Screws", "Plate screws", screws, STEEL)],
         density=DENSITY["acp"],
     )
     for s, tag in ((1, "Port"), (-1, "Stbd")):
         for x, k in ((X_AFT + 60, "Aft"), (X_FWD - 80, "Fwd")):
             known(
-                f"Handle{tag}{k}", "Gagang angkat", c.grab_handle(), "Handle",
+                f"Handle{tag}{k}", "Lifting handle", c.grab_handle(), "Handle",
                 at(x, s * 230, Z_DECK),
             )
-    beam("Mast", "Tiang sensor", (X_MAST, 0, Z_BEAM - 40), Z, Z_MAST - Z_BEAM + 40, ())
+    beam("Mast", "Sensor mast", (X_MAST, 0, Z_BEAM - 40), Z, Z_MAST - Z_BEAM + 40, ())
     for s, k in ((1, "A"), (-1, "B")):
         pl = App.Placement(
             V(X_FWD + 20, s * 20, Z_BEAM), App.Rotation(V(0, s, 0), V(), V(1, 0, 0), "XZY")
         )
-        known(f"MastKnee{k}", "Siku tiang sensor", c.angle_bracket(), "Bracket", pl)
+        known(f"MastKnee{k}", "Sensor mast bracket", c.angle_bracket(), "Bracket", pl)
 
 
 # Propulsion and power
 
 def propulsion():
-    group("Propulsion", "Propulsi Omni-X")
+    group("Propulsion", "Omni-X propulsion")
     for n, (x, y, deg) in THRUSTERS.items():
         cw = n in (1, 4)
         pl = App.Placement(V(x, y, Z_THRUSTER), App.Rotation(Z, deg))
-        known(f"Thruster{n}", f"T200 nomor {n}", c.t200(cw), "T200", pl)
+        known(f"Thruster{n}", f"T200 number {n}", c.t200(cw), "T200", pl)
         known(
-            f"Strut{n}", f"Dudukan thruster {n}", c.thruster_strut(), "Strut",
+            f"Strut{n}", f"Thruster strut {n}", c.thruster_strut(), "Strut",
             at(x, y, Z_THRUSTER + 50),
         )
-    group("Power", "Baterai dan ESC")
-    for s, tag, word in ((1, "Port", "kiri"), (-1, "Stbd", "kanan")):
+    group("Power", "Batteries and ESCs")
+    for s, tag, word in ((1, "Port", "port"), (-1, "Stbd", "starboard")):
         for k, x in enumerate((-470, -310), 1):
             known(
-                f"Battery{tag}{k}", f"Baterai {word} {k}", c.battery(), "Battery",
+                f"Battery{tag}{k}", f"Battery {word} {k}", c.battery(), "Battery",
                 at(x, s * HALF, 72),
             )
         tray = box(-60, -45, 118, 50, 45, 121)
         put(
             f"Tray{tag}",
-            f"Dudukan ESC {word}",
-            [("", "Pelat ESC", tray, ALU)],
+            f"ESC mount {word}",
+            [("", "ESC plate", tray, ALU)],
             at(-165, s * HALF, 0),
             density=DENSITY["alu"],
         )
@@ -454,17 +454,19 @@ def propulsion():
                 at(-165, s * HALF + y, 121),
             )
         known(
-            f"Psm{tag}", f"Sensor daya {word}", c.power_sense(), "Psm", at(-215, s * HALF - 9, 121)
+            f"Psm{tag}", f"Power sensor {word}", c.power_sense(), "Psm",
+            at(-215, s * HALF - 9, 121),
         )
         known(
-            f"Nmos{tag}", f"Pemutus {word}", c.nmos_cutoff(), "Nmos", at(-214, s * HALF + 28, 122)
+            f"Nmos{tag}", f"NMOS cut-off {word}", c.nmos_cutoff(), "Nmos",
+            at(-214, s * HALF + 28, 122),
         )
 
 
 # Electronics
 
 def electronics():
-    group("Electronics", "Box elektronik")
+    group("Electronics", "Electronics box")
     o = at(X_BOX, 0, Z_DECK + 12)
 
     def inside(x, y, z=17, deg=0):
@@ -479,49 +481,50 @@ def electronics():
     known("Jetson", "Jetson Nano", c.jetson_nano(), "Jetson", inside(80, 42))
     known("Pixhawk", "Pixhawk 2.4.8", c.pixhawk(), "Pixhawk", inside(5, 0, 16))
     known("Mega", "Arduino Mega 2560", c.arduino_mega(), "Mega", inside(80, -124))
-    known("BatteryMain", "Baterai utama", c.battery(), "Battery", inside(-12, -86, 52))
+    known("BatteryMain", "Main battery", c.battery(), "Battery", inside(-12, -86, 52))
     for k in range(4):
         known(
             f"Buck{k + 1}", f"Buck 5 V 5 A {k + 1}", c.buck_5v5a(), "Buck",
             inside(-182, -128 + 30 * k),
         )
         known(
-            f"Nmos{k + 1}", f"Pemutus NMOS {k + 1}", c.nmos_cutoff(), "Nmos",
+            f"Nmos{k + 1}", f"NMOS cut-off {k + 1}", c.nmos_cutoff(), "Nmos",
             inside(-122, -125 + 30 * k),
         )
         known(
-            f"Psm{k + 1}", f"Sensor daya {k + 1}", c.power_sense(), "Psm", inside(-176, 0 + 24 * k)
+            f"Psm{k + 1}", f"Power sensor {k + 1}", c.power_sense(), "Psm",
+            inside(-176, 24 * k),
         )
-    known("Receiver", "Penerima RC", c.fs_ia10b(), "Receiver", inside(-70, 96))
-    known("Radio", "Telemetri", c.sik_radio(), "Radio", inside(-135, 60))
+    known("Receiver", "RC receiver", c.fs_ia10b(), "Receiver", inside(-70, 96))
+    known("Radio", "Telemetry radio", c.sik_radio(), "Radio", inside(-135, 60))
     hub = [
-        ("", "Hub USB 4 port", rbox(0, 0, 0, 88, 32, 12, 3), BLACK),
+        ("", "4-port USB hub", rbox(0, 0, 0, 88, 32, 12, 3), BLACK),
         (
             "Ports",
-            "Port hub",
+            "Hub ports",
             many(*[box(8 + 20 * k, -0.6, 3, 21 + 20 * k, 1, 9) for k in range(4)]),
             ALU,
         ),
     ]
-    known("Hub", "Hub USB", hub, "Hub", inside(-30, 42))
+    known("Hub", "USB hub", hub, "Hub", inside(-30, 42))
 
     def wall(y, z, m=16):
         return App.Placement(V(X_BOX - 200, y, z), App.Rotation(Z, V(-1, 0, 0)))
 
     for k, y in enumerate((-60, -20, 20, 60), 1):
-        known(f"Gland{k}", "Gland M16", c.gland(16, 4), "Gland", wall(y, 515))
+        known(f"Gland{k}", "Cable gland M16", c.gland(16, 4), "Gland", wall(y, 515))
 
     def side_(x, s, z):
         return App.Placement(V(x, s * 150, z), App.Rotation(Z, V(0, s, 0)))
 
     for k, (x, s) in enumerate(((-120, 1), (-170, 1), (-120, -1), (-170, -1)), 1):
-        known(f"Plug{k}", "Konektor SP13", c.sp13(), "Plug", side_(x, s, 520))
+        known(f"Plug{k}", "SP13 connector", c.sp13(), "Plug", side_(x, s, 520))
     for k, (y, what) in enumerate(
-        ((112, "Antena telemetri 433 MHz"), (-112, "Antena WiFi 2,4 GHz")), 1
+        ((112, "Telemetry antenna 433 MHz"), (-112, "WiFi antenna 2.4 GHz")), 1
     ):
         elbow = (
             "Elbow",
-            "Siku SMA",
+            "SMA elbow",
             many(
                 cyl((X_BOX - 200, 0, 560), (-1, 0, 0), 8, 14), cyl((X_BOX - 210, 0, 556), Z, 8, 12)
             ),
@@ -539,7 +542,7 @@ def electronics():
 # Sensors
 
 def sensors():
-    group("Perception", "Kamera, LiDAR, GNSS")
+    group("Perception", "Cameras, LiDAR, GNSS")
     shelf = many(
         box(X_MAST + 20, -30, Z_LIDAR - 5, X_LIDAR + 30, 30, Z_LIDAR),
         prism([(0, 0), (70, 0), (0, -50)], 5, frame((X_MAST + 20, 2.5, Z_LIDAR - 5), X, Z)),
@@ -547,8 +550,8 @@ def sensors():
     )
     put(
         "LidarShelf",
-        "Rak LiDAR",
-        [("", "Rak aluminium 5 mm", shelf, ALU)],
+        "LiDAR shelf",
+        [("", "Aluminium shelf 5 mm", shelf, ALU)],
         density=DENSITY["alu"],
     )
     known("Lidar", "RPLIDAR A2M12", c.rplidar_a2m12(), "Lidar", at(X_LIDAR, 0, Z_LIDAR))
@@ -560,8 +563,8 @@ def sensors():
     )
     put(
         "LidarCap",
-        "Tudung percikan LiDAR",
-        [("", "Tudung ASA", cap, WHITE)],
+        "LiDAR splash cover",
+        [("", "ASA cover", cap, WHITE)],
         density=DENSITY["asa"],
     )
     arms = [box(0, -28, 0, R_CAM - 8, 28, 4) for _ in CAMERAS]
@@ -569,34 +572,25 @@ def sensors():
         arm.Placement = App.Placement(V(X_MAST, 0, Z_MAST), App.Rotation(Z, deg))
     put(
         "CameraPlate",
-        "Pelat kamera",
-        [("", "Pelat aluminium 4 mm", fuse(*arms), ALU)],
+        "Camera plate",
+        [("", "Aluminium plate 4 mm", fuse(*arms), ALU)],
         density=DENSITY["alu"],
     )
     for k, (x, y, deg) in CAMERAS.items():
-        tag = {
-            "front": "Front", "port": "Port", "starboard": "Stbd", "port_aft": "PortAft",
-            "starboard_aft": "StbdAft",
-        }[k]
-        word = {
-            "front": "depan",
-            "port": "kiri",
-            "starboard": "kanan",
-            "port_aft": "buritan kiri",
-            "starboard_aft": "buritan kanan",
-        }[k]
+        word = k.replace("_", " ")
+        tag = word.title().replace(" ", "")
         pl = App.Placement(V(x, y, Z_CAM), App.Rotation(Z, deg))
         known(f"Camera{tag}", f"Logitech C920 {word}", c.c920(), "Camera", pl)
-        known(f"Pod{tag}", f"Rumah kamera {word}", c.camera_pod(), "Pod", pl)
+        known(f"Pod{tag}", f"Camera housing {word}", c.camera_pod(), "Pod", pl)
 
     def pole(tag, label, y, top):
         put(
             f"Pole{tag}",
-            f"Tiang {label}",
+            f"Pole, {label}",
             [
                 (
                     "",
-                    f"Pipa aluminium 25 mm {label}",
+                    f"Aluminium tube 25 mm, {label}",
                     ring((X_POLE, y, 418), Z, 25, 22, top - 418),
                     ALU,
                 )
@@ -607,7 +601,7 @@ def sensors():
             if z:
                 known(
                     f"Clamp{tag}",
-                    f"Klem {label}",
+                    f"Clamp, {label}",
                     c.pole_clamp(25),
                     "Clamp",
                     App.Placement(V(X_POLE, y, Z_BEAM), App.Rotation(Z, -90)),
@@ -615,20 +609,20 @@ def sensors():
 
     pole("Gnss", "GNSS", 0, 1000)
     known("Here3", "GNSS RTK HERE3", c.here3(), "Here3", at(X_POLE, 0, 1000))
-    group("Survey", "Sensor survei")
+    group("Survey", "Survey sensors")
     pole("Wind", "anemometer", 200, 930)
     known(
         "Anemometer", "Anemometer RS-FSJT-N01", c.anemometer(), "Anemometer", at(X_POLE, 200, 930)
     )
-    pole("Vane", "arah angin", -200, 930)
-    known("Vane", "Sensor arah angin RS-FXJT-N01", c.wind_vane(), "Vane", at(X_POLE, -200, 930))
+    pole("Vane", "wind vane", -200, 930)
+    known("Vane", "Wind vane RS-FXJT-N01", c.wind_vane(), "Vane", at(X_POLE, -200, 930))
     known(
         "Sonar",
         "Echosounder Ping2",
         c.ping2() + [
             (
                 "Pad",
-                "Bantalan sonar",
+                "Sonar pad",
                 prism(
                     [(-46, 0), (-26, 20), (26, 20), (46, 0), (26, -20), (-26, -20)],
                     14,
@@ -640,27 +634,27 @@ def sensors():
         "Sonar",
         at(-120, -HALF, -31),
     )
-    group("Signals", "Lampu dan reflektor")
-    for s, tag, word in ((1, "Port", "merah"), (-1, "Stbd", "hijau")):
+    group("Signals", "Lights and radar reflector")
+    for s, tag, word in ((1, "Port", "red"), (-1, "Stbd", "green")):
         known(
             f"Sidelight{tag}",
-            f"Lampu lambung {word}",
+            f"Side light, {word}",
             c.sidelight(s > 0),
             "Light",
             at(X_FWD, s * (HALF - 8), Z_BEAM + 20 + 18),
         )
-    stalk = [("", "Tiang lampu", cyl((X_MAST - 15, 0, Z_MAST + 4), Z, 16, 116), ALU)]
-    put("LightPole", "Tiang lampu 16 mm", stalk, density=DENSITY["alu"])
+    stalk = [("", "Light pole", cyl((X_MAST - 15, 0, Z_MAST + 4), Z, 16, 116), ALU)]
+    put("LightPole", "Light pole 16 mm", stalk, density=DENSITY["alu"])
     known(
         "AllRound",
-        "Lampu putih keliling",
+        "All-round white light",
         c.all_round_light(),
         "Light",
         at(X_MAST - 15, 0, Z_MAST + 120),
     )
     known(
         "Reflector",
-        "Reflektor radar",
+        "Radar reflector",
         c.radar_reflector(),
         "Reflector",
         at(X_MAST - 20 - 28, 0, Z_DECK + 4),
@@ -668,17 +662,17 @@ def sensors():
 
 
 def cables():
-    group("Cables", "Kabel")
+    group("Cables", "Cables")
     k = DENSITY["cable"]
 
     def run(name, label, d, p, r=None):
         return put(name, label, [("", label, tube(p, d, r), BLACK)], density=k)
 
-    for s, tag, word in ((1, "Port", "kiri"), (-1, "Stbd", "kanan")):
+    for s, tag, word in ((1, "Port", "port"), (-1, "Stbd", "starboard")):
         for i, x in enumerate((X_BOX + 100, X_BOX + 50)):
             run(
                 f"Loom{tag}{i}",
-                f"Kabel lambung {word} {i + 1}",
+                f"Hull cable {word} {i + 1}",
                 9,
                 [(x, s * 190, 520), (x, s * 285, 520), (x, s * 322, 440), (x, s * 332, 336)],
                 30,
@@ -686,7 +680,7 @@ def cables():
     for n, (x, y, _) in THRUSTERS.items():
         run(
             f"ThrusterCable{n}",
-            f"Kabel thruster {n}",
+            f"Thruster cable {n}",
             7,
             [(x - 26, y, Z_THRUSTER + 56), (x - 40, y, Z_THRUSTER + 64), (x - 46, y, 12)],
             10,
@@ -694,7 +688,7 @@ def cables():
     for i, y in enumerate((-10, -5, 0, 5, 10)):
         run(
             f"MastLoom{i}",
-            f"Kabel USB tiang {i + 1}",
+            f"Mast USB cable {i + 1}",
             5,
             [
                 (X_BOX + 196, y * 4, 545),
@@ -708,7 +702,7 @@ def cables():
         )
     run(
         "LidarCable",
-        "Kabel LiDAR",
+        "LiDAR cable",
         5,
         [
             (X_LIDAR - 34, -6, Z_LIDAR + 8),
@@ -723,7 +717,7 @@ def cables():
     )
     run(
         "GnssCable",
-        "Kabel HERE3",
+        "HERE3 cable",
         4,
         [
             (X_POLE + 16, 0, 995), (X_POLE + 16, 0, 560), (X_AFT + 90, 20, 515),
@@ -733,7 +727,7 @@ def cables():
     )
     run(
         "WindCable",
-        "Kabel anemometer",
+        "Anemometer cable",
         5,
         [
             (X_POLE + 16, 200, 925), (X_POLE + 16, 200, 500), (X_AFT + 40, 120, 480),
@@ -743,7 +737,7 @@ def cables():
     )
     run(
         "VaneCable",
-        "Kabel arah angin",
+        "Wind vane cable",
         5,
         [
             (X_POLE + 16, -200, 925), (X_POLE + 16, -200, 500), (X_AFT + 40, -120, 480),
@@ -793,7 +787,7 @@ def mass_report():
         sonar=[-0.120, -HALF / 1000, -0.031],
         wind=[X_POLE / 1000, 0.2, 1.022],
     )
-    (HERE.parent / "analysis" / "massa.json").write_text(json.dumps(out, indent=1))
+    (HERE.parent / "analysis" / "mass.json").write_text(json.dumps(out, indent=1))
     log(
         f"mass {m:.2f} kg, centre x {cg[0]:.3f} y {cg[1]:.4f} z {cg[2]:.3f} m, inertia",
         [round(q, 2) for q in i6],
@@ -852,12 +846,12 @@ def pictures():
         return True
 
     shot("jaladhi", (1, -1.05, 0.62), every)
-    shot("jaladhi_belakang", (-1, 0.9, 0.55), every)
-    shot("jaladhi_samping", (0, -1, 0), every, camera="Orthographic")
-    shot("jaladhi_depan", (1, 0, 0), every, camera="Orthographic", size=(1500, 1500))
-    shot("jaladhi_atas", (0, 0, 1), every, up=Y, camera="Orthographic")
+    shot("jaladhi_rear", (-1, 0.9, 0.55), every)
+    shot("jaladhi_side", (0, -1, 0), every, camera="Orthographic")
+    shot("jaladhi_front", (1, 0, 0), every, camera="Orthographic", size=(1500, 1500))
+    shot("jaladhi_top", (0, 0, 1), every, up=Y, camera="Orthographic")
     shot(
-        "sensor",
+        "sensors",
         (1, -0.75, 0.35),
         lambda m: m.group in ("Perception",)
         and "Pole" not in m.component
@@ -866,17 +860,17 @@ def pictures():
         size=(1300, 1700),
     )
     shot(
-        "elektronik",
+        "electronics",
         (0.25, -0.75, 1.3),
         lambda m: m.group == "Electronics" and m.obj.Name != "BoxLid",
     )
     shot(
-        "propulsi",
+        "propulsion",
         (0.8, -1, -0.45),
         lambda m: m.group in ("Propulsion", "HullPort", "HullStarboard") or m.component == "Sonar",
     )
     shot(
-        "dalam_lambung",
+        "inside_hull",
         (0.5, -1, 0.9),
         lambda m: m.group == "Power" or m.component in (
             "HullPortWalls", "HullStarboardWalls", "HullPortFoam", "HullStarboardFoam"

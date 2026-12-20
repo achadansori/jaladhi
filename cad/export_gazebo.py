@@ -1,5 +1,5 @@
 """Writes the OBJ meshes and model.sdf files of the package jaladhi_gazebo from jaladhi.FCStd and
-halangan.FCStd.
+obstacles.FCStd.
 
     cad/run_cad.sh export_gazebo.py
 
@@ -144,11 +144,11 @@ def config(name, text):
 
 def main():
     only = os.environ.get("EXPORT", "")
-    if only != "halangan":
-        mass = json.loads((HERE.parent / "analysis" / "massa.json").read_text())
+    if only != "obstacles":
+        mass = json.loads((HERE.parent / "analysis" / "mass.json").read_text())
         draught = (
-            json.loads((HERE.parent / "analysis" / "hasil.json").read_text())["draught"]
-            if (HERE.parent / "analysis" / "hasil.json").exists()
+            json.loads((HERE.parent / "analysis" / "results.json").read_text())["draught"]
+            if (HERE.parent / "analysis" / "results.json").exists()
             else 0.106
         )
         doc = App.openDocument(str(HERE / "jaladhi.FCStd"))
@@ -160,15 +160,15 @@ def main():
         )
         App.closeDocument(doc.Name)
     if only != "jaladhi":
-        doc = App.openDocument(str(HERE / "halangan.FCStd"))
+        doc = App.openDocument(str(HERE / "obstacles.FCStd"))
         size = {}
         for grp in [o for o in doc.Objects if o.TypeId == "App::Part"]:
             parts = [(world_shape(o, grp.Name), c, a) for o, c, a in visible(doc, grp.Name)]
             tol = (
                 15
-                if grp.Name in ("anjungan", "tunda")
+                if grp.Name in ("platform", "tug")
                 else 6
-                if grp.Name in ("perahu", "jukung")
+                if grp.Name in ("fishing_boat", "jukung")
                 else 2
             )
             soup, lo, hi = write_obj(grp.Name, parts, (0, 0, 0), tol)
@@ -178,7 +178,7 @@ def main():
                 hi=[round(float(q), 3) for q in hi],
                 triangles=len(soup),
             )
-            np.save(OUT / grp.Name / "meshes" / "segitiga.npy", soup.astype(np.float32))
+            np.save(OUT / grp.Name / "meshes" / "triangles.npy", soup.astype(np.float32))
             log(
                 f"{grp.Name}: {len(soup)} triangles, x {lo[0]:.2f}..{hi[0]:.2f}, y "
                 f"{lo[1]:.2f}..{hi[1]:.2f}, z {lo[2]:.2f}..{hi[2]:.2f} m"
@@ -196,7 +196,7 @@ def main():
   </model>
 </sdf>
 """)
-        (OUT / "ukuran.json").write_text(json.dumps(size, indent=1))
+        (OUT / "dimensions.json").write_text(json.dumps(size, indent=1))
     log("done")
 
 

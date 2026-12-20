@@ -1,0 +1,33 @@
+{
+ "scenario": "paper",
+ "label": "Track of the paper, 4 times as large: buoy and boat at rest",
+ "sea": "strait_calm",
+ "sim_time": 79.9,
+ "hull_clearance": {
+  "buoy": 6.44,
+  "fishing_boat": 7.69
+ },
+ "rules": {},
+ "waypoint_error": [
+  14.76,
+  0.5
+ ],
+ "max_cross_track": 19.9,
+ "position_error_rms": 0.029,
+ "attitude_error_rms_deg": [
+  0.1,
+  0.12,
+  0.52
+ ],
+ "yolo": {
+  "pictures": 1055,
+  "per_second": 13.3,
+  "ms": 76.7,
+  "horizon_found": 1.0,
+  "horizon_correction_px": 0.62
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.88,
+ "avoidance": true
+}

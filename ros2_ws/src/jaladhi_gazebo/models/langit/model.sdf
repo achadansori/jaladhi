@@ -1,7 +1,0 @@
-<?xml version="1.0"?>
-<sdf version="1.10">
-  <model name="langit">
-    <static>true</static>
-    <link name="link"><visual name="langit"><geometry><mesh><uri>model://langit/meshes/langit.obj</uri></mesh></geometry></visual></link>
-  </model>
-</sdf>

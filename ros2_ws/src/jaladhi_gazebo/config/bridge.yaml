@@ -1,0 +1,95 @@
+# Topics between Gazebo and ROS 2.
+
+- ros_topic_name: /clock
+  gz_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/camera_front
+  gz_topic_name: /jaladhi/camera_front
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+
+- ros_topic_name: /jaladhi/camera_left
+  gz_topic_name: /jaladhi/camera_left
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+
+- ros_topic_name: /jaladhi/camera_right
+  gz_topic_name: /jaladhi/camera_right
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+
+- ros_topic_name: /jaladhi/camera_rear_left
+  gz_topic_name: /jaladhi/camera_rear_left
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+
+- ros_topic_name: /jaladhi/camera_rear_right
+  gz_topic_name: /jaladhi/camera_rear_right
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+
+- ros_topic_name: /jaladhi/lidar_ideal
+  gz_topic_name: /jaladhi/lidar_ideal
+  ros_type_name: sensor_msgs/msg/LaserScan
+  gz_type_name: gz.msgs.LaserScan
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/imu
+  gz_topic_name: /jaladhi/imu
+  ros_type_name: sensor_msgs/msg/Imu
+  gz_type_name: gz.msgs.IMU
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/power
+  gz_topic_name: /jaladhi/power
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/sonar
+  gz_topic_name: /jaladhi/sonar
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/wind
+  gz_topic_name: /jaladhi/wind
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/truth
+  gz_topic_name: /jaladhi/truth
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/traffic
+  gz_topic_name: /jaladhi/traffic
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /jaladhi/pwm
+  gz_topic_name: /jaladhi/pwm
+  ros_type_name: ros_gz_interfaces/msg/Float32Array
+  gz_type_name: gz.msgs.Float_V
+  direction: ROS_TO_GZ

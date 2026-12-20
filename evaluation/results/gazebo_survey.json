@@ -1,0 +1,54 @@
+{
+ "scenario": "survey",
+ "label": "Survey lines near a platform in busy traffic",
+ "sea": "strait_waves",
+ "sim_time": 382.9,
+ "hull_clearance": {
+  "platform": 46.85,
+  "fishing_boat_1": 19.06,
+  "jukung": 14.29,
+  "fishing_boat_2": 15.0,
+  "tug": 13.29,
+  "mooring_buoy": 13.95,
+  "red_buoy": 10.57
+ },
+ "rules": {
+  "fishing_boat_1": {
+   "rule": "crossing right",
+   "violation": null
+  },
+  "fishing_boat_2": {
+   "rule": "overtaken",
+   "violation": null
+  },
+  "tug": {
+   "rule": "head-on",
+   "violation": null
+  }
+ },
+ "waypoint_error": [
+  0.87,
+  0.08,
+  0.12,
+  0.04,
+  0.54
+ ],
+ "max_cross_track": 15.8,
+ "position_error_rms": 0.034,
+ "attitude_error_rms_deg": [
+  0.15,
+  0.17,
+  1.02
+ ],
+ "yolo": {
+  "pictures": 5673,
+  "per_second": 14.8,
+  "ms": 71.8,
+  "horizon_found": 0.995,
+  "horizon_correction_px": 0.64
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.63,
+ "avoidance": true
+}

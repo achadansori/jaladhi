@@ -1,0 +1,36 @@
+{
+ "scenario": "head_on_no_avoidance",
+ "label": "Rule 14: boat coming from ahead",
+ "sea": "strait_calm",
+ "sim_time": 158.0,
+ "hull_clearance": {
+  "fishing_boat": 0.61
+ },
+ "rules": {
+  "fishing_boat": {
+   "rule": "head-on",
+   "violation": "did not keep clear"
+  }
+ },
+ "waypoint_error": [
+  0.55
+ ],
+ "max_cross_track": 0.2,
+ "position_error_rms": 0.033,
+ "attitude_error_rms_deg": [
+  0.1,
+  0.12,
+  0.76
+ ],
+ "yolo": {
+  "pictures": 2162,
+  "per_second": 13.7,
+  "ms": 73.2,
+  "horizon_found": 0.994,
+  "horizon_correction_px": 0.57
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.9,
+ "avoidance": false
+}

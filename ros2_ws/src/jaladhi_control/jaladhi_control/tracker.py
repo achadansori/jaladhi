@@ -539,7 +539,7 @@ class Tracker:
         want, _, r, _ = self._polar(tr, eye)
         tr.vote(o["kind"], o["score"])
         self._shape(tr, o, want[0], r)
-        self._hit(tr, t, "kamera")
+        self._hit(tr, t, "camera")
 
     def _keep_prior(self, y, p, before):
         """What is known of the speed beforehand is in m/s, but the camera measures speed over
@@ -653,7 +653,7 @@ class Tracker:
             tr.sight = o["azimuth"]
         self._shape(tr, o, z[0], far)
         tr.edge, tr.half = self._join(tr, o, t)[0], cut
-        tr.last["kamera"] = t
+        tr.last["camera"] = t
         self.tracks.append(tr)
         return True
 

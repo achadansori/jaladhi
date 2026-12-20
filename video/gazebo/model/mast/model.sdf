@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="mast">
+    <static>true</static>
+    <link name="l">
+      <visual name="v">
+        <geometry><mesh><uri>model://mast/meshes/mast.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

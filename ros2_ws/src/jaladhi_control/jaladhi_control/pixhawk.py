@@ -110,9 +110,9 @@ class Pixhawk:
 
     def set_mode(self, mode):
         if mode not in ("MANUAL", "GUIDED", "HOLD"):
-            return False, f"mode {mode} tidak dikenal"
+            return False, f"unknown mode {mode}"
         if mode != "MANUAL" and not self.ready:
-            return False, "posisi atau kompas belum siap"
+            return False, "position or compass not ready yet"
         if mode != self.mode:
             self.mode, self.anchor, self.since, self.note = mode, None, None, ""
             self.i_rate = self.i_speed = 0.0
@@ -120,9 +120,9 @@ class Pixhawk:
 
     def arm(self, on, volt=None):
         if on and not self.ready:
-            return False, "posisi atau kompas belum siap"
+            return False, "position or compass not ready yet"
         if on and volt is not None and volt < self.low_battery:
-            return False, f"baterai {volt:.1f} V terlalu rendah"
+            return False, f"battery too low: {volt:.1f} V"
         self.armed = bool(on)
         return True, "arm" if on else "disarm"
 
@@ -173,10 +173,10 @@ class Pixhawk:
         lost = t - max(self.stick_time if manual else self.rc_time, self.since) > 1.0
         if self.mode == "GUIDED" and lost:
             self.set_mode("HOLD")
-            self.note = "perintah dari Jetson berhenti lebih dari 1 s, tahan posisi"
+            self.note = "no command from the Jetson for more than 1 s, holding position"
         if volt is not None and volt < 12.0:
             self.arm(False)
-            self.note = f"baterai {volt:.1f} V di bawah batas, motor mati"
+            self.note = f"battery below the limit: {volt:.1f} V, motors off"
             self.pwm = STOP.copy()
             return self.pwm
         if manual:

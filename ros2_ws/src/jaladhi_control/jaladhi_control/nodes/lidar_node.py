@@ -16,7 +16,7 @@ class Lidar(Node):
     def __init__(self):
         super().__init__("lidar_node")
         self.own = History()
-        self.out = self.create_publisher(LidarObjects, "/lidar/objek", 10)
+        self.out = self.create_publisher(LidarObjects, "/lidar/objects", 10)
         self.create_subscription(
             Odometry,
             "/mavros/local_position/odom",
@@ -32,7 +32,7 @@ class Lidar(Node):
         r = np.asarray(m.ranges)
         angles = m.angle_min + m.angle_increment * np.arange(len(r))
         out = LidarObjects(header=m.header)
-        out.header.frame_id = "lokal"
+        out.header.frame_id = "local"
         out.objects = [
             LidarObject(**q)
             for q in objects(r, angles, (s["roll"], s["pitch"], s["yaw"]), (s["x"], s["y"]))

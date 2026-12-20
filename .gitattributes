@@ -15,7 +15,7 @@
 *.obj linguist-generated
 *.ipynb linguist-generated
 analysis/data/* linguist-vendored
-uji/hasil/*.json linguist-generated
-analysis/hasil.json linguist-generated
-analysis/massa.json linguist-generated
+evaluation/results/*.json linguist-generated
+analysis/results.json linguist-generated
+analysis/mass.json linguist-generated
 video/data.json linguist-generated

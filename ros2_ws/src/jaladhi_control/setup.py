@@ -2,7 +2,7 @@ from glob import glob
 
 from setuptools import find_packages, setup
 
-NODES = ("perangkat", "mavros", "arduino", "lidar", "vision", "navigation", "remote", "web")
+NODES = ("sim_devices", "mavros", "arduino", "lidar", "vision", "navigation", "remote", "web")
 
 setup(
     name="jaladhi_control",

@@ -1,13 +1,13 @@
-"""Obstacles for Jaladhi: wooden ferry boat, outrigger jukung, tug, lantern buoy, mooring buoy and
-wellhead platform.
+"""Obstacles for Jaladhi: wooden fishing boat, outrigger jukung, tug, lantern buoy, mooring buoy
+and wellhead platform.
 
     cad/run_cad.sh vessels.py
 
-Writes halangan.FCStd and png/halangan_*.png. Hull tables in m, everything else in mm. Every vessel
-has its own origin at midship, on the centre line, at the waterline (x forward, y port, z up);
-LAYOUT only spreads them in the FreeCAD file.
+Writes obstacles.FCStd and png/obstacle_*.png. Hull tables in m, everything else in mm. Every
+vessel has its own origin at midship, on the centre line, at the waterline (x forward, y port,
+z up); LAYOUT only spreads them in the FreeCAD file.
 
-Main dimensions of the ferry boat: the typical boat between Gili Ketapang and Probolinggo,
+The fishing boat has the size of the wooden boats between Gili Ketapang and Probolinggo:
 11.53 x 3.12 m, draught 0.75 m, depth 1.40 m (ITS thesis, see README.md). The others are estimates.
 """
 
@@ -46,22 +46,22 @@ CREAM = (0.93, 0.90, 0.78)
 NAVY = (0.06, 0.10, 0.25)
 WINDOW = (0.10, 0.14, 0.17)
 LAYOUT = {
-    "perahu": (0, 0),
+    "fishing_boat": (0, 0),
     "jukung": (0, 5500),
-    "tunda": (0, -9500),
-    "pelampung_merah": (9500, 4500),
-    "pelampung_hijau": (12500, 4500),
-    "pelampung_tambat": (9500, 0),
-    "anjungan": (0, 26000),
+    "tug": (0, -9500),
+    "red_buoy": (9500, 4500),
+    "green_buoy": (12500, 4500),
+    "mooring_buoy": (9500, 0),
+    "platform": (0, 26000),
 }
 LABEL = {
-    "perahu": "Perahu kayu 11,5 m",
-    "jukung": "Jukung bercadik 6,2 m",
-    "tunda": "Kapal tunda 22 m",
-    "pelampung_merah": "Pelampung suar merah",
-    "pelampung_hijau": "Pelampung suar hijau",
-    "pelampung_tambat": "Pelampung tambat",
-    "anjungan": "Anjungan lepas pantai",
+    "fishing_boat": "Wooden fishing boat 11.5 m",
+    "jukung": "Outrigger jukung 6.2 m",
+    "tug": "Tug 22 m",
+    "red_buoy": "Red lantern buoy",
+    "green_buoy": "Green lantern buoy",
+    "mooring_buoy": "Mooring buoy",
+    "platform": "Offshore platform",
 }
 
 
@@ -196,12 +196,12 @@ def person(p, facing=0, shirt=SKY, trousers=NAVY, seated=False, hat=True):
     )
     head = many(cyl((0, 0, h + 540), Z, 110, 90), Part.makeSphere(108, V(0, 0, h + 700)))
     out = [
-        ("Legs", "Celana", many(*legs), trousers),
-        ("Body", "Baju", body, shirt),
-        ("Skin", "Lengan dan kepala", many(arms, head), SKIN_TONE),
+        ("Legs", "Trousers", many(*legs), trousers),
+        ("Body", "Shirt", body, shirt),
+        ("Skin", "Arms and head", many(arms, head), SKIN_TONE),
     ]
     if hat:
-        out.append(("Hat", "Caping", cone((0, 0, h + 740), Z, 470, 30, 150), BAMBOO))
+        out.append(("Hat", "Straw hat", cone((0, 0, h + 740), Z, 470, 30, 150), BAMBOO))
     return [(k, lab, placed(s, pl), col) for k, lab, s, col in out]
 
 
@@ -214,7 +214,7 @@ def merge(prefix, parts):
 
 
 # Vessels
-PERAHU = [  # x      keel    bilge y, z     side y, z      sheer y, z
+FISHING_BOAT = [  # x      keel    bilge y, z     side y, z      sheer y, z
     [-5.70, 0.30, 0.05, 0.42, 0.12, 0.70, 0.20, 1.22],
     [-4.90, -0.45, 0.42, -0.28, 0.76, 0.10, 0.96, 0.95],
     [-3.00, -0.71, 0.86, -0.52, 1.26, -0.03, 1.43, 0.72],
@@ -226,15 +226,15 @@ PERAHU = [  # x      keel    bilge y, z     side y, z      sheer y, z
     [5.72, 0.98, 0.03, 1.08, 0.06, 1.30, 0.09, 1.62]]
 
 
-def perahu():
-    r, inner = longitudinals(PERAHU), loft(longitudinals(PERAHU, 0.07))
+def fishing_boat():
+    r, inner = longitudinals(FISHING_BOAT), loft(longitudinals(FISHING_BOAT, 0.07))
     well = inner.common(box(-4700, -2000, 300, 4300, 2000, 3000))
     low, top = loft(r[:3]), loft(r[2:])
     out = [
-        ("Bottom", "Lambung bawah", low.cut(box(-6000, -2000, -30, 6000, 2000, 2000)), ANTIFOUL),
-        ("Side", "Lambung", low.common(box(-6000, -2000, -30, 6000, 2000, 2000)).cut(well), CREAM),
-        ("Strake", "Papan samping", top.cut(well), TEAL),
-        ("Rails", "Lis lambung", many(rail(r[3], 90, 20), rail(r[2], 60)), YELLOW),
+        ("Bottom", "Lower hull", low.cut(box(-6000, -2000, -30, 6000, 2000, 2000)), ANTIFOUL),
+        ("Side", "Hull", low.common(box(-6000, -2000, -30, 6000, 2000, 2000)).cut(well), CREAM),
+        ("Strake", "Side planks", top.cut(well), TEAL),
+        ("Rails", "Rubbing strakes", many(rail(r[3], 90, 20), rail(r[2], 60)), YELLOW),
     ]
     stem = prism(
         [(5560, 700), (5800, 1500), (6020, 2250), (5900, 2290), (5700, 1750), (5380, 1350)],
@@ -249,7 +249,7 @@ def perahu():
     out.append(
         (
             "Stem",
-            "Linggi",
+            "Stem",
             many(
                 stem,
                 stern,
@@ -267,7 +267,7 @@ def perahu():
         for x in (-3300, -1900, -500, 900, 2200)
         for s in (-1, 1)
     ]
-    out.append(("Posts", "Tiang atap", many(*posts), WHITE))
+    out.append(("Posts", "Roof posts", many(*posts), WHITE))
     arc = [(y, 2300 - 110 * (y / 1550) ** 2) for y in range(-1550, 1551, 310)]
     roof = side(arc + [(y, z - 45) for y, z in arc[::-1]], -3650, 2550)
     trim = many(
@@ -281,7 +281,7 @@ def perahu():
         ],
         *[box(x, -1600, 2050, x + 45, 1600, 2235) for x in (-3700, 2555)],
     )
-    out += [("Roof", "Atap", roof, SKY), ("Trim", "Lis atap", trim, WHITE)]
+    out += [("Roof", "Roof", roof, SKY), ("Trim", "Roof trim", trim, WHITE)]
     house = rbox(-3550, -720, 280, -2450, 720, 2160, 60).cut(
         rbox(-3490, -660, 340, -2510, 660, 2100, 40)
     )
@@ -291,10 +291,10 @@ def perahu():
         box(-3300, -800, 1250, -2700, 800, 1850),
     )
     out += [
-        ("House", "Ruang kemudi", house.cut(holes), CREAM),
+        ("House", "Wheelhouse", house.cut(holes), CREAM),
         (
             "Glass",
-            "Kaca kemudi",
+            "Wheelhouse windows",
             many(box(-2470, -560, 1250, -2462, -60, 1850), box(-2470, 60, 1250, -2462, 560, 1850)),
             WINDOW,
         ),
@@ -302,7 +302,7 @@ def perahu():
     out.append(
         (
             "Benches",
-            "Bangku",
+            "Benches",
             many(
                 *[box(-2300, s * 1080 - 170, 640, 2300, s * 1080 + 170, 690) for s in (-1, 1)],
                 *[
@@ -315,11 +315,11 @@ def perahu():
         )
     )
     fore = prism([(2700, -1120), (2700, 1120), (4200, 640), (4200, -640)], 40, at(0, 0, 700))
-    out.append(("Foredeck", "Geladak depan", fore, WOOD))
+    out.append(("Foredeck", "Foredeck", fore, WOOD))
     out.append(
         (
             "Exhaust",
-            "Knalpot",
+            "Exhaust",
             many(
                 tube([(-3900, -350, 300), (-3900, -350, 2550), (-4150, -350, 2700)], 90, 150),
                 cyl((-3900, -350, 1500), Z, 200, 520),
@@ -330,7 +330,7 @@ def perahu():
     out.append(
         (
             "Tyres",
-            "Ban dapra",
+            "Tyre fenders",
             many(
                 *[
                     tyre((x, s * (np.interp(x, r[3][:, 0], r[3][:, 1]) + 70), 330), (0, 1, 0))
@@ -344,7 +344,7 @@ def perahu():
     out.append(
         (
             "Crates",
-            "Keranjang ikan",
+            "Fish crates",
             many(
                 rbox(1100, -420, 300, 1750, 60, 640, 30),
                 rbox(1150, 120, 300, 1800, 600, 640, 30),
@@ -356,7 +356,7 @@ def perahu():
     out.append(
         (
             "Drums",
-            "Jeriken",
+            "Jerrycans",
             many(
                 *[
                     rbox(-1700 + 330 * i, -230, 300, -1420 + 330 * i, 160, 780, 50)
@@ -369,7 +369,7 @@ def perahu():
     out.append(
         (
             "Net",
-            "Jaring",
+            "Net",
             fuse(
                 *[
                     Part.makeSphere(q, V(*p))
@@ -383,19 +383,21 @@ def perahu():
     )
     pole = cyl((-4700, 0, 900), Z, 45, 2100)
     out += [
-        ("Pole", "Tiang bendera", pole, WHITE),
-        ("FlagRed", "Bendera merah", box(-5450, -4, 2700, -4722, 4, 2950), RED),
-        ("FlagWhite", "Bendera putih", box(-5450, -4, 2450, -4722, 4, 2700), WHITE),
+        ("Pole", "Flagpole", pole, WHITE),
+        ("FlagRed", "Flag, red half", box(-5450, -4, 2700, -4722, 4, 2950), RED),
+        ("FlagWhite", "Flag, white half", box(-5450, -4, 2450, -4722, 4, 2700), WHITE),
     ]
     out.append(
         (
             "Lamp",
-            "Lampu tiang",
+            "Mast light",
             many(cyl((2300, 0, 2280), Z, 40, 700), cyl((2300, 0, 2980), Z, 110, 130)),
             WHITE,
         )
     )
-    out.append(("Name", "Nama perahu", name_on_side("SUMBER REJEKI", r[2], r[3], 50, 230), WHITE))
+    out.append(
+        ("Name", "Name of the boat", name_on_side("SUMBER REJEKI", r[2], r[3], 50, 230), WHITE)
+    )
     out += (
         merge("Helmsman", person((-3000, 0, 340), 0, RED, NAVY))
         + merge("PassengerA", person((-900, 1080, 690), -90, YELLOW, DARK, True, False))
@@ -421,9 +423,9 @@ def jukung():
     well = inner.common(box(-2350, -500, 60, 2250, 500, 2000))
     low, top = loft(r[:2]), loft(r[1:])
     out = [
-        ("Hull", "Lambung", low.cut(well), WHITE),
-        ("Strake", "Papan atas", top.cut(well), SKY),
-        ("Rails", "Lis", rail(r[2], 40, 8), RED),
+        ("Hull", "Hull", low.cut(well), WHITE),
+        ("Strake", "Upper planks", top.cut(well), SKY),
+        ("Rails", "Trim", rail(r[2], 40, 8), RED),
     ]
     horn = prism(
         [(3000, 620), (3130, 1050), (3080, 1500), (3190, 1480), (3270, 1050), (3150, 700)],
@@ -433,7 +435,7 @@ def jukung():
     out.append(
         (
             "Horn",
-            "Haluan",
+            "Bow",
             many(
                 horn,
                 prism(
@@ -464,11 +466,11 @@ def jukung():
         for s in (-1, 1)
     ]
     out += [
-        ("Arms", "Bayungan bambu", many(*arms), BAMBOO),
-        ("Floats", "Cadik bambu", many(*floats), (0.88, 0.76, 0.46)),
+        ("Arms", "Bamboo outrigger arms", many(*arms), BAMBOO),
+        ("Floats", "Bamboo floats", many(*floats), (0.88, 0.76, 0.46)),
         (
             "Ties",
-            "Ikatan",
+            "Lashings",
             many(
                 *[
                     cyl((x + e, s * 1780, 20), X, 142, 90)
@@ -483,7 +485,7 @@ def jukung():
     out.append(
         (
             "Motor",
-            "Motor tempel",
+            "Outboard motor",
             many(
                 rbox(-2520, 150, 520, -2100, 400, 830, 60),
                 cyl((-2500, 275, 640), (-1, 0, -0.42), 60, 1500),
@@ -494,16 +496,16 @@ def jukung():
     out.append(
         (
             "Seat",
-            "Papan duduk",
+            "Thwarts",
             many(box(-1700, -290, 330, -1400, 290, 360), box(300, -290, 340, 600, 290, 370)),
             WOOD,
         )
     )
-    out.append(("Box", "Boks ikan", rbox(-500, -230, 60, 150, 230, 470, 40), ORANGE))
+    out.append(("Box", "Fish box", rbox(-500, -230, 60, 150, 230, 470, 40), ORANGE))
     out.append(
         (
             "Pole",
-            "Joran dan bendera",
+            "Rod and flagpole",
             many(cyl((700, 120, 370), (0.35, 0.5, 1), 28, 2600), cyl((1900, 0, 350), Z, 34, 1900)),
             BAMBOO,
         )
@@ -511,7 +513,7 @@ def jukung():
     out.append(
         (
             "Flag",
-            "Bendera",
+            "Flag",
             prism([(1920, 2230), (1920, 1850), (1450, 2040)], 6, frame((0, 3, 0), X, Z)),
             YELLOW,
         )
@@ -519,7 +521,7 @@ def jukung():
     return out + merge("Fisher", person((-1600, 0, 360), 0, RED, NAVY, True))
 
 
-TUNDA = [  # x      keel    bilge y, z     chine y, z     sheer y, z
+TUG = [  # x      keel    bilge y, z     chine y, z     sheer y, z
     [-10.90, -0.60, 1.60, -0.45, 2.60, 0.20, 2.95, 1.55],
     [-9.00, -1.80, 2.10, -1.35, 3.05, -0.25, 3.35, 1.50],
     [-5.00, -2.55, 2.50, -2.05, 3.35, -0.60, 3.50, 1.45],
@@ -530,22 +532,22 @@ TUNDA = [  # x      keel    bilge y, z     chine y, z     sheer y, z
     [10.95, 1.20, 0.08, 1.40, 0.35, 2.10, 0.65, 3.42]]
 
 
-def tunda():
-    r, inner = longitudinals(TUNDA), loft(longitudinals(TUNDA, 0.10))
+def tug():
+    r, inner = longitudinals(TUG), loft(longitudinals(TUG, 0.10))
     deck = inner.common(
         box(-10600, -4000, 700, 3500, 4000, 9000).fuse(box(3500, -4000, 1500, 10600, 4000, 9000))
     )
     hull = loft(r[:3]).fuse(loft(r[2:])).removeSplitter()
     water = box(-12000, -5000, 60, 12000, 5000, 9000)
     out = [
-        ("Bottom", "Lambung bawah", hull.cut(water), ANTIFOUL),
-        ("Hull", "Lambung", hull.common(water).cut(deck), (0.07, 0.08, 0.10)),
-        ("Rails", "Lis lambung", rail(r[3], 140, 0, 40), RUBBER),
+        ("Bottom", "Lower hull", hull.cut(water), ANTIFOUL),
+        ("Hull", "Hull", hull.common(water).cut(deck), (0.07, 0.08, 0.10)),
+        ("Rails", "Rubbing strakes", rail(r[3], 140, 0, 40), RUBBER),
     ]
     out.append(
         (
             "Deck",
-            "Geladak",
+            "Deck",
             many(
                 prism(
                     [
@@ -594,13 +596,13 @@ def tunda():
         ],
     )
     out += [
-        ("House", "Rumah geladak", house, WHITE),
-        ("Bridge", "Anjungan kemudi", bridge, WHITE),
-        ("Windows", "Kaca", many(band, ports), WINDOW),
-        ("Frames", "Rangka kaca", posts, WHITE),
+        ("House", "Deckhouse", house, WHITE),
+        ("Bridge", "Bridge", bridge, WHITE),
+        ("Windows", "Windows", many(band, ports), WINDOW),
+        ("Frames", "Window frames", posts, WHITE),
         (
             "Doors",
-            "Pintu",
+            "Doors",
             many(*[rbox(-3225, y - 380, 760, -3195, y + 380, 2600, 60, X) for y in (-1100, 1100)]),
             GREY,
         ),
@@ -608,7 +610,7 @@ def tunda():
     out.append(
         (
             "Roof",
-            "Atap kemudi",
+            "Bridge roof",
             many(
                 rbox(-500, -2050, 6000, 4300, 2050, 6120, 250),
                 rbox(-3300, -2400, 3700, 4700, 2400, 3800, 250),
@@ -619,7 +621,7 @@ def tunda():
     out.append(
         (
             "Funnels",
-            "Cerobong",
+            "Funnels",
             many(
                 *[
                     rbox(-2600, s * 1500 - 420, 3800, -1500, s * 1500 + 420, 6200, 180)
@@ -632,7 +634,7 @@ def tunda():
     out.append(
         (
             "Tops",
-            "Ujung cerobong",
+            "Funnel tops",
             many(
                 *[
                     rbox(-2620, s * 1500 - 440, 5700, -1480, s * 1500 + 440, 6230, 180)
@@ -651,7 +653,7 @@ def tunda():
         cyl((900, 0, 7000), Z, 260, 300),
         *[cyl((700, y, 9250), Z, 130, 180) for y in (-650, 0, 650)],
     )
-    out.append(("Mast", "Tiang dan radar", mast, WHITE))
+    out.append(("Mast", "Mast and radar", mast, WHITE))
     winch = many(
         cyl((-5900, -1100, 1350), Y, 900, 2200),
         *[cyl((-5900, y, 1350), Y, 1500, 90) for y in (-1190, 1100)],
@@ -660,12 +662,12 @@ def tunda():
         cyl((-8400, 500, 720), Z, 300, 1000),
         cyl((-8400, -800, 1450), Y, 220, 1600),
     )
-    out.append(("Winch", "Derek tarik", winch, YELLOW))
+    out.append(("Winch", "Towing winch", winch, YELLOW))
     xs = (-9200, -7300, -5400, -3500, -1600, 300, 2200, 4100)
     out.append(
         (
             "Tyres",
-            "Ban dapra",
+            "Tyre fenders",
             many(
                 *[
                     tyre(
@@ -688,7 +690,7 @@ def tunda():
     out.append(
         (
             "Bow",
-            "Bantalan haluan",
+            "Bow fender",
             many(
                 *[
                     tyre((10650 + 180 * k, y, 2350 + 420 * k), (1, 0, 0.35), 900, 300)
@@ -703,11 +705,11 @@ def tunda():
         [cyl((x, s * 2250, 3800), Z, 50, 950) for x in range(-3100, 0, 700) for s in (-1, 1)]
         + [cyl((-3100, s * 2250, z), X, 45, 2800) for z in (4270, 4750) for s in (-1, 1)]
     )
-    out.append(("Railing", "Pagar", many(*railing), WHITE))
+    out.append(("Railing", "Railing", many(*railing), WHITE))
     out.append(
         (
             "Rafts",
-            "Rakit penolong",
+            "Life rafts",
             many(*[cyl((-1000, s * 1500 - 250, 4100), Y, 560, 500) for s in (-1, 1)]),
             WHITE,
         )
@@ -715,7 +717,7 @@ def tunda():
     out.append(
         (
             "Name",
-            "Nama kapal",
+            "Name of the tug",
             name_on_side("TB PATRA", r[2], r[3], 4950, 560, 0.62, stand=12),
             WHITE,
         )
@@ -763,14 +765,14 @@ def lantern_buoy(colour, can):
         for a in (0, math.pi / 2, math.pi, 1.5 * math.pi)
     ]
     return [
-        ("Float", "Badan pelampung", float_, colour),
-        ("Fender", "Karet keliling", Part.makeTorus(1100, 90, V(0, 0, 330), Z), RUBBER),
-        ("Legs", "Rangka menara", many(*legs, cyl((0, 0, 3000), Z, 760, 60)), colour),
-        ("Marks", "Papan siang", many(*marks), colour),
-        ("Top", "Tanda puncak", top, colour),
+        ("Float", "Buoy body", float_, colour),
+        ("Fender", "Rubber ring", Part.makeTorus(1100, 90, V(0, 0, 330), Z), RUBBER),
+        ("Legs", "Tower frame", many(*legs, cyl((0, 0, 3000), Z, 760, 60)), colour),
+        ("Marks", "Daymarks", many(*marks), colour),
+        ("Top", "Topmark", top, colour),
         (
             "Pole",
-            "Tiang puncak",
+            "Topmark pole",
             many(
                 cyl((0, 0, 3300), Z, 70, 300),
                 *[cyl((160 * k, 0, 3060), Z, 40, 520) for k in (-1, 1)],
@@ -779,20 +781,20 @@ def lantern_buoy(colour, can):
         ),
         (
             "Lamp",
-            "Lampu suar",
+            "Lantern",
             many(cyl((0, 0, 3060), Z, 230, 90), cyl((0, 0, 3150), Z, 190, 190)),
             (0.95, 0.97, 0.98),
         ),
-        ("Solar", "Panel surya", many(*solar), NAVY),
+        ("Solar", "Solar panels", many(*solar), NAVY),
         (
             "Tail",
-            "Pemberat",
+            "Ballast tail",
             many(cyl((0, 0, -2200), Z, 320, 1500), cyl((0, 0, -2500), Z, 900, 300)),
             DARK,
         ),
         (
             "Number",
-            "Nomor",
+            "Number",
             many(
                 *[
                     text(
@@ -818,15 +820,15 @@ def mooring_buoy():
         140, [e for e in body.Edges if e.Length > 1000 and len(e.Vertexes) == 1]
     )
     return [
-        ("Body", "Badan pelampung", body, (0.98, 0.33, 0.02)),
-        ("Band", "Pita putih", ring((0, 0, 260), Z, 1212, 1190, 130), WHITE),
+        ("Body", "Buoy body", body, (0.98, 0.33, 0.02)),
+        ("Band", "White band", ring((0, 0, 260), Z, 1212, 1190, 130), WHITE),
         (
             "Eye",
-            "Mata tambat",
+            "Mooring eye",
             many(Part.makeTorus(110, 26, V(0, 0, 700), Y), cyl((0, 0, 575), Z, 220, 40)),
             STEEL,
         ),
-        ("Chain", "Rantai", cyl((0, 0, -1400), Z, 60, 1000), DARK),
+        ("Chain", "Chain", cyl((0, 0, -1400), Z, 60, 1000), DARK),
     ]
 
 
@@ -895,15 +897,15 @@ def platform():
         tube([(-8800, 6500, 14900), (-19000, 17500, 25500)], 260),
     ]
     return [
-        ("Legs", "Kaki jaket", many(*legs, *brace), YELLOW),
-        ("Decks", "Geladak", many(*decks, *posts), GREY),
-        ("Rails", "Pagar", many(*rails), YELLOW),
-        ("Landing", "Dermaga perahu", many(*landing), DARK),
-        ("Wells", "Kepala sumur", many(*wells), GREEN),
-        ("House", "Ruang kendali", rbox(-7500, 1500, 14950, 500, 7500, 18300, 300), WHITE),
+        ("Legs", "Jacket legs", many(*legs, *brace), YELLOW),
+        ("Decks", "Deck", many(*decks, *posts), GREY),
+        ("Rails", "Railing", many(*rails), YELLOW),
+        ("Landing", "Boat landing", many(*landing), DARK),
+        ("Wells", "Wellheads", many(*wells), GREEN),
+        ("House", "Control room", rbox(-7500, 1500, 14950, 500, 7500, 18300, 300), WHITE),
         (
             "Windows",
-            "Jendela",
+            "Windows",
             many(
                 *[
                     box(-6600 + 2200 * k, 1470, 16400, -5400 + 2200 * k, 1510, 17400)
@@ -912,11 +914,11 @@ def platform():
             ),
             WINDOW,
         ),
-        ("Crane", "Derek", many(*crane), ORANGE),
-        ("Flare", "Cerobong suar", many(*flare), STEEL),
+        ("Crane", "Crane", many(*crane), ORANGE),
+        ("Flare", "Flare stack", many(*flare), STEEL),
         (
             "Tanks",
-            "Tangki",
+            "Tanks",
             many(cyl((4500, 1500, 16100), X, 2000, 3800), cyl((4500, 4300, 16100), X, 2000, 3800)),
             WHITE,
         ),
@@ -924,13 +926,13 @@ def platform():
 
 
 VESSELS = {
-    "perahu": perahu,
+    "fishing_boat": fishing_boat,
     "jukung": jukung,
-    "tunda": tunda,
-    "pelampung_merah": lambda: lantern_buoy((0.80, 0.04, 0.05), True),
-    "pelampung_hijau": lambda: lantern_buoy((0.02, 0.45, 0.17), False),
-    "pelampung_tambat": mooring_buoy,
-    "anjungan": platform,
+    "tug": tug,
+    "red_buoy": lambda: lantern_buoy((0.80, 0.04, 0.05), True),
+    "green_buoy": lambda: lantern_buoy((0.02, 0.45, 0.17), False),
+    "mooring_buoy": mooring_buoy,
+    "platform": platform,
 }
 
 
@@ -947,7 +949,7 @@ def pictures(doc, made):
         x = Z.cross(z).normalize()
         view.setCameraOrientation(App.Rotation(x, z.cross(x), z, "ZXY").Q)
         view.fitAll()
-        path = str(HERE / "png" / f"halangan_{name}.png")
+        path = str(HERE / "png" / f"obstacle_{name}.png")
         view.saveImage(path, 1500, 1100, "White")
         im = Image.open(path).convert("RGB")
         x0, y0, x1, y1 = ImageChops.difference(im, Image.new("RGB", im.size, "white")).getbbox()
@@ -961,7 +963,7 @@ def pictures(doc, made):
 
 def main():
     App.ParamGet("User parameter:BaseApp/Preferences/View").SetBool("ShowNaviCube", False)
-    doc, made = App.newDocument("halangan"), collections.defaultdict(list)
+    doc, made = App.newDocument("obstacles"), collections.defaultdict(list)
     doc.License, doc.LicenseURL = "MIT", "https://opensource.org/license/mit"
     for name, build in VESSELS.items():
         grp = doc.addObject("App::Part", name)
@@ -989,7 +991,7 @@ def main():
         pictures(doc, made)
     Gui.getDocument(doc.Name).activeView().viewIsometric()
     Gui.getDocument(doc.Name).activeView().fitAll()
-    doc.saveAs(str(HERE / "halangan.FCStd"))
+    doc.saveAs(str(HERE / "obstacles.FCStd"))
     log("saved")
 
 

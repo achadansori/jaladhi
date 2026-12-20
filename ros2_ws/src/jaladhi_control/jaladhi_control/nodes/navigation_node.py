@@ -37,14 +37,14 @@ class Navigation(Node):
         self.own, self.state = History(), State()
         pub, sub = self.create_publisher, self.create_subscription
         self.steer = pub(OverrideRC, "/mavros/rc/override", 10)
-        self.status = pub(NavigationStatus, "/navigasi/status", 10)
-        self.tracks = pub(Tracks, "/navigasi/jejak", 10)
+        self.status = pub(NavigationStatus, "/navigation/status", 10)
+        self.tracks = pub(Tracks, "/navigation/tracks", 10)
         sub(Odometry, "/mavros/local_position/odom", self.on_odom, 20)
         sub(State, "/mavros/state", lambda m: setattr(self, "state", m), 10)
-        sub(VisionObjects, "/vision/objek", self.on_vision, 10)
-        sub(LidarObjects, "/lidar/objek", self.on_lidar, 10)
-        self.create_service(SendWaypoints, "/navigasi/kirim_waypoint", self.on_waypoints)
-        self.create_service(SetBool, "/navigasi/penghindaran", self.on_switch)
+        sub(VisionObjects, "/vision/objects", self.on_vision, 10)
+        sub(LidarObjects, "/lidar/objects", self.on_lidar, 10)
+        self.create_service(SendWaypoints, "/navigation/send_waypoints", self.on_waypoints)
+        self.create_service(SetBool, "/navigation/avoidance", self.on_switch)
         self.create_timer(0.1, self.step)
         self.count, self.was_active, self.said = 0, False, ""
 
@@ -100,27 +100,27 @@ class Navigation(Node):
 
     def on_waypoints(self, q, r):
         if len(q.latitude) != len(q.longitude):
-            r.success, r.message = False, "jumlah lintang dan bujur berbeda"
+            r.success, r.message = False, "different number of latitudes and longitudes"
             return r
         points = [to_local(a, b) for a, b in zip(q.latitude, q.longitude)]
         if any(not math.isfinite(v) or abs(v) > 50000 for p in points for v in p):
-            r.success, r.message = False, "titik di luar daerah kerja"
+            r.success, r.message = False, "point outside the working area"
             return r
         ok = self.nav.send(points, float(np.clip(q.speed, 0.0, 2.0)))
         r.success = ok or not points
         r.message = (
-            f"{len(points)} titik diterima"
+            f"waypoints accepted: {len(points)}"
             if ok
-            else "rute dihapus"
+            else "route deleted"
             if not points
-            else "posisi belum siap"
+            else "position not ready yet"
         )
         self.get_logger().info(r.message)
         return r
 
     def on_switch(self, q, r):
         self.nav.enabled = q.data
-        r.success, r.message = True, "penghindaran aktif" if q.data else "penghindaran mati"
+        r.success, r.message = True, "avoidance on" if q.data else "avoidance off"
         self.get_logger().warning(r.message)
         return r
 
@@ -153,7 +153,7 @@ class Navigation(Node):
             active=n.active, situation=n.situation, offset=float(n.offset),
             throttle=float(n.throttle), cost=float(n.cost),
         )
-        m.header.stamp, m.header.frame_id = stamp, "lokal"
+        m.header.stamp, m.header.frame_id = stamp, "local"
         route = n.route
         m.waypoints = max(len(route.points) - 1, 0)
         m.waypoint = min(route.leg + 1, m.waypoints)

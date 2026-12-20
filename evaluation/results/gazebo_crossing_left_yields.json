@@ -1,0 +1,36 @@
+{
+ "scenario": "crossing_left_yields",
+ "label": "Rule 17: boat from the left gives way",
+ "sea": "strait_calm",
+ "sim_time": 138.0,
+ "hull_clearance": {
+  "fishing_boat": 21.01
+ },
+ "rules": {
+  "fishing_boat": {
+   "rule": "crossing left",
+   "violation": null
+  }
+ },
+ "waypoint_error": [
+  0.54
+ ],
+ "max_cross_track": 0.2,
+ "position_error_rms": 0.036,
+ "attitude_error_rms_deg": [
+  0.08,
+  0.12,
+  1.38
+ ],
+ "yolo": {
+  "pictures": 1865,
+  "per_second": 13.5,
+  "ms": 73.7,
+  "horizon_found": 1.0,
+  "horizon_correction_px": 0.52
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.9,
+ "avoidance": true
+}

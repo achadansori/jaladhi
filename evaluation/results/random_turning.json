@@ -1,0 +1,3414 @@
+{
+ "summary": {
+  "cases": 200,
+  "collisions": 1,
+  "safe": 197,
+  "finished": 200,
+  "safe_percent": 98.5,
+  "collision_percent": 0.5,
+  "single_vessel_cases": 200,
+  "rules": {}
+ },
+ "cases": [
+  {
+   "seed": 4000,
+   "sea": "java",
+   "time": 158.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 7.4
+    }
+   ],
+   "deviation": 21.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4001,
+   "sea": "flat",
+   "time": 150.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 15.5
+    }
+   ],
+   "deviation": 19.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4002,
+   "sea": "flat",
+   "time": 158.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 13.7
+    }
+   ],
+   "deviation": 3.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4003,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 73.4
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4004,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 45.3
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4005,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 33.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4006,
+   "sea": "flat",
+   "time": 159.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 15.4
+    }
+   ],
+   "deviation": 20.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4007,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 39.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4008,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 21.9
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4009,
+   "sea": "flat",
+   "time": 156.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 8.4
+    }
+   ],
+   "deviation": 20.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4010,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 46.1
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4011,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 33.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4012,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 120.7
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4013,
+   "sea": "strait_calm",
+   "time": 149.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 36.7
+    }
+   ],
+   "deviation": 14.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4014,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 15.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4015,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 61.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4016,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 28.6
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4017,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 20.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4018,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 64.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4019,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 100.7
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4020,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 41.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4021,
+   "sea": "java",
+   "time": 151.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 20.6
+    }
+   ],
+   "deviation": 16.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4022,
+   "sea": "java",
+   "time": 145.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 106.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4023,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 21.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4024,
+   "sea": "strait_waves",
+   "time": 184.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 6.7
+    }
+   ],
+   "deviation": 22.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4025,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 67.5
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4026,
+   "sea": "java",
+   "time": 172.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 11.8
+    }
+   ],
+   "deviation": 21.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4027,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 66.9
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4028,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 54.6
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4029,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 173.5
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4030,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 25.1
+    }
+   ],
+   "deviation": 1.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4031,
+   "sea": "strait_waves",
+   "time": 145.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 72.1
+    }
+   ],
+   "deviation": 4.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4032,
+   "sea": "strait_waves",
+   "time": 159.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 18.7
+    }
+   ],
+   "deviation": 5.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4033,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 101.4
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4034,
+   "sea": "strait_waves",
+   "time": 146.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 71.5
+    }
+   ],
+   "deviation": 6.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4035,
+   "sea": "strait_waves",
+   "time": 155.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 28.9
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4036,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 25.8
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4037,
+   "sea": "strait_calm",
+   "time": 148.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 68.8
+    }
+   ],
+   "deviation": 5.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4038,
+   "sea": "strait_waves",
+   "time": 162.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 13.6
+    }
+   ],
+   "deviation": 5.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4039,
+   "sea": "flat",
+   "time": 147.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 19.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4040,
+   "sea": "flat",
+   "time": 149.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 26.8
+    }
+   ],
+   "deviation": 12.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4041,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 89.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4042,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 26.8
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4043,
+   "sea": "strait_calm",
+   "time": 167.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 11.4
+    }
+   ],
+   "deviation": 7.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4044,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 68.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4045,
+   "sea": "java",
+   "time": 145.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 23.6
+    }
+   ],
+   "deviation": 4.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4046,
+   "sea": "java",
+   "time": 148.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 109.0
+    }
+   ],
+   "deviation": 10.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4047,
+   "sea": "flat",
+   "time": 148.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 3.8
+    }
+   ],
+   "deviation": 12.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4048,
+   "sea": "strait_waves",
+   "time": 156.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 17.8
+    }
+   ],
+   "deviation": 16.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4049,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 52.0
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4050,
+   "sea": "java",
+   "time": 144.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 13.5
+    }
+   ],
+   "deviation": 4.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4051,
+   "sea": "strait_calm",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 67.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4052,
+   "sea": "strait_waves",
+   "time": 157.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 9.5
+    }
+   ],
+   "deviation": 17.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4053,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 119.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4054,
+   "sea": "flat",
+   "time": 156.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 8.9
+    }
+   ],
+   "deviation": 24.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4055,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 50.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4056,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 65.9
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4057,
+   "sea": "strait_waves",
+   "time": 164.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 15.3
+    }
+   ],
+   "deviation": 18.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4058,
+   "sea": "strait_calm",
+   "time": 151.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 44.4
+    }
+   ],
+   "deviation": 14.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4059,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 147.4
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4060,
+   "sea": "strait_calm",
+   "time": 176.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 15.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4061,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 54.1
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4062,
+   "sea": "java",
+   "time": 150.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 35.0
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4063,
+   "sea": "strait_waves",
+   "time": 147.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 16.0
+    }
+   ],
+   "deviation": 9.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4064,
+   "sea": "java",
+   "time": 146.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 20.6
+    }
+   ],
+   "deviation": 8.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4065,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 73.0
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4066,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 65.7
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4067,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 49.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4068,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 35.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4069,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 49.0
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4070,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 81.8
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4071,
+   "sea": "strait_waves",
+   "time": 159.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 13.9
+    }
+   ],
+   "deviation": 13.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4072,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 31.5
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4073,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 38.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4074,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 51.4
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4075,
+   "sea": "strait_calm",
+   "time": 146.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 65.8
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4076,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 18.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4077,
+   "sea": "flat",
+   "time": 173.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 10.5
+    }
+   ],
+   "deviation": 6.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4078,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 40.7
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4079,
+   "sea": "flat",
+   "time": 145.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 130.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4080,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 52.0
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4081,
+   "sea": "java",
+   "time": 146.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 71.7
+    }
+   ],
+   "deviation": 7.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4082,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 38.3
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4083,
+   "sea": "java",
+   "time": 153.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 8.9
+    }
+   ],
+   "deviation": 19.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4084,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 70.3
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4085,
+   "sea": "strait_waves",
+   "time": 176.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 15.8
+    }
+   ],
+   "deviation": 16.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4086,
+   "sea": "java",
+   "time": 156.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 30.9
+    }
+   ],
+   "deviation": 19.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4087,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 51.2
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4088,
+   "sea": "java",
+   "time": 149.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 40.7
+    }
+   ],
+   "deviation": 12.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4089,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 36.5
+    }
+   ],
+   "deviation": 1.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4090,
+   "sea": "flat",
+   "time": 152.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 15.2
+    }
+   ],
+   "deviation": 17.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4091,
+   "sea": "strait_calm",
+   "time": 147.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 4.8
+    }
+   ],
+   "deviation": 11.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4092,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 52.1
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4093,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 98.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4094,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 38.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4095,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 126.5
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4096,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 22.9
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4097,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 87.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4098,
+   "sea": "flat",
+   "time": 145.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 16.7
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4099,
+   "sea": "java",
+   "time": 146.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 23.0
+    }
+   ],
+   "deviation": 7.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4100,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 84.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4101,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 78.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4102,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 13.4
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4103,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 63.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4104,
+   "sea": "strait_calm",
+   "time": 227.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 13.2
+    }
+   ],
+   "deviation": 48.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4105,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 48.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4106,
+   "sea": "strait_calm",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 24.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4107,
+   "sea": "java",
+   "time": 158.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 14.8
+    }
+   ],
+   "deviation": 31.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4108,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 35.9
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4109,
+   "sea": "java",
+   "time": 147.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 26.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4110,
+   "sea": "strait_waves",
+   "time": 156.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 14.2
+    }
+   ],
+   "deviation": 28.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4111,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 154.9
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4112,
+   "sea": "java",
+   "time": 165.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 20.7
+    }
+   ],
+   "deviation": 16.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4113,
+   "sea": "flat",
+   "time": 152.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 14.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4114,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 46.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4115,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 71.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4116,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 31.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4117,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 20.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4118,
+   "sea": "strait_calm",
+   "time": 156.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 9.6
+    }
+   ],
+   "deviation": 25.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4119,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 35.4
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4120,
+   "sea": "java",
+   "time": 162.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 11.3
+    }
+   ],
+   "deviation": 39.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4121,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 8.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4122,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 130.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4123,
+   "sea": "strait_waves",
+   "time": 153.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 14.3
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4124,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 52.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4125,
+   "sea": "strait_calm",
+   "time": 201.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 7.2
+    }
+   ],
+   "deviation": 57.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4126,
+   "sea": "strait_waves",
+   "time": 154.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 15.8
+    }
+   ],
+   "deviation": 18.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4127,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 23.2
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4128,
+   "sea": "flat",
+   "time": 158.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 17.5
+    }
+   ],
+   "deviation": 25.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4129,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 32.9
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4130,
+   "sea": "java",
+   "time": 154.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 23.0
+    }
+   ],
+   "deviation": 19.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4131,
+   "sea": "strait_waves",
+   "time": 146.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 81.3
+    }
+   ],
+   "deviation": 3.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4132,
+   "sea": "flat",
+   "time": 148.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 25.3
+    }
+   ],
+   "deviation": 13.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4133,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 123.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4134,
+   "sea": "flat",
+   "time": 160.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 11.9
+    }
+   ],
+   "deviation": 36.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4135,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 100.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4136,
+   "sea": "strait_waves",
+   "time": 155.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 44.2
+    }
+   ],
+   "deviation": 1.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4137,
+   "sea": "strait_waves",
+   "time": 149.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 33.8
+    }
+   ],
+   "deviation": 13.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4138,
+   "sea": "java",
+   "time": 152.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 25.1
+    }
+   ],
+   "deviation": 10.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4139,
+   "sea": "strait_waves",
+   "time": 153.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 78.2
+    }
+   ],
+   "deviation": 11.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4140,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 112.8
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4141,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 46.8
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4142,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 30.6
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4143,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 191.7
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4144,
+   "sea": "strait_waves",
+   "time": 160.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 17.0
+    }
+   ],
+   "deviation": 17.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4145,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 18.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4146,
+   "sea": "strait_waves",
+   "time": 172.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 14.1
+    }
+   ],
+   "deviation": 17.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4147,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 30.5
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4148,
+   "sea": "strait_calm",
+   "time": 155.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 26.6
+    }
+   ],
+   "deviation": 5.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4149,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 61.1
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4150,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 87.7
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4151,
+   "sea": "flat",
+   "time": 152.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 53.1
+    }
+   ],
+   "deviation": 9.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4152,
+   "sea": "flat",
+   "time": 154.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 15.3
+    }
+   ],
+   "deviation": 22.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4153,
+   "sea": "strait_calm",
+   "time": 149.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 19.5
+    }
+   ],
+   "deviation": 4.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4154,
+   "sea": "java",
+   "time": 153.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 8.4
+    }
+   ],
+   "deviation": 15.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4155,
+   "sea": "strait_waves",
+   "time": 150.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 28.2
+    }
+   ],
+   "deviation": 13.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4156,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 72.9
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4157,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 21.4
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4158,
+   "sea": "flat",
+   "time": 145.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 30.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4159,
+   "sea": "strait_waves",
+   "time": 167.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 15.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4160,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 29.3
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4161,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 126.8
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4162,
+   "sea": "flat",
+   "time": 144.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 21.6
+    }
+   ],
+   "deviation": 6.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4163,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 47.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4164,
+   "sea": "java",
+   "time": 158.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 32.0
+    }
+   ],
+   "deviation": 21.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4165,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 131.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4166,
+   "sea": "strait_calm",
+   "time": 150.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 8.9
+    }
+   ],
+   "deviation": 17.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4167,
+   "sea": "strait_calm",
+   "time": 147.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 66.0
+    }
+   ],
+   "deviation": 8.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4168,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 47.3
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4169,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 32.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4170,
+   "sea": "strait_waves",
+   "time": 145.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 75.5
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4171,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 44.5
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4172,
+   "sea": "strait_calm",
+   "time": 168.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 11.1
+    }
+   ],
+   "deviation": 3.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4173,
+   "sea": "java",
+   "time": 162.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 11.8
+    }
+   ],
+   "deviation": 7.7,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4174,
+   "sea": "flat",
+   "time": 147.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 10.0
+    }
+   ],
+   "deviation": 8.9,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4175,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 32.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4176,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4177,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 9.9
+    }
+   ],
+   "deviation": 0.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4178,
+   "sea": "strait_calm",
+   "time": 143.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 31.4
+    }
+   ],
+   "deviation": 3.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4179,
+   "sea": "flat",
+   "time": 150.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 11.2
+    }
+   ],
+   "deviation": 15.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4180,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 18.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4181,
+   "sea": "flat",
+   "time": 148.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 15.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4182,
+   "sea": "strait_waves",
+   "time": 143.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 47.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4183,
+   "sea": "strait_waves",
+   "time": 149.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 15.2
+    }
+   ],
+   "deviation": 16.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4184,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 39.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4185,
+   "sea": "java",
+   "time": 150.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 39.6
+    }
+   ],
+   "deviation": 13.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4186,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 95.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4187,
+   "sea": "strait_waves",
+   "time": 171.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 13.2
+    }
+   ],
+   "deviation": 14.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4188,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 137.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4189,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 40.3
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4190,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 53.7
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4191,
+   "sea": "strait_calm",
+   "time": 160.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 13.4
+    }
+   ],
+   "deviation": 15.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4192,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 118.4
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4193,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 55.9
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4194,
+   "sea": "strait_calm",
+   "time": 154.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 17.4
+    }
+   ],
+   "deviation": 18.0,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4195,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 56.8
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4196,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 8.4
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4197,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 93.4
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4198,
+   "sea": "java",
+   "time": 150.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 20.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": true
+  },
+  {
+   "seed": 4199,
+   "sea": "java",
+   "time": 147.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 82.3
+    }
+   ],
+   "deviation": 9.2,
+   "collision": false,
+   "safe": true
+  }
+ ]
+}

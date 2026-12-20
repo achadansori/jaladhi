@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="red_buoy">
+    <static>true</static>
+    <link name="body">
+      <visual name="red_buoy">
+        <geometry><mesh><uri>model://red_buoy/meshes/red_buoy.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

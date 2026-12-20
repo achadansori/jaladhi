@@ -5,18 +5,17 @@ ros2_ws/log/
 
 # compiled by the scripts
 analysis/build/
-arduino/uji/build/
 video/gazebo/build/
 
 # logs of the FreeCAD scripts
 cad/*.log
 
 # written again by the scripts
-uji/hasil/*.log
-video/.bingkai/
-video/rekaman/
-video/suara.wav
-vision/unggah/
+evaluation/results/*.log
+video/.frames/
+video/recordings/
+video/sound.wav
+vision/upload/
 vision/model/*.onnx
 
 __pycache__/

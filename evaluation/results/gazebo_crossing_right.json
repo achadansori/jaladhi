@@ -1,0 +1,36 @@
+{
+ "scenario": "crossing_right",
+ "label": "Rule 15: boat crossing from the right",
+ "sea": "strait_calm",
+ "sim_time": 153.9,
+ "hull_clearance": {
+  "fishing_boat": 17.61
+ },
+ "rules": {
+  "fishing_boat": {
+   "rule": "crossing right",
+   "violation": null
+  }
+ },
+ "waypoint_error": [
+  0.59
+ ],
+ "max_cross_track": 15.9,
+ "position_error_rms": 0.033,
+ "attitude_error_rms_deg": [
+  0.09,
+  0.11,
+  0.49
+ ],
+ "yolo": {
+  "pictures": 2272,
+  "per_second": 14.8,
+  "ms": 68.5,
+  "horizon_found": 1.0,
+  "horizon_correction_px": 0.55
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.65,
+ "avoidance": true
+}

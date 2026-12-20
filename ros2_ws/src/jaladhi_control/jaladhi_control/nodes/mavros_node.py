@@ -4,7 +4,7 @@ those of MAVROS, the control loop comes from pixhawk.py.
 On the vessel this node is replaced by a Pixhawk with ArduPilot and by MAVROS, which needs a small
 adapter for the message types of jaladhi_msgs.
 
-Subscribes: /imu/data_raw, /gnss/fix, /gnss/vel, /kompas, /baterai, /mavros/rc/override (Jetson),
+Subscribes: /imu/data_raw, /gnss/fix, /gnss/vel, /compass, /battery, /mavros/rc/override (Jetson),
     /mavros/rc/in (radio)
 Publishes: /mavros/state, /mavros/local_position/odom, /mavros/rc/out and, for the ESCs in Gazebo,
     /jaladhi/pwm
@@ -42,8 +42,8 @@ class Autopilot(Node):
         sub = self.create_subscription
         sub(TwistStamped, "/gnss/vel", self.on_speed, SENSOR)
         sub(NavSatFix, "/gnss/fix", self.on_fix, SENSOR)
-        sub(Float32, "/kompas", lambda m: self.fcu.compass(math.radians(90.0 - m.data)), SENSOR)
-        sub(BatteryState, "/baterai", self.on_battery, 10)
+        sub(Float32, "/compass", lambda m: self.fcu.compass(math.radians(90.0 - m.data)), SENSOR)
+        sub(BatteryState, "/battery", self.on_battery, 10)
         sub(
             OverrideRC,
             "/mavros/rc/override",

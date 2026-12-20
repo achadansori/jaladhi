@@ -1,5 +1,5 @@
 // Gazebo world plugin for the video: at every step it puts each model, the film camera included,
-// where a table says it is. The tables come from the recorded test runs (bidikan.py), so the
+// where a table says it is. The tables come from the recorded test runs (shots.py), so the
 // vessels move as they did in the test and only the camera is new.
 //
 // Table: rows of name,t,x,y,z,roll,pitch,yaw with t rising for each name; angles without jumps of
@@ -32,8 +32,8 @@ public:
     const gz::sim::Entity &, const std::shared_ptr<const sdf::Element> & sdf,
     gz::sim::EntityComponentManager &, gz::sim::EventManager &) override
   {
-    std::ifstream f(sdf->Get<std::string>("jalur"));
-    if (!f) {gzerr << "film: tabel jalur tidak terbaca" << std::endl;}
+    std::ifstream f(sdf->Get<std::string>("tracks"));
+    if (!f) {gzerr << "film: cannot read the table of tracks" << std::endl;}
     for (std::string line, q; std::getline(f, line); ) {
       std::stringstream s(line);
       std::getline(s, q, ',');

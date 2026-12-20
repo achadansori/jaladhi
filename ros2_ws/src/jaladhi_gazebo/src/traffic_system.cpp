@@ -2,7 +2,7 @@
 // ride on the waves.
 //
 // Publishes
-//   /jaladhi/lalu_lintas  gz.msgs.Float_V  true positions, only for judging the result and for
+//   /jaladhi/traffic  gz.msgs.Float_V  true positions, only for judging the result and for
 //                         labels: t, then x y yaw speed length beam z roll pitch per craft
 //
 // There is no service on purpose: a scenario is a CSV file, so the same traffic can be repeated
@@ -34,7 +34,7 @@ public:
       gzerr << e.what() << std::endl;
     }
     entity_.assign(craft_.size(), gz::sim::kNullEntity);
-    truth_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/lalu_lintas");
+    truth_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/traffic");
   }
 
   void PreUpdate(const gz::sim::UpdateInfo & info, gz::sim::EntityComponentManager & ecm) override

@@ -1,8 +1,8 @@
 """Signals as the real devices give them. Gazebo delivers exact values; these models add what the
 datasheets (and Table II of the paper) say.
 
-On the real vessel perangkat_node, which uses this file, is replaced by the drivers of the devices;
-all other nodes stay the same. Values marked (k) are estimates, see docs/perangkat.md.
+On the real vessel sim_devices_node, which uses this file, is replaced by the drivers of the
+devices; all other nodes stay the same. Values marked (k) are estimates, see docs/hardware.md.
 """
 
 import math

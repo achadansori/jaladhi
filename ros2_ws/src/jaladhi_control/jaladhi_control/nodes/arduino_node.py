@@ -23,7 +23,7 @@ class Arduino(Node):
         super().__init__("arduino_node")
         self.own, self.bad = None, 0
         self.wind, self.depth = (
-            self.create_publisher(Wind, "/angin", 10), self.create_publisher(Range, "/sonar", 10)
+            self.create_publisher(Wind, "/wind", 10), self.create_publisher(Range, "/sonar", 10)
         )
         self.create_subscription(Odometry, "/mavros/local_position/odom", self.on_odom, 10)
         port = self.declare_parameter("port", "").value
@@ -50,7 +50,7 @@ class Arduino(Node):
             self.bad += 1
             if self.bad in (1, 10, 100, 1000):
                 self.get_logger().warning(
-                    f"{self.bad} baris rusak dari Arduino, terakhir: {line!r}"
+                    f"damaged lines from the Arduino: {self.bad}, last one {line!r}"
                 )
             return
         try:
@@ -68,7 +68,7 @@ class Arduino(Node):
                 r.header.stamp, r.header.frame_id = self.get_clock().now().to_msg(), "sonar"
                 self.depth.publish(r)
         except (ValueError, IndexError):
-            self.get_logger().warning(f"isi baris tidak dikenal: {line!r}")
+            self.get_logger().warning(f"line not understood: {line!r}")
 
     def on_wind(self, angle, speed):
         w = Wind(

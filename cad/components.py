@@ -1,7 +1,7 @@
 """Parts of Jaladhi drawn from their data sheets. Units mm; every function returns [(key, label,
 shape, colour[, transparency]), ...].
 
-Sizes without a mark come from the data sheet named in docs/perangkat.md. (k) = estimate, measure
+Sizes without a mark come from the data sheet named in docs/hardware.md. (k) = estimate, measure
 the real part before drilling holes.
 """
 
@@ -79,10 +79,10 @@ def angle_bracket():
         *[prism(rib, 4, frame((0, y, 0), X, Z)) for y in (-14, 18)],
     )
     return [
-        ("", "Braket sudut 40 x 40", b, ALU),
+        ("", "Angle bracket 40 x 40", b, ALU),
         (
             "Screws",
-            "Baut M8 dan T-nut",
+            "M8 screws and T-nuts",
             many(cap_screw((23, 0, 5), Z, 8), cap_screw((5, 0, 23), X, 8)),
             ZINC,
         ),
@@ -94,10 +94,10 @@ def foot_plate():
     """
     p = rbox(-60, -40, 0, 60, 40, 5, 8)
     return [
-        ("", "Pelat kaki", p, ALU),
+        ("", "Foot plate", p, ALU),
         (
             "Bolts",
-            "Baut kaki M6",
+            "M6 foot screws",
             many(*[cap_screw((a, b, 5), Z, 6) for a in (-48, 48) for b in (-29, 29)]),
             STEEL,
         ),
@@ -147,10 +147,10 @@ def t200(cw=True):
         *[cap_screw((a, b, 50), (0, 0, -1), 3) for a in (-9.5, 9.5) for b in (-9.5, 9.5)]
     )
     return [
-        ("Duct", "Nozel T200", fuse(duct, lip), BLACK),
-        ("Core", "Motor T200", many(core, vanes), DARK),
-        ("Prop", "Baling-baling 76 mm", many(hub, *blades), (0.80, 0.17, 0.08)),
-        ("Screws", "Baut M3 T200", screws, STEEL),
+        ("Duct", "T200 nozzle", fuse(duct, lip), BLACK),
+        ("Core", "T200 motor", many(core, vanes), DARK),
+        ("Prop", "76 mm propeller", many(hub, *blades), (0.80, 0.17, 0.08)),
+        ("Screws", "M3 screws of the T200", screws, STEEL),
     ]
 
 
@@ -159,7 +159,7 @@ def thruster_strut():
     face of the thruster, +z up to the keel.
     """
     s = prism([(-34, 0), (-20, 9), (12, 10), (34, 0), (12, -10), (-20, -9)], 26)
-    return [("", "Dudukan thruster", fuse(rbox(-22, -16, 0, 22, 16, 5, 4), s), (0.16, 0.17, 0.18))]
+    return [("", "Thruster strut", fuse(rbox(-22, -16, 0, 22, 16, 5, 4), s), (0.16, 0.17, 0.18))]
 
 
 def battery():
@@ -168,9 +168,14 @@ def battery():
     """
     b = cyl((-73, 0, 0), X, 74.2, 146)
     return [
-        ("", "Baterai Li-ion 4S 18 Ah", b, (0.10, 0.23, 0.55)),
-        ("Band", "Label baterai", ring((-40, 0, 0), X, 74.8, 74.0, 80), (0.92, 0.92, 0.90)),
-        ("Text", "Tulisan baterai", text("14.8V 18Ah", 12, frame((0, 0, 37.4), X, Y), 0.3), BLACK),
+        ("", "Li-ion battery 4S 18 Ah", b, (0.10, 0.23, 0.55)),
+        ("Band", "Battery label", ring((-40, 0, 0), X, 74.8, 74.0, 80), (0.92, 0.92, 0.90)),
+        (
+            "Text",
+            "Battery lettering",
+            text("14.8V 18Ah", 12, frame((0, 0, 37.4), X, Y), 0.3),
+            BLACK,
+        ),
     ]
 
 
@@ -178,9 +183,14 @@ def basic_esc():
     """Blue Robotics Basic ESC, 30 A. 17 x 35 x 9 in heat shrink (k)."""
     return [
         ("", "Basic ESC 30 A", rbox(-17, -8.5, 0, 17, 8.5, 9, 2.5), (0.12, 0.13, 0.15)),
-        ("Wires", "Kabel ESC", many(*[cyl((17, y, 4.5), X, 3, 26) for y in (-5, 0, 5)]), BLACK),
-        ("Power", "Kabel daya ESC", cyl((-17, -4, 4.5), (-1, 0, 0), 3.2, 24), RED),
-        ("Ground", "Kabel minus ESC", cyl((-17, 4, 4.5), (-1, 0, 0), 3.2, 24), BLACK),
+        (
+            "Wires",
+            "ESC motor wires",
+            many(*[cyl((17, y, 4.5), X, 3, 26) for y in (-5, 0, 5)]),
+            BLACK,
+        ),
+        ("Power", "ESC power wire", cyl((-17, -4, 4.5), (-1, 0, 0), 3.2, 24), RED),
+        ("Ground", "ESC ground wire", cyl((-17, 4, 4.5), (-1, 0, 0), 3.2, 24), BLACK),
     ]
 
 
@@ -197,15 +207,15 @@ def rplidar_a2m12():
     slot = rbox(-22, 24, 28, 22, 40, 34, 2.9, Y)
     lenses = many(cyl((-15, 25, 31), Y, 5.6, 8), cyl((13, 25, 31), Y, 9.5, 8))
     return [
-        ("Base", "Dasar RPLIDAR", base, BLACK),
+        ("Base", "RPLIDAR base", base, BLACK),
         (
             "Head",
-            "Kepala putar RPLIDAR",
+            "RPLIDAR rotating head",
             fuse(head.cut(slot), cyl((0, 0, 18.6), Z, 66, 1)),
             (0.17, 0.17, 0.19),
         ),
-        ("Lens", "Lensa laser 785 nm", lenses, (0.35, 0.05, 0.10)),
-        ("Text", "Tulisan RPLIDAR", text("RPLIDAR", 7, at(0, 0, 41), 0.3), (0.75, 0.75, 0.78)),
+        ("Lens", "785 nm laser lenses", lenses, (0.35, 0.05, 0.10)),
+        ("Text", "RPLIDAR lettering", text("RPLIDAR", 7, at(0, 0, 41), 0.3), (0.75, 0.75, 0.78)),
     ]
 
 
@@ -216,23 +226,23 @@ def c920():
     body = rbox(-24, -47, -14.5, 0, 47, 14.5, 13.8, X)
     body = body.makeChamfer(1.5, [e for e in body.Edges if e.BoundBox.XMin > -0.01])
     return [
-        ("Body", "Badan C920", body, (0.09, 0.09, 0.10)),
-        ("Ring", "Cincin lensa C920", ring((0, 0, 0), X, 25, 15, 1.6), (0.32, 0.33, 0.35)),
+        ("Body", "C920 body", body, (0.09, 0.09, 0.10)),
+        ("Ring", "C920 lens ring", ring((0, 0, 0), X, 25, 15, 1.6), (0.32, 0.33, 0.35)),
         (
             "Glass",
-            "Lensa C920",
+            "C920 lens",
             fuse(cyl((0, 0, 0), X, 15, 0.9), cone((0.9, 0, 0), X, 9, 6, 1.6)),
             (0.05, 0.07, 0.14),
         ),
         (
             "Leds",
-            "LED C920",
+            "C920 LEDs",
             many(box(0, -16.5, -5, 0.5, -15.3, 5), box(0, 15.3, -5, 0.5, 16.5, 5)),
             (0.35, 0.65, 1.0),
         ),
         (
             "Text",
-            "Tulisan C920",
+            "C920 lettering",
             many(
                 text("logitech", 4.2, frame((0, -31, 0), Y, Z), 0.25),
                 text("HD 1080p", 3.4, frame((0, 32, 0), Y, Z), 0.25),
@@ -252,9 +262,9 @@ def camera_pod():
     )
     ears = many(*[box(-30, y, -34, -12, y + 5, -23) for y in (-22, 17)])
     return [
-        ("", "Rumah kamera", fuse(outer.cut(inner), hood), (0.90, 0.90, 0.88)),
-        ("Window", "Jendela akrilik", rbox(6, -51, -18, 8.5, 51, 18, 6, X), GLASS, 78),
-        ("Ears", "Telinga rumah kamera", ears, (0.90, 0.90, 0.88)),
+        ("", "Camera housing", fuse(outer.cut(inner), hood), (0.90, 0.90, 0.88)),
+        ("Window", "Acrylic window", rbox(6, -51, -18, 8.5, 51, 18, 6, X), GLASS, 78),
+        ("Ears", "Ears of the camera housing", ears, (0.90, 0.90, 0.88)),
         (
             "Gland",
             "Gland USB",
@@ -279,10 +289,10 @@ def here3():
     arrow = prism([(26, 0), (17, 6), (17, -6)], 0.4, at(0, 0, 16))
     return [
         ("", "HERE3", b, BLACK),
-        ("Ring", "Cincin LED HERE3", ring((0, 0, 15.6), Z, 47, 42, 0.8), (0.55, 0.80, 1.0)),
+        ("Ring", "HERE3 LED ring", ring((0, 0, 15.6), Z, 47, 42, 0.8), (0.55, 0.80, 1.0)),
         (
             "Text",
-            "Tulisan HERE3",
+            "HERE3 lettering",
             many(text("HERE3", 7.5, frame((0, 0, 16), (0, 1, 0), (-1, 0, 0)), 0.4), arrow),
             (0.9, 0.9, 0.9),
         ),
@@ -297,7 +307,7 @@ def ping2():
     b = b.makeFillet(4, [e for e in b.Edges if e.BoundBox.ZMax < 0.1])
     return [
         ("", "Ping2 115 kHz", b, (0.10, 0.10, 0.11)),
-        ("Face", "Muka transduser", cyl((0, 0, -0.6), Z, 34, 0.7), (0.20, 0.34, 0.58)),
+        ("Face", "Transducer face", cyl((0, 0, -0.6), Z, 34, 0.7), (0.20, 0.34, 0.58)),
     ]
 
 
@@ -316,10 +326,10 @@ def anemometer():
         ]
     body = fuse(cyl((0, 0, 0), Z, 44, 62), cone((0, 0, 62), Z, 44, 30, 14))
     return [
-        ("", "Badan anemometer", body, WHITE),
+        ("", "Anemometer body", body, WHITE),
         (
             "Rotor",
-            "Rotor tiga mangkuk",
+            "Three-cup rotor",
             many(cyl((0, 0, 77), Z, 14, 6), cyl((0, 0, 83), Z, 30, 16), *cups),
             WHITE,
         ),
@@ -334,13 +344,13 @@ def wind_vane():
     return [
         (
             "",
-            "Badan sensor arah angin",
+            "Wind vane body",
             fuse(cyl((0, 0, 0), Z, 44, 62), cone((0, 0, 62), Z, 44, 26, 14)),
             WHITE,
         ),
         (
             "Rotor",
-            "Sirip arah angin",
+            "Wind vane fin",
             many(
                 cyl((0, 0, 77), Z, 14, 5),
                 cyl((0, 0, 82), Z, 24, 20),
@@ -379,12 +389,12 @@ def jetson_nano():
         box(90, 1, 1.6, 98, 7, 4.5),
     )
     return [
-        ("Pcb", "Papan pembawa Jetson Nano", pcb, PCB_G),
-        ("Module", "Modul Jetson Nano", box(13, 23, 5, 82.6, 68, 6.4), (0.04, 0.22, 0.10)),
-        ("Sink", "Pendingin Jetson", fins, (0.42, 0.43, 0.45)),
-        ("Ports", "Port Jetson", many(usb, ports), (0.72, 0.73, 0.75)),
-        ("Slots", "Lubang USB", slots, (0.1, 0.25, 0.7)),
-        ("Pins", "Pin 40", box(90, 20, 1.6, 95, 71, 10), BLACK),
+        ("Pcb", "Jetson Nano carrier board", pcb, PCB_G),
+        ("Module", "Jetson Nano module", box(13, 23, 5, 82.6, 68, 6.4), (0.04, 0.22, 0.10)),
+        ("Sink", "Jetson heat sink", fins, (0.42, 0.43, 0.45)),
+        ("Ports", "Jetson ports", many(usb, ports), (0.72, 0.73, 0.75)),
+        ("Slots", "USB slots", slots, (0.1, 0.25, 0.7)),
+        ("Pins", "40-pin header", box(90, 20, 1.6, 95, 71, 10), BLACK),
     ]
 
 
@@ -413,16 +423,16 @@ def pixhawk():
     )
     return [
         ("", "Pixhawk 2.4.8", b, (0.11, 0.11, 0.12)),
-        ("Plugs", "Konektor DF13", plugs, (0.85, 0.83, 0.76)),
-        ("Rail", "Rel servo", many(box(-38.3, -19.5, 9, -30.6, 19.5, 12.2)), BLACK),
-        ("Pins", "Pin rel servo", rail, GOLD),
+        ("Plugs", "DF13 connectors", plugs, (0.85, 0.83, 0.76)),
+        ("Rail", "Servo rail", many(box(-38.3, -19.5, 9, -30.6, 19.5, 12.2)), BLACK),
+        ("Pins", "Servo rail pins", rail, GOLD),
         (
             "Text",
-            "Tulisan Pixhawk",
+            "Pixhawk lettering",
             many(arrow, text("Pixhawk", 5.5, frame((-6, 9, 15.5), X, Y), 0.4)),
             (0.9, 0.9, 0.9),
         ),
-        ("Led", "LED status", box(-2, -4, 15.4, 6, 1, 15.8), (0.2, 0.9, 0.5)),
+        ("Led", "Status LED", box(-2, -4, 15.4, 6, 1, 15.8), (0.2, 0.9, 0.5)),
     ]
 
 
@@ -437,28 +447,28 @@ def arduino_mega():
         (27, 1.2, 47.5, 3.8), (50, 1.2, 70.5, 3.8), (72, 1.2, 92.5, 3.8), (93.5, 5, 98.5, 48),
     ]
     return [
-        ("Pcb", "Papan Arduino Mega 2560", pcb, PCB_T),
-        ("Headers", "Header Mega", _headers(rows, 1.6), BLACK),
-        ("Usb", "USB-B dan DC", many(box(-6, 32, 1.6, 10, 44, 12.5)), (0.75, 0.76, 0.78)),
-        ("Jack", "Colokan DC", box(-2, 3.5, 1.6, 11.5, 12.5, 12.5), BLACK),
+        ("Pcb", "Arduino Mega 2560 board", pcb, PCB_T),
+        ("Headers", "Mega headers", _headers(rows, 1.6), BLACK),
+        ("Usb", "USB-B socket", many(box(-6, 32, 1.6, 10, 44, 12.5)), (0.75, 0.76, 0.78)),
+        ("Jack", "DC jack", box(-2, 3.5, 1.6, 11.5, 12.5, 12.5), BLACK),
         (
             "Chip",
             "ATmega2560",
             placed(box(-7, -7, 1.6, 7, 7, 2.7), at(58, 26, 0).multiply(turn((0, 0, 1), 0))),
             BLACK,
         ),
-        ("Text", "Tulisan Mega", text("MEGA 2560", 4, at(74, 14, 1.6), 0.15), WHITE),
+        ("Text", "Mega lettering", text("MEGA 2560", 4, at(74, 14, 1.6), 0.15), WHITE),
     ]
 
 
 def buck_5v5a():
     """XL4015 step-down module, 5 V 5 A: 54 x 23 x 18 (k). Origin: corner."""
     return [
-        ("Pcb", "Papan buck 5 V 5 A", rbox(0, 0, 0, 54, 23, 1.6, 1.5), PCB_B),
-        ("Coil", "Induktor", fuse(cyl((29, 11.5, 1.6), Z, 14.5, 11)), (0.80, 0.60, 0.25)),
+        ("Pcb", "5 V 5 A buck board", rbox(0, 0, 0, 54, 23, 1.6, 1.5), PCB_B),
+        ("Coil", "Inductor", fuse(cyl((29, 11.5, 1.6), Z, 14.5, 11)), (0.80, 0.60, 0.25)),
         (
             "Caps",
-            "Kapasitor",
+            "Capacitors",
             many(cyl((9, 11.5, 1.6), Z, 10, 12), cyl((46, 11.5, 1.6), Z, 10, 12)),
             (0.72, 0.74, 0.76),
         ),
@@ -469,7 +479,7 @@ def buck_5v5a():
 def nmos_cutoff():
     """N-MOSFET cut-off module, one per battery branch: 34 x 17 x 12 (k). Origin: corner."""
     return [
-        ("Pcb", "Papan pemutus NMOS", rbox(0, 0, 0, 34, 17, 1.6, 1), PCB_G),
+        ("Pcb", "NMOS cut-off board", rbox(0, 0, 0, 34, 17, 1.6, 1), PCB_G),
         (
             "Fet",
             "MOSFET",
@@ -488,10 +498,10 @@ def nmos_cutoff():
 def power_sense():
     """Blue Robotics Power Sense Module: 24 x 19 x 7. Origin: corner."""
     return [
-        ("", "Sensor arus dan tegangan PSM", rbox(0, 0, 0, 24, 19, 1.6, 1), (0.10, 0.12, 0.16)),
+        ("", "PSM current and voltage sensor", rbox(0, 0, 0, 24, 19, 1.6, 1), (0.10, 0.12, 0.16)),
         (
             "Chip",
-            "Sensor arus",
+            "Current sensor",
             many(box(8, 5, 1.6, 16, 14, 5), box(18, 6, 1.6, 23, 13, 7)),
             BLACK,
         ),
@@ -507,11 +517,11 @@ def power_sense():
 def fs_ia10b():
     """FlySky FS-iA10B receiver: 47 x 33.1 x 14.7. Origin: corner."""
     return [
-        ("", "Penerima FS-iA10B", rbox(0, 0, 0, 47, 33.1, 14.7, 2), (0.12, 0.12, 0.13)),
-        ("Pins", "Pin kanal", box(38, 2, 4, 47.2, 31, 12), GOLD),
+        ("", "FS-iA10B receiver", rbox(0, 0, 0, 47, 33.1, 14.7, 2), (0.12, 0.12, 0.13)),
+        ("Pins", "Channel pins", box(38, 2, 4, 47.2, 31, 12), GOLD),
         (
             "Text",
-            "Tulisan FlySky",
+            "FlySky lettering",
             text("FLYSKY 10CH", 4, frame((18, 16.5, 14.7), X, Y), 0.2),
             WHITE,
         ),
@@ -521,14 +531,14 @@ def fs_ia10b():
 def sik_radio():
     """Holybro SiK telemetry radio 433 MHz: 53 x 28 x 10.7 (k). Origin: corner."""
     return [
-        ("", "Radio telemetri SiK 433 MHz", rbox(0, 0, 0, 53, 28, 10.7, 3), (0.10, 0.10, 0.11)),
+        ("", "SiK telemetry radio 433 MHz", rbox(0, 0, 0, 53, 28, 10.7, 3), (0.10, 0.10, 0.11)),
         (
             "Sma",
-            "Konektor SMA",
+            "SMA connector",
             many(cyl((53, 14, 5.4), X, 6.2, 9), hexa((53, 14, 5.4), X, 8, 3)),
             GOLD,
         ),
-        ("Led", "LED radio", box(8, 6, 10.6, 11, 9, 10.9), (0.2, 0.9, 0.3)),
+        ("Led", "Radio LED", box(8, 6, 10.6, 11, 9, 10.9), (0.2, 0.9, 0.3)),
     ]
 
 
@@ -537,11 +547,11 @@ def antenna(length=108):
     return [
         (
             "",
-            "Antena",
+            "Antenna",
             fuse(cyl((0, 0, 0), Z, 9.5, 22), cone((0, 0, 22), Z, 9.5, 7.5, length - 22)),
             BLACK,
         ),
-        ("Nut", "Mur antena", hexa((0, 0, -3), Z, 10, 3), GOLD),
+        ("Nut", "Antenna nut", hexa((0, 0, -3), Z, 10, 3), GOLD),
     ]
 
 
@@ -570,7 +580,7 @@ def sp13():
     return [
         (
             "",
-            "Konektor SP13",
+            "SP13 connector",
             fuse(hexa((0, 0, 0), Z, 18, 4), cyl((0, 0, 4), Z, 18, 24), cyl((0, 0, 28), Z, 11, 14)),
             (0.10, 0.18, 0.50),
         )
@@ -616,12 +626,12 @@ def electronics_box():
         ],
     )
     return [
-        ("Tub", "Bak box elektronik", fuse(tub, rim), CASE),
-        ("Lid", "Tutup bening", lid, SMOKE, 72),
-        ("Seal", "Karet segel", seal, BLACK),
-        ("Plate", "Pelat pasang", plate, ALU),
-        ("Screws", "Baut tutup", screws, STEEL),
-        ("Feet", "Kaki siku box", feet, BLACK),
+        ("Tub", "Electronics box tub", fuse(tub, rim), CASE),
+        ("Lid", "Clear lid", lid, SMOKE, 72),
+        ("Seal", "Rubber seal", seal, BLACK),
+        ("Plate", "Mounting plate", plate, ALU),
+        ("Screws", "Lid screws", screws, STEEL),
+        ("Feet", "Feet of the box", feet, BLACK),
     ]
 
 
@@ -637,17 +647,17 @@ def sidelight(port):
         Part.makeCylinder(15, 24, V(0, 0, -12), Z, 112.5), turn((0, 0, 1), 0 if port else -112.5)
     )
     return [
-        ("", "Rumah lampu lambung " + ("merah" if port else "hijau"), body, BLACK),
+        ("", "Side light housing, " + ("red" if port else "green"), body, BLACK),
         (
             "Lens",
-            "Lensa lampu " + ("merah" if port else "hijau"),
+            "Side light lens, " + ("red" if port else "green"),
             placed(lens, at(8, 0, 0)),
             c,
             15,
         ),
         (
             "Screen",
-            "Sekat 112,5 derajat",
+            "112.5 degree screen",
             box(8, -s * 1.5 - 0.75, -14, 26, -s * 1.5 + 0.75, 14),
             BLACK,
         ),
@@ -661,22 +671,22 @@ def all_round_light():
     return [
         (
             "",
-            "Dasar lampu putih keliling",
+            "All-round white light base",
             fuse(cyl((0, 0, 0), Z, 48, 14), cyl((0, 0, 14), Z, 40, 5)),
             BLACK,
         ),
-        ("Lens", "Lensa putih keliling", cyl((0, 0, 19), Z, 36, 26), (0.98, 0.98, 0.92), 25),
-        ("Cap", "Tutup lampu", cone((0, 0, 45), Z, 42, 26, 8), BLACK),
+        ("Lens", "All-round white light lens", cyl((0, 0, 19), Z, 36, 26), (0.98, 0.98, 0.92), 25),
+        ("Cap", "Light cap", cone((0, 0, 45), Z, 42, 26, 8), BLACK),
     ]
 
 
 def radar_reflector():
     """Tube radar reflector 50 x 585, 'Mobri S-2' type (k). Origin: lower end, +z up."""
     return [
-        ("", "Reflektor radar", cyl((0, 0, 10), Z, 50, 565), (0.93, 0.93, 0.91)),
+        ("", "Radar reflector", cyl((0, 0, 10), Z, 50, 565), (0.93, 0.93, 0.91)),
         (
             "Caps",
-            "Tutup reflektor",
+            "Reflector caps",
             many(cyl((0, 0, 0), Z, 53, 14), cyl((0, 0, 571), Z, 53, 14)),
             BLACK,
         ),
@@ -692,8 +702,8 @@ def pole_clamp(d):
         box(-16, -d / 2 - 6, -14, 16, -d / 2 + 1, 28 - 14).cut(cyl((0, 0, -20), Z, d, 60)),
     )
     return [
-        ("", "Klem tiang", c, (0.13, 0.13, 0.14)),
-        ("Bolts", "Baut klem", many(cap_screw((d / 2 + 5, 0, 0), X, 5)), STEEL),
+        ("", "Pole clamp", c, (0.13, 0.13, 0.14)),
+        ("Bolts", "Clamp screws", many(cap_screw((d / 2 + 5, 0, 0), X, 5)), STEEL),
     ]
 
 
@@ -702,7 +712,7 @@ def grab_handle():
     return [
         (
             "",
-            "Gagang angkat",
+            "Lifting handle",
             many(
                 tube([(-60, 0, 0), (-60, 0, 32), (60, 0, 32), (60, 0, 0)], 10, 14),
                 *[cyl((x, 0, 0), Z, 20, 3) for x in (-60, 60)],

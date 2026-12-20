@@ -33,7 +33,7 @@ class Navigator:
         self.next_plan, self.last_t = 0.0, None
         self.leeway = 0.0
         self.level, self.heave = 0.0, 0.0  # mean height and mean square of the heave
-        self.situation = "menunggu rute"
+        self.situation = "waiting for a route"
         self.skipped = []    # waypoints left out because something lay there
         self.notes = []      # sentences for the log, taken out by navigation_node
         self.enabled = True  # collision avoidance can be switched off for a comparison
@@ -60,7 +60,7 @@ class Navigator:
         """New route, starting at the present position."""
         if not points or self.own is None:
             self.route, self.active = Route(), False
-            self.situation = "menunggu rute"
+            self.situation = "waiting for a route"
             return False
         self.route = Route(
             points, start=(self.own["x"], self.own["y"]), speed=speed or self.cruise
@@ -208,14 +208,14 @@ class Navigator:
             o = min(active, key=lambda q: (order[q.role], math.hypot(q.x - s["x"], q.y - s["y"])))
             text = colreg.TEXT[o.role]
             if o.role in (colreg.STAND_ON, colreg.OVERTAKEN) and not o.trust:
-                text = "Aturan 17a(ii) dan 17b: kapal lain tidak memberi jalan, ikut menghindar"
+                text = "Rules 17a(ii) and 17b: the other vessel does not give way, turning away"
             self.situation = (
                 text
                 if o.role != colreg.STILL or abs(self.offset) > 1e-6
-                else "ikut rute"
+                else "following the route"
             )
         else:
-            self.situation = "ikut rute"
+            self.situation = "following the route"
 
     def _blocked(self, near):
         """Leaves out a waypoint that something lies on, and one that the vessel went past again
@@ -244,8 +244,8 @@ class Navigator:
             return False
         self.skipped.append((x, y))
         self.notes.append(
-            f"waypoint {self.route.leg + 1} dilewati: " + (
-                "ada benda diam di situ" if taken else f"{self.route.missed} kali terhalang"
+            f"waypoint {self.route.leg + 1} skipped: " + (
+                "something lies there" if taken else f"blocked {self.route.missed} times"
             )
         )
         self.route.skip()
@@ -253,8 +253,8 @@ class Navigator:
 
     def _finish(self):
         self.active, n = False, len(self.skipped)
-        self.situation = "rute selesai" + (
-            f", {n} waypoint dilewati karena terhalang" if n else ""
+        self.situation = "route finished" + (
+            f", {n} waypoint{'s' * (n > 1)} skipped" if n else ""
         )
 
     def step(self, t):

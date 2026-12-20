@@ -1,141 +1,141 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jaladhi</title>
-  <link rel="icon" href="ikon.svg">
-  <link rel="stylesheet" href="gaya.css">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
   <script type="module" src="panel.js"></script>
 </head>
 <body>
 <header>
   <div>
     <h1>JALADHI</h1>
-    <p>Panel kendali web ASV</p>
+    <p>ASV web control panel</p>
   </div>
-  <dl id="ringkas">
-    <div><dt>Waktu</dt><dd id="r-waktu">–</dd></div>
-    <div><dt>Kecepatan</dt><dd id="r-laju">–</dd></div>
-    <div><dt>Haluan</dt><dd id="r-haluan">–</dd></div>
-    <div><dt>Oleng / angguk</dt><dd id="r-gerak">–</dd></div>
-    <div><dt>Kedalaman</dt><dd id="r-dalam">–</dd></div>
-    <div><dt>Angin sejati</dt><dd id="r-angin">–</dd></div>
-    <div><dt>Baterai</dt><dd id="r-baterai">–</dd></div>
+  <dl id="summary">
+    <div><dt>Time</dt><dd id="r-time">–</dd></div>
+    <div><dt>Speed</dt><dd id="r-speed">–</dd></div>
+    <div><dt>Heading</dt><dd id="r-heading">–</dd></div>
+    <div><dt>Roll / pitch</dt><dd id="r-motion">–</dd></div>
+    <div><dt>Depth</dt><dd id="r-depth">–</dd></div>
+    <div><dt>True wind</dt><dd id="r-wind">–</dd></div>
+    <div><dt>Battery</dt><dd id="r-battery">–</dd></div>
   </dl>
 </header>
 
 <main>
-  <section class="kiri">
-    <article class="kartu tabel">
-      <h2>Data geografis</h2>
-      <div class="gulir" tabindex="0">
+  <section class="left">
+    <article class="card table">
+      <h2>Position and depth</h2>
+      <div class="scroll" tabindex="0">
         <table id="t-geo">
-          <thead><tr><th>Lintang</th><th>Bujur</th><th>Dalam (m)</th></tr></thead>
+          <thead><tr><th>Latitude</th><th>Longitude</th><th>Depth (m)</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
     </article>
-    <article class="kartu tabel">
-      <h2>Kecepatan angin</h2>
-      <div class="gulir" tabindex="0">
-        <table id="t-laju">
-          <thead><tr><th>Lintang</th><th>Bujur</th><th>Laju (m/s)</th></tr></thead>
+    <article class="card table">
+      <h2>Wind speed</h2>
+      <div class="scroll" tabindex="0">
+        <table id="t-speed">
+          <thead><tr><th>Latitude</th><th>Longitude</th><th>m/s</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
     </article>
-    <article class="kartu tabel">
-      <h2>Arah angin</h2>
-      <div class="gulir" tabindex="0">
-        <table id="t-arah">
-          <thead><tr><th>Dari arah (°)</th><th>Laju (m/s)</th><th>Waktu (s)</th></tr></thead>
+    <article class="card table">
+      <h2>Wind direction</h2>
+      <div class="scroll" tabindex="0">
+        <table id="t-direction">
+          <thead><tr><th>From (°)</th><th>Speed (m/s)</th><th>Time (s)</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
     </article>
   </section>
 
-  <section class="tengah">
-    <article class="kartu video">
-      <nav id="kamera" aria-label="Pilih kamera"></nav>
-      <div class="layar">
-        <img id="gambar" alt="Kamera dengan hasil deteksi">
-        <p id="koordinat"></p>
-        <p id="tanpa-gambar">Menunggu gambar</p>
+  <section class="middle">
+    <article class="card video">
+      <nav id="cameras" aria-label="Choose a camera"></nav>
+      <div class="screen">
+        <img id="picture" alt="Camera picture with detections">
+        <p id="position"></p>
+        <p id="no-picture">Waiting for a picture</p>
       </div>
     </article>
-    <article class="kartu situasi">
-      <h2>Penghindaran tabrakan COLREG</h2>
-      <p id="s-teks">Menunggu rute</p>
+    <article class="card situation">
+      <h2>COLREG collision avoidance</h2>
+      <p id="s-text">Waiting for a route</p>
       <dl>
-        <div><dt>Waypoint</dt><dd id="s-titik">–</dd></div>
-        <div><dt>Jarak ke waypoint</dt><dd id="s-jarak">–</dd></div>
-        <div><dt>Simpangan dari rute</dt><dd id="s-simpang">–</dd></div>
-        <div><dt>Belok menghindar</dt><dd id="s-belok">–</dd></div>
-        <div><dt>Gas</dt><dd id="s-gas">–</dd></div>
+        <div><dt>Waypoint</dt><dd id="s-waypoint">–</dd></div>
+        <div><dt>Distance to waypoint</dt><dd id="s-distance">–</dd></div>
+        <div><dt>Off the route</dt><dd id="s-cross">–</dd></div>
+        <div><dt>Avoiding turn</dt><dd id="s-turn">–</dd></div>
+        <div><dt>Throttle</dt><dd id="s-throttle">–</dd></div>
       </dl>
     </article>
-    <article class="kartu peta">
-      <canvas id="peta" tabindex="0" aria-label="Peta: klik untuk menambah waypoint"></canvas>
+    <article class="card map">
+      <canvas id="map" tabindex="0" aria-label="Map: click to add a waypoint"></canvas>
       <div class="zum">
-        <button id="dekat" aria-label="Perbesar">+</button>
-        <button id="jauh" aria-label="Perkecil">−</button>
-        <button id="ikut" aria-pressed="true" title="Peta mengikuti kapal">◎</button>
+        <button id="zoom-in" aria-label="Zoom in">+</button>
+        <button id="zoom-out" aria-label="Zoom out">−</button>
+        <button id="follow" aria-pressed="true" title="Map follows the vessel">◎</button>
       </div>
-      <p id="sumber"></p>
+      <p id="source"></p>
     </article>
   </section>
 
-  <section class="kanan">
-    <article class="kartu lampu">
-      <strong id="keadaan">Terputus</strong>
-      <span id="titik" class="mati"></span>
-      <p id="catatan"></p>
+  <section class="right">
+    <article class="card status">
+      <strong id="state">Disconnected</strong>
+      <span id="lamp" class="off"></span>
+      <p id="note"></p>
     </article>
-    <article class="kartu tombol">
-      <button id="b-arm" class="biru">Nyalakan motor</button>
-      <div class="pilih" role="group" aria-label="Mode">
+    <article class="card buttons">
+      <button id="b-arm" class="blue">Arm motors</button>
+      <div class="choice" role="group" aria-label="Mode">
         <button data-mode="MANUAL">Manual</button>
-        <button data-mode="HOLD">Tahan</button>
-        <button data-mode="GUIDED">Otomatis</button>
+        <button data-mode="HOLD">Hold</button>
+        <button data-mode="GUIDED">Auto</button>
       </div>
-      <label class="laju">
-        Kecepatan <output id="l-nilai">1,5 m/s</output>
-        <input id="laju" type="range" min="0.5" max="2" step="0.1" value="1.5">
+      <label class="speed">
+        Speed <output id="speed-value">1.5 m/s</output>
+        <input id="speed" type="range" min="0.5" max="2" step="0.1" value="1.5">
       </label>
-      <button id="b-rute" class="garis" hidden>Muat rute skenario</button>
-      <button id="b-kirim" class="biru">Kirim waypoint</button>
-      <button id="b-hapus" class="merah">Hapus waypoint</button>
-      <a id="b-csv" class="hijau" href="api/csv">Unduh CSV</a>
-      <div id="kemudi" hidden>
-        <p>Kemudi manual: tombol panah, <kbd>Q</kbd> dan <kbd>E</kbd> untuk geser</p>
-        <div class="silang">
-          <button data-k="q" title="Geser ke kiri" aria-label="Geser ke kiri">⇠</button>
-          <button data-k="ArrowUp" title="Maju" aria-label="Maju">▲</button>
-          <button data-k="e" title="Geser ke kanan" aria-label="Geser ke kanan">⇢</button>
-          <button data-k="ArrowLeft" title="Putar ke kiri" aria-label="Putar ke kiri">↶</button>
-          <button data-k="ArrowDown" title="Mundur" aria-label="Mundur">▼</button>
-          <button data-k="ArrowRight" title="Putar ke kanan" aria-label="Putar ke kanan">↷</button>
+      <button id="b-route" class="outline" hidden>Load scenario route</button>
+      <button id="b-send" class="blue">Send waypoints</button>
+      <button id="b-clear" class="red">Clear waypoints</button>
+      <a id="b-csv" class="green" href="api/csv">Download CSV</a>
+      <div id="steering" hidden>
+        <p>Manual steering: arrow keys, <kbd>Q</kbd> and <kbd>E</kbd> to move sideways</p>
+        <div class="cross">
+          <button data-k="q" title="Move left" aria-label="Move left">⇠</button>
+          <button data-k="ArrowUp" title="Forward" aria-label="Forward">▲</button>
+          <button data-k="e" title="Move right" aria-label="Move right">⇢</button>
+          <button data-k="ArrowLeft" title="Turn left" aria-label="Turn left">↶</button>
+          <button data-k="ArrowDown" title="Backward" aria-label="Backward">▼</button>
+          <button data-k="ArrowRight" title="Turn right" aria-label="Turn right">↷</button>
         </div>
       </div>
-      <p id="pesan" role="status"></p>
+      <p id="message" role="status"></p>
     </article>
   </section>
 
-  <section class="benda kartu">
-    <h2>Benda di sekitar kapal</h2>
-    <div class="gulir" tabindex="0">
-      <table id="t-jejak">
+  <section class="objects card">
+    <h2>Objects around the vessel</h2>
+    <div class="scroll" tabindex="0">
+      <table id="t-tracks">
         <thead>
           <tr>
-            <th>Benda</th>
-            <th>Aturan</th>
-            <th>Jarak (m)</th>
-            <th>Arah</th>
-            <th>Laju (m/s)</th>
-            <th>Terdekat (m)</th>
-            <th>Dalam (s)</th>
+            <th>Object</th>
+            <th>Rule</th>
+            <th>Distance (m)</th>
+            <th>Bearing</th>
+            <th>Speed (m/s)</th>
+            <th>Closest (m)</th>
+            <th>In (s)</th>
             <th>Sensor</th>
           </tr>
         </thead>
@@ -144,25 +144,25 @@
     </div>
   </section>
 
-  <section class="grafik">
-    <article class="kartu">
-      <h2>Peta kedalaman (m)</h2>
-      <canvas id="g-dalam"></canvas>
+  <section class="plots">
+    <article class="card">
+      <h2>Depth map (m)</h2>
+      <canvas id="g-depth"></canvas>
     </article>
-    <article class="kartu">
-      <h2>Profil kedalaman (m)</h2>
-      <canvas id="g-profil"></canvas>
+    <article class="card">
+      <h2>Depth profile (m)</h2>
+      <canvas id="g-profile"></canvas>
     </article>
-    <article class="kartu">
-      <h2>Peta kecepatan angin (m/s)</h2>
-      <canvas id="g-angin"></canvas>
+    <article class="card">
+      <h2>Wind speed map (m/s)</h2>
+      <canvas id="g-wind"></canvas>
     </article>
-    <article class="kartu">
-      <h2>Mawar angin (% waktu)</h2>
-      <canvas id="g-mawar"></canvas>
+    <article class="card">
+      <h2>Wind rose (% of the time)</h2>
+      <canvas id="g-rose"></canvas>
     </article>
   </section>
 </main>
-<div id="petunjuk" role="tooltip" hidden></div>
+<div id="tooltip" role="tooltip" hidden></div>
 </body>
 </html>

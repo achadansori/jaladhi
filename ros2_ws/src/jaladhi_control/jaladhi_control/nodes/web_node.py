@@ -30,8 +30,8 @@ from ..ros_util import LATEST, from_odometry, seconds
 from ..vision import CAMERAS
 
 COLUMNS = (
-    "waktu_s", "lintang", "bujur", "x_m", "y_m", "haluan_deg", "kecepatan_m_s", "kedalaman_m",
-    "angin_m_s", "arah_angin_deg", "baterai_V", "mode", "situasi",
+    "time_s", "latitude", "longitude", "x_m", "y_m", "heading_deg", "speed_m_s", "depth_m",
+    "wind_m_s", "wind_direction_deg", "battery_V", "mode", "situation",
 )
 
 
@@ -64,16 +64,16 @@ class Web(Node):
         sub = self.create_subscription
         sub(Odometry, "/mavros/local_position/odom", self.on_odom, 10)
         sub(State, "/mavros/state", lambda m: setattr(self, "state", m), 10)
-        sub(BatteryState, "/baterai", lambda m: setattr(self, "power", m), 10)
-        sub(Wind, "/angin", lambda m: setattr(self, "wind", m), 10)
+        sub(BatteryState, "/battery", lambda m: setattr(self, "power", m), 10)
+        sub(Wind, "/wind", lambda m: setattr(self, "wind", m), 10)
         sub(Range, "/sonar", lambda m: setattr(self, "depth", m.range), 10)
-        sub(NavigationStatus, "/navigasi/status", lambda m: setattr(self, "nav", m), 10)
-        sub(Tracks, "/navigasi/jejak", lambda m: setattr(self, "tracks", m.tracks), 10)
+        sub(NavigationStatus, "/navigation/status", lambda m: setattr(self, "nav", m), 10)
+        sub(Tracks, "/navigation/tracks", lambda m: setattr(self, "tracks", m.tracks), 10)
         self.sticks = self.create_publisher(Twist, "/remote/web", 10)
         self.mode, self.arm, self.go = (
             self.create_client(SetMode, "/mavros/set_mode"),
             self.create_client(SetBool, "/mavros/cmd/arming"),
-            self.create_client(SendWaypoints, "/navigasi/kirim_waypoint"),
+            self.create_client(SendWaypoints, "/navigation/send_waypoints"),
         )
         self.create_timer(0.5, self.feed)
 
@@ -131,65 +131,65 @@ class Web(Node):
     def snapshot(self):
         s, n, p, w = self.own, self.nav, self.power, self.wind
         out = dict(
-            waktu=round(self.t, 1),
+            time=round(self.t, 1),
             mode=self.state.mode,
             arm=self.state.armed,
-            catatan=self.state.note,
-            kapal=None,
-            baterai=None,
-            angin=None,
-            kedalaman=self.depth and round(self.depth, 1),
-            navigasi=None,
-            jejak=[],
+            note=self.state.note,
+            vessel=None,
+            battery=None,
+            wind=None,
+            depth=self.depth and round(self.depth, 1),
+            navigation=None,
+            tracks=[],
         )
         if s:
             lat, lon = to_geodetic(s["x"], s["y"])
-            out["kapal"] = dict(
-                lintang=lat,
-                bujur=lon,
+            out["vessel"] = dict(
+                lat=lat,
+                lon=lon,
                 x=s["x"],
                 y=s["y"],
                 yaw=s["yaw"],
-                haluan=compass(s["yaw"]),
-                kecepatan=math.hypot(s["vx"], s["vy"]),
-                oleng=math.degrees(s["roll"]),
-                angguk=math.degrees(s["pitch"]),
+                heading=compass(s["yaw"]),
+                speed=math.hypot(s["vx"], s["vy"]),
+                roll=math.degrees(s["roll"]),
+                pitch=math.degrees(s["pitch"]),
             )
         if p:
-            out["baterai"] = dict(
+            out["battery"] = dict(
                 volt=round(p.voltage, 2),
                 ampere=round(-p.current, 1),
-                isi=clean(round(p.percentage, 3)),
+                charge=clean(round(p.percentage, 3)),
             )
         if w:
-            out["angin"] = {
+            out["wind"] = {
                 k: clean(round(float(v), 1))
                 for k, v in dict(
-                    kecepatan=w.speed, arah=w.direction, terasa=w.apparent_speed,
-                    sudut=w.apparent_direction,
+                    speed=w.speed, direction=w.direction, apparent_speed=w.apparent_speed,
+                    apparent_direction=w.apparent_direction,
                 ).items()
             }
         if n:
-            out["navigasi"] = dict(
-                aktif=n.active,
-                situasi=n.situation,
-                titik=n.waypoint,
-                jumlah=n.waypoints,
-                jarak=round(n.distance, 1),
-                simpangan=round(n.cross_track, 1),
-                geser=round(math.degrees(n.offset), 2),
-                gas=round(n.throttle, 2),
-                rute=[(q.x, q.y) for q in n.route],
-                ramalan=[(round(q.x, 1), round(q.y, 1)) for q in n.predicted],
+            out["navigation"] = dict(
+                active=n.active,
+                situation=n.situation,
+                waypoint=n.waypoint,
+                waypoints=n.waypoints,
+                distance=round(n.distance, 1),
+                cross_track=round(n.cross_track, 1),
+                offset=round(math.degrees(n.offset), 2),
+                throttle=round(n.throttle, 2),
+                route=[(q.x, q.y) for q in n.route],
+                predicted=[(round(q.x, 1), round(q.y, 1)) for q in n.predicted],
             )
         for k in self.tracks:
-            out["jejak"].append(
+            out["tracks"].append(
                 {
                     a: clean(round(b, 2)) if isinstance(b, float) else b
                     for a, b in dict(
-                        id=k.id, jenis=k.kind, x=k.x, y=k.y, vx=k.vx, vy=k.vy, panjang=k.length,
-                        lebar=k.beam, arah=k.heading, galat=k.sigma, terlihat=k.seen,
-                        sensor=k.sensors, aturan=k.rule, cpa=k.cpa, tcpa=k.tcpa,
+                        id=k.id, kind=k.kind, x=k.x, y=k.y, vx=k.vx, vy=k.vy, length=k.length,
+                        beam=k.beam, heading=k.heading, sigma=k.sigma, seen=k.seen,
+                        sensors=k.sensors, rule=k.rule, cpa=k.cpa, tcpa=k.tcpa,
                     ).items()
                 }
             )
@@ -198,12 +198,12 @@ class Web(Node):
     def ask(self, client, q):
         """Calls a service from a thread of the web server."""
         if not client.wait_for_service(timeout_sec=1.0):
-            return False, "node belum hidup"
+            return False, "node is not running yet"
         done = threading.Event()
         f = client.call_async(q)
         f.add_done_callback(lambda _: done.set())
         if not done.wait(3.0) or f.result() is None:
-            return False, "tidak ada jawaban"
+            return False, "no answer"
         return f.result().success, f.result().message
 
 
@@ -212,12 +212,12 @@ def server(node):
     app = Flask("jaladhi")
 
     def answer(ok, text):
-        return jsonify(baik=bool(ok), pesan=text), 200 if ok else 409
+        return jsonify(ok=bool(ok), message=text), 200 if ok else 409
 
     def number(q, key, low, high):
         v = float(q.get(key, 0.0))
         if not low <= v <= high:
-            raise ValueError(f"{key} di luar batas {low} sampai {high}")
+            raise ValueError(f"{key} must be between {low} and {high}")
         return v
 
     @app.errorhandler(ValueError)
@@ -236,18 +236,20 @@ def server(node):
     @app.get("/api/info")
     def info():
         return jsonify(
-            asal=(LAT0, LON0), meter=(math.radians(NORTH), math.radians(EAST)), rute=node.route
+            origin=(LAT0, LON0),
+            metres=(math.radians(NORTH), math.radians(EAST)),
+            route=node.route,
         )
 
-    @app.get("/api/keadaan")
+    @app.get("/api/state")
     def state():
         return jsonify(node.snapshot())
 
-    @app.get("/api/riwayat")
+    @app.get("/api/history")
     def history():
-        since = int(request.args.get("sejak", 0))
+        since = int(request.args.get("since", 0))
         with node.lock:
-            return jsonify(kolom=COLUMNS, baris=node.rows[since:], jumlah=len(node.rows))
+            return jsonify(columns=COLUMNS, rows=node.rows[since:], count=len(node.rows))
 
     @app.get("/api/csv")
     def table():
@@ -264,7 +266,7 @@ def server(node):
 
     @app.post("/api/arming")
     def arming():
-        return answer(*node.ask(node.arm, SetBool.Request(data=bool(request.get_json()["nyala"]))))
+        return answer(*node.ask(node.arm, SetBool.Request(data=bool(request.get_json()["on"]))))
 
     @app.post("/api/mode")
     def mode():
@@ -273,24 +275,24 @@ def server(node):
     @app.post("/api/waypoint")
     def waypoints():
         q = request.get_json()
-        points = [(float(a), float(b)) for a, b in q.get("titik", [])]
+        points = [(float(a), float(b)) for a, b in q.get("points", [])]
         return answer(
             *node.ask(
                 node.go,
                 SendWaypoints.Request(
                     latitude=[a for a, _ in points],
                     longitude=[b for _, b in points],
-                    speed=number(q, "kecepatan", 0, 2),
+                    speed=number(q, "speed", 0, 2),
                 ),
             ),
         )
 
-    @app.post("/api/kemudi")
+    @app.post("/api/steer")
     def sticks():
         q = request.get_json()
         m = Twist()
         m.linear.x, m.linear.y, m.angular.z = (
-            number(q, k, -1, 1) for k in ("maju", "samping", "belok")
+            number(q, k, -1, 1) for k in ("forward", "sideways", "turn")
         )
         node.sticks.publish(m)
         return answer(True, "")
@@ -298,7 +300,7 @@ def server(node):
     @app.get("/video/<name>")
     def video(name):
         if name not in CAMERAS:
-            return answer(False, "kamera tidak ada")[0], 404
+            return answer(False, "no such camera")[0], 404
 
         def stream():
             old = None
@@ -311,12 +313,12 @@ def server(node):
                     continue
                 old = new
                 yield (
-                    b"--gambar\r\nContent-Type: image/jpeg\r\nContent-Length: %d\r\n\r\n"
+                    b"--frame\r\nContent-Type: image/jpeg\r\nContent-Length: %d\r\n\r\n"
                     % len(new)
                     + new + b"\r\n"
                 )
 
-        return Response(stream(), mimetype="multipart/x-mixed-replace; boundary=gambar")
+        return Response(stream(), mimetype="multipart/x-mixed-replace; boundary=frame")
 
     return app
 
@@ -328,7 +330,7 @@ def main():
     web.daemon_threads = True
     threading.Thread(target=web.serve_forever, daemon=True).start()
     node.get_logger().info(
-        "kendali web: "
+        "web panel: "
         f"http://{'localhost' if node.address == '127.0.0.1' else node.address}:{node.port}"
     )
     try:

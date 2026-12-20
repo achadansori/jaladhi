@@ -21,20 +21,20 @@ from .frames import wrap
 
 STERN = math.radians(112.5)  # more than 22.5 degrees abaft the beam
 AHEAD = math.radians(22.5)
-FREE, STILL = "bebas", "diam"
-HEAD_ON = "berhadapan"
-GIVE_WAY = "silang kanan"
-STAND_ON = "silang kiri"
-OVERTAKING = "menyusul"
-OVERTAKEN = "disusul"
+FREE, STILL = "clear", "still"
+HEAD_ON = "head-on"
+GIVE_WAY = "crossing right"
+STAND_ON = "crossing left"
+OVERTAKING = "overtaking"
+OVERTAKEN = "overtaken"
 TEXT = {
-    FREE: "tidak ada risiko tabrakan",
-    STILL: "benda diam, hindari dari sisi yang lapang",
-    HEAD_ON: "Aturan 14: berhadapan, belok ke kanan",
-    GIVE_WAY: "Aturan 15: memotong dari kanan, beri jalan dan lewat di buritannya",
-    STAND_ON: "Aturan 17: memotong dari kiri, pertahankan haluan dan kecepatan",
-    OVERTAKING: "Aturan 13: menyusul, beri ruang",
-    OVERTAKEN: "Aturan 13 dan 17: disusul, pertahankan haluan dan kecepatan",
+    FREE: "no risk of collision",
+    STILL: "object at rest, pass on the open side",
+    HEAD_ON: "Rule 14: head-on, turn right",
+    GIVE_WAY: "Rule 15: crossing from the right, give way and pass astern",
+    STAND_ON: "Rule 17: crossing from the left, keep course and speed",
+    OVERTAKING: "Rule 13: overtaking, keep clear",
+    OVERTAKEN: "Rules 13 and 17: being overtaken, keep course and speed",
 }
 
 

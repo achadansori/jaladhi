@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="fishing_boat">
+    <static>true</static>
+    <link name="body">
+      <visual name="fishing_boat">
+        <geometry><mesh><uri>model://fishing_boat/meshes/fishing_boat.obj</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

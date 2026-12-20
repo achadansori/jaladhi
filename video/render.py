@@ -1,8 +1,8 @@
 """Draws the video: 1080 x 1920 for a story, the wide picture in the middle, black above and below.
 
-    python3 video/suara.py
+    python3 video/sound.py
     python3 video/render.py                        the whole video, jaladhi_story.mp4
-    python3 video/render.py 21.5 25 potongan.mp4   only these seconds
+    python3 video/render.py 21.5 25 part.mp4       only these seconds
 """
 
 import multiprocessing as mp
@@ -16,7 +16,7 @@ import time
 
 import cairo
 
-import adegan as A
+import scenes
 
 FPS, WIDE, TALL, BAND, LOUD = 30, 1080, 1920, 608, -14.0
 HERE = pathlib.Path(__file__).resolve().parent
@@ -31,9 +31,9 @@ def unpack():
     that changed.
     """
     jobs = []
-    for f in sorted((HERE / "rekaman").glob("*.mp4")):
-        d = A.STILLS / f.stem
-        mark = d / "selesai"
+    for f in sorted((HERE / "recordings").glob("*.mp4")):
+        d = scenes.STILLS / f.stem
+        mark = d / "done"
         if mark.exists() and mark.stat().st_mtime > f.stat().st_mtime:
             continue
         shutil.rmtree(d, ignore_errors=True)
@@ -57,8 +57,8 @@ def unpack():
 def surface(t):
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, WIDE, BAND)
     c = cairo.Context(s)
-    c.scale(WIDE / A.W, BAND / A.H)
-    A.frame(c, t)
+    c.scale(WIDE / scenes.W, BAND / scenes.H)
+    scenes.frame(c, t)
     s.flush()
     return s
 
@@ -69,12 +69,12 @@ def picture(n):
 
 if __name__ == "__main__":
     unpack()
-    a, b = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) > 2 else (0.0, A.LENGTH)
+    a, b = (float(sys.argv[1]), float(sys.argv[2])) if len(sys.argv) > 2 else (0.0, scenes.LENGTH)
     target = HERE / (sys.argv[3] if len(sys.argv) > 3 else "jaladhi_story.mp4")
     t0 = time.time()
     log = subprocess.run(
         [
-            "ffmpeg", "-hide_banner", "-nostats", "-i", HERE / "suara.wav", "-af", "ebur128", "-f",
+            "ffmpeg", "-hide_banner", "-nostats", "-i", HERE / "sound.wav", "-af", "ebur128", "-f",
             "null", "-",
         ],
         capture_output=True,
@@ -90,7 +90,7 @@ if __name__ == "__main__":
             "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
             "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{WIDE}x{BAND}", "-r", str(FPS),
             "-i", "-",
-            "-ss", str(a), "-t", str(b - a), "-i", HERE / "suara.wav",
+            "-ss", str(a), "-t", str(b - a), "-i", HERE / "sound.wav",
             "-vf", letterbox, "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:level=false",
             "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-profile:v", "high",
             "-g", str(2 * FPS), "-colorspace", "bt709", "-color_primaries", "bt709",

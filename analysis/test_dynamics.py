@@ -7,14 +7,14 @@ import pathlib
 import numpy as np
 import pytest
 
-import rangka
-from simulasi import LIB, PKG, C, Kapal, laut, mix
+import frame_strength as fs
+from simulation import LIB, PKG, C, Vessel, mix, sea_state
 
 HERE = pathlib.Path(__file__).resolve().parent
 
 
 def still():
-    k = Kapal()
+    k = Vessel()
     k.sea()
     return k
 
@@ -31,7 +31,7 @@ def test_long_waves_carry_the_boat():
     """In waves much longer than the boat it moves up and down like the surface and its deck stays
     parallel to it (the boat is free to turn).
     """
-    k = Kapal()
+    k = Vessel()
     a, w = 0.4, 2 * np.pi / 7
     k.sea(np.array([[a, w, 0.0, 0.0]]))
     k.run([1500] * 4, 30, 0.005)
@@ -57,7 +57,7 @@ def test_heave_period():
         s.append(k.out[C["z"]] + k.draught)
     zero = np.nonzero(np.diff(np.sign(np.array(s) - s[-1])))[0] * 0.01
     period = 2 * np.mean(np.diff(zero[:4]))
-    strips = np.loadtxt(PKG / "data" / "lambung.csv", delimiter=",")
+    strips = np.loadtxt(PKG / "data" / "hull.csv", delimiter=",")
     beam = 2 * np.array(
         [
             np.interp(k.draught, [r[3], r[5]], [r[2], r[4]])
@@ -68,7 +68,7 @@ def test_heave_period():
     )
     dx = strips[1, 0] - strips[0, 0]
     added = 2 * (1025 * np.pi / 8 * beam ** 2 * 1.1).sum() * dx
-    mass = json.loads((HERE / "massa.json").read_text())["mass"]
+    mass = json.loads((HERE / "mass.json").read_text())["mass"]
     want = 2 * np.pi * np.sqrt((mass + added) / (1025 * 9.81 * 2 * beam.sum() * dx))
     assert period == pytest.approx(want, rel=0.08)
 
@@ -78,7 +78,7 @@ def test_steady_speed_balances_thrust_and_drag():
     k.run(mix(0.55, 0, 0), 60)
     u = k.out[C["u"]]
     push = k.out[C["t1"]:C["t4"] + 1].sum() * np.cos(np.pi / 4)
-    r = np.loadtxt(PKG / "data" / "hambatan.csv", delimiter=",", comments="#")
+    r = np.loadtxt(PKG / "data" / "resistance.csv", delimiter=",", comments="#")
     drag = np.interp(u, r[:, 0], r[:, 1]) + 4 * 0.5 * 1025 * 0.6 * 0.0113 * u * u
     assert push == pytest.approx(drag, rel=0.03)
 
@@ -114,8 +114,8 @@ def test_mixing_directions():
 
 
 def test_sea_has_the_wanted_height():
-    s = laut.state("jawa_kasar", seed=4)
-    k = Kapal()
+    s = sea_state.state("java_rough", seed=4)
+    k = Vessel()
     k.sea(s["waves"])
     rng = np.random.default_rng(1)
     eta = np.concatenate([k.eta(rng.uniform(-300, 300, (4000, 2)), t) for t in (0, 100, 200)])
@@ -123,25 +123,23 @@ def test_sea_has_the_wanted_height():
 
 
 def test_frame_solver_cantilever():
-    r = rangka.Rangka()
+    r = fs.Frame()
     a, b = r.node(0, 0, 0), r.node(1.0, 0, 0)
-    r.beam(
-        a, b, rangka.E, rangka.SHEAR, rangka.AREA, rangka.INERTIA, rangka.INERTIA, rangka.TORSION
-    )
+    r.beam(a, b, fs.E, fs.SHEAR, fs.AREA, fs.INERTIA, fs.INERTIA, fs.TORSION)
     u, _ = r.solve({b: (0, 0, -100, 0, 0, 0)}, {a: range(6)})
-    assert u[b, 2] == pytest.approx(-100 / (3 * rangka.E * rangka.INERTIA))
+    assert u[b, 2] == pytest.approx(-100 / (3 * fs.E * fs.INERTIA))
 
 
 def test_traffic_waits_for_its_time(tmp_path):
     """A craft with a start time lies still until then, speeds up at 0.25 m/s2, and stops at the
     end of its route; one without sails from the first moment.
     """
-    f = tmp_path / "lalu_lintas.csv"
+    f = tmp_path / "traffic.csv"
     f.write_text(
-        "craft,nanti,perahu,11.5,3.1,0.1,0,0,0,2.2,20\n"
-        "route,nanti,200,0,2.2\n"
-        "craft,sekarang,perahu,11.5,3.1,0.1,0,50,0,2.2,0\n"
-        "route,sekarang,400,50,2.2\n"
+        "craft,later,fishing_boat,11.5,3.1,0.1,0,0,0,2.2,20\n"
+        "route,later,200,0,2.2\n"
+        "craft,now,fishing_boat,11.5,3.1,0.1,0,50,0,2.2,0\n"
+        "route,now,400,50,2.2\n"
     )
     h, out = ctypes.c_void_p(LIB.jal_traffic(str(f).encode())), np.zeros(12)
 

@@ -34,15 +34,15 @@ class Vision(Node):
             path, confidence=par("confidence", 0.30), threads=par("threads", 4)
         )
         front, side = par("period_front", 0.2), par("period_side", 0.4)
-        self.every = {n: front if n == "depan" else side for n in vision.CAMERAS}
+        self.every = {n: front if n == "front" else side for n in vision.CAMERAS}
         self.own, self.last, self.waiting = History(), dict.fromkeys(vision.CAMERAS, -1e9), {}
-        self.out = self.create_publisher(VisionObjects, "/vision/objek", 10)
+        self.out = self.create_publisher(VisionObjects, "/vision/objects", 10)
         self.pictures = {
             n: self.create_publisher(CompressedImage, f"/vision/{n}/compressed", LATEST)
             for n in vision.CAMERAS
         }
         self.attitude = listen(
-            "vision_sikap",
+            "vision_attitude",
             Odometry,
             "/mavros/local_position/odom",
             lambda m: self.own.add(seconds(m.header.stamp), from_odometry(m)),
@@ -50,13 +50,13 @@ class Vision(Node):
         for n in vision.CAMERAS:
             self.create_subscription(
                 Image,
-                f"/jaladhi/kamera_{n}",
+                f"/jaladhi/camera_{n}",
                 lambda m, n=n: self.waiting.__setitem__(n, m),
                 LATEST,
             )
         self.create_timer(0.01, self.work, clock=Clock(clock_type=ClockType.STEADY_TIME))
         self.count = 0
-        self.get_logger().info(f"YOLOv8n siap: {path}")
+        self.get_logger().info(f"YOLOv8n ready: {path}")
 
     def work(self):
         late = [

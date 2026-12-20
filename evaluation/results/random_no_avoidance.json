@@ -1,0 +1,10399 @@
+{
+ "summary": {
+  "cases": 400,
+  "collisions": 337,
+  "safe": 0,
+  "finished": 400,
+  "safe_percent": 0.0,
+  "collision_percent": 84.2,
+  "single_vessel_cases": 135,
+  "rules": {
+   "crossing left": {
+    "cases": 49,
+    "kept": 49,
+    "clearance_median": 0.0,
+    "clearance_min": 0.0
+   },
+   "crossing right": {
+    "cases": 55,
+    "kept": 0,
+    "clearance_median": 0.0,
+    "clearance_min": 0.0
+   },
+   "head-on": {
+    "cases": 20,
+    "kept": 0,
+    "clearance_median": 0.0,
+    "clearance_min": 0.0
+   },
+   "overtaken": {
+    "cases": 7,
+    "kept": 7,
+    "clearance_median": 0.0,
+    "clearance_min": 0.0
+   },
+   "overtaking": {
+    "cases": 4,
+    "kept": 0,
+    "clearance_median": 0.0,
+    "clearance_min": 0.0
+   }
+  }
+ },
+ "cases": [
+  {
+   "seed": 4000,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 6.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4001,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.2,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 11.5
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 27.3
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4002,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.7,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.8
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 3.8
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4003,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4004,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4005,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 8.1
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4006,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.2,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4007,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.4,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4008,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4009,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4010,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4011,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4012,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4013,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4014,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 18.3
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4015,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4016,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4017,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.2,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4018,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4019,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 5.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4020,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4021,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 20.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 21.7
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4022,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.1
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 1.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4023,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.4,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 19.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4024,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.2,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 9.1
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4025,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.1,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 19.0
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 24.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4026,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 22.5
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4027,
+   "sea": "strait_waves",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4028,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4029,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4030,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 18.9
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4031,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4032,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4033,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4034,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4035,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.3,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4036,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 16.3
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 19.5
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4037,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4038,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4039,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.1,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4040,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.2,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4041,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4042,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 16.8
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4043,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 3.5
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4044,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 7.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 26.2
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4045,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4046,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 3.9
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 6.6
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4047,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4048,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4049,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 2.2,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4050,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 3.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4051,
+   "sea": "flat",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4052,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4053,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4054,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 7.3
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4055,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4056,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 13.7
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4057,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.0
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 25.0
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4058,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4059,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 4.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4060,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4061,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 22.9
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 22.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4062,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 12.4
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4063,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 23.3
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 13.8
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4064,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 25.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4065,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 18.7
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4066,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4067,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4068,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4069,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.2,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 15.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4070,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.4,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 2.9
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 7.7
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4071,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.1,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 11.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 6.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4072,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4073,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.2,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4074,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4075,
+   "sea": "flat",
+   "time": 142.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 28.2
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 23.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4076,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4077,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 19.8
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 10.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4078,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4079,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4080,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4081,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4082,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 24.3
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 11.2
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4083,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4084,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 4.7
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 1.3
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4085,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4086,
+   "sea": "java",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4087,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4088,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4089,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4090,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4091,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.7,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 18.2
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4092,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.9,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 26.4
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4093,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 21.6
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4094,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.7,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 9.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4095,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4096,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4097,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4098,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.2,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 16.7
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4099,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 6.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4100,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 21.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4101,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 17.4
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4102,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 11.5
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 26.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4103,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.1,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4104,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 24.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4105,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 20.8
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4106,
+   "sea": "flat",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4107,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4108,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 21.5
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4109,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4110,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4111,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 17.7
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4112,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4113,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 7.8
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4114,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4115,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.9,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.9,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4116,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 21.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4117,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 8.1
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4118,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.9
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4119,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.8
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 23.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4120,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 13.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4121,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 12.0
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 18.8
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4122,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 9.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4123,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 14.7
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 20.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4124,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 12.4
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 2.2
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4125,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 27.3
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 14.7
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4126,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4127,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 8.9
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 24.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4128,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4129,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 3.3,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 23.8
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4130,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 14.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4131,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4132,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4133,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4134,
+   "sea": "strait_waves",
+   "time": 143.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.2,
+     "rule": "overtaking",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4135,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 17.4
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4136,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4137,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 21.9
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4138,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4139,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 2.7,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4140,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4141,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.4,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4142,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4143,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 25.2
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.8
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4144,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4145,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4146,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4147,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4148,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 15.8
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4149,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4150,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 21.2
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 10.6
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4151,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 22.4
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 9.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4152,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 28.7
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 4.5
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4153,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4154,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 21.4
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4155,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4156,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 12.2
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4157,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.7
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4158,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.2,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4159,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4160,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4161,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.4,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4162,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 7.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 10.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4163,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4164,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4165,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4166,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.8,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 1.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4167,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 23.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4168,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.7,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4169,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4170,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.3,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4171,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4172,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 7.6
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 17.4
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4173,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 4.1
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 7.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4174,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4175,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.4,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 17.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4176,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 22.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4177,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.2
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 22.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4178,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 23.7
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 13.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4179,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 1.3
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4180,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4181,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.1,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4182,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.1,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4183,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 2.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4184,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.7
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 20.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4185,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4186,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4187,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4188,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 5.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4189,
+   "sea": "strait_calm",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4190,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4191,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 16.7
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4192,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.7,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 14.8
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 19.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4193,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 1.9
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4194,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 10.5
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 1.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4195,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 2.4
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 24.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4196,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.9,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 20.8
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 16.9
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4197,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.4
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4198,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4199,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4200,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4201,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.1
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4202,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 14.4
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4203,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4204,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4205,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 18.2
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4206,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4207,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4208,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4209,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 17.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4210,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 20.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4211,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 18.7
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 10.3
+    }
+   ],
+   "deviation": 0.9,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4212,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 1.4
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4213,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4214,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.1,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 2.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4215,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4216,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4217,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 24.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 2.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4218,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 3.1
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4219,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 5.9
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4220,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4221,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4222,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4223,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 3.4,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 8.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4224,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4225,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 21.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4226,
+   "sea": "flat",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4227,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 1.7
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4228,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 23.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4229,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4230,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.7,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4231,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 18.1
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 5.7
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4232,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 2.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4233,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4234,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4235,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 1.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4236,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4237,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4238,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 22.6
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4239,
+   "sea": "strait_calm",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 6.8
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 6.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4240,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.9,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4241,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 5.2
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 12.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4242,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 4.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4243,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4244,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 3.5
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4245,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 24.4
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4246,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 13.5
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 1.6
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4247,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.6,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 22.3
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 0.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4248,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4249,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 11.8
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 20.3
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4250,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 1.2
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 8.8
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4251,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.1,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4252,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 5.7
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4253,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 7.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4254,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.2,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4255,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4256,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 14.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4257,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 4.1
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 24.9
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4258,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4259,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 3.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4260,
+   "sea": "java",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 13.5
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 14.0
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4261,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.4,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4262,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4263,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 2.6,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 9.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4264,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4265,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 26.1
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 7.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4266,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4267,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 15.6
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4268,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.7,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4269,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.6,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 3.0
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4270,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4271,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 17.8
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4272,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 2.5,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 11.4
+    }
+   ],
+   "deviation": 0.4,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4273,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4274,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4275,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 10.2
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4276,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 19.8
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4277,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 3.9
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4278,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.9,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 14.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4279,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 6.1
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4280,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 21.1
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4281,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 3.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 25.4
+    }
+   ],
+   "deviation": 0.7,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4282,
+   "sea": "java",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 12.1
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 17.7
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4283,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.3,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4284,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 24.8
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 23.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4285,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.1,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 10.6
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 3.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4286,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 3.1
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 13.6
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4287,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 2.2
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 20.4
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4288,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 1.3
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 7.3
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4289,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.4,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 6.3
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 5.4
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4290,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.8,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4291,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 14.2
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4292,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4293,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 8.5
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 14.3
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4294,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4295,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 21.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 26.2
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4296,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 20.6
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4297,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4298,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.1,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 17.8
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 20.8
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4299,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4300,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 23.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4301,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4302,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 21.5
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 8.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4303,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4304,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 6.8
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 11.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4305,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4306,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 18.4
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 17.5
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4307,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4308,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4309,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4310,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4311,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 23.2
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4312,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4313,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 15.1
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 8.9
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4314,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 16.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4315,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 21.4
+    },
+    {
+     "name": "still2",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 13.5
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4316,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.6,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4317,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 9.4
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4318,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4319,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 9.4
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4320,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4321,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4322,
+   "sea": "flat",
+   "time": 142.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 4.2
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4323,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 3.2
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4324,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4325,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.3,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 16.0
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 19.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4326,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 11.6
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4327,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 8.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4328,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 14.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4329,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 10.1
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4330,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4331,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 24.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 15.8
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4332,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 1.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 14.4
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4333,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 15.0
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4334,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 23.0
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 10.9
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4335,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.2,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4336,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4337,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 22.5
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4338,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 23.4
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4339,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.3,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.8,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4340,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 3.0
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4341,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.5,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4342,
+   "sea": "strait_waves",
+   "time": 144.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.9,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4343,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.5,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 0.0
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.1
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4344,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 20.7
+    },
+    {
+     "name": "still2",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 2.7
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4345,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 23.3
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4346,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4347,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 15.0
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4348,
+   "sea": "flat",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 13.7
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 6.9
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4349,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4350,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.9,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4351,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4352,
+   "sea": "strait_calm",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.8,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4353,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4354,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 1.4
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 18.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4355,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 7.8
+    }
+   ],
+   "deviation": 0.8,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4356,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 27.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4357,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4358,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4359,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4360,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4361,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 13.8
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4362,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 1.3,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 12.2
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 26.2
+    }
+   ],
+   "deviation": 0.2,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4363,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.2,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4364,
+   "sea": "strait_waves",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 22.2
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 9.0
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4365,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 12.8
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4366,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4367,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4368,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4369,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.6,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 6.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4370,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4371,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaking",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4372,
+   "sea": "flat",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4373,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4374,
+   "sea": "strait_calm",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 4.4
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4375,
+   "sea": "java",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 17.5
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 0.6
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4376,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4377,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 12.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4378,
+   "sea": "strait_waves",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4379,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4380,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 2.6
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 16.2
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4381,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 0.5
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 16.9
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4382,
+   "sea": "flat",
+   "time": 143.1,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.1,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4383,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 18.1
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4384,
+   "sea": "strait_waves",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.7,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.3,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4385,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4386,
+   "sea": "java",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 8.7
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 7.2
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4387,
+   "sea": "strait_waves",
+   "time": 143.2,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 11.2
+    },
+    {
+     "name": "still2",
+     "model": "green_buoy",
+     "moving": false,
+     "clearance": 17.0
+    }
+   ],
+   "deviation": 0.5,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4388,
+   "sea": "java",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 27.5
+    },
+    {
+     "name": "still2",
+     "model": "mooring_buoy",
+     "moving": false,
+     "clearance": 22.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4389,
+   "sea": "java",
+   "time": 143.3,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4390,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4391,
+   "sea": "strait_calm",
+   "time": 142.9,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    }
+   ],
+   "deviation": 0.2,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4392,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "overtaken",
+     "violation": null
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4393,
+   "sea": "strait_waves",
+   "time": 143.8,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.1,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.5,
+   "collision": false,
+   "safe": false
+  },
+  {
+   "seed": 4394,
+   "sea": "strait_calm",
+   "time": 143.0,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    }
+   ],
+   "deviation": 0.3,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4395,
+   "sea": "strait_waves",
+   "time": 143.7,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "tug",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "fishing_boat",
+     "moving": false,
+     "clearance": 15.0
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4396,
+   "sea": "strait_waves",
+   "time": 143.6,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "crossed ahead"
+    }
+   ],
+   "deviation": 0.7,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4397,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": null
+    },
+    {
+     "name": "vessel2",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing left",
+     "violation": null
+    },
+    {
+     "name": "still1",
+     "model": "red_buoy",
+     "moving": false,
+     "clearance": 22.7
+    },
+    {
+     "name": "still2",
+     "model": "jukung",
+     "moving": false,
+     "clearance": 23.7
+    }
+   ],
+   "deviation": 0.4,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4398,
+   "sea": "java",
+   "time": 143.5,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "fishing_boat",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "crossing right",
+     "violation": "did not keep clear"
+    }
+   ],
+   "deviation": 1.0,
+   "collision": true,
+   "safe": false
+  },
+  {
+   "seed": 4399,
+   "sea": "java",
+   "time": 143.4,
+   "finished": true,
+   "crafts": [
+    {
+     "name": "vessel1",
+     "model": "jukung",
+     "moving": true,
+     "clearance": 0.0,
+     "rule": "head-on",
+     "violation": "passed starboard to starboard"
+    }
+   ],
+   "deviation": 0.6,
+   "collision": true,
+   "safe": false
+  }
+ ]
+}

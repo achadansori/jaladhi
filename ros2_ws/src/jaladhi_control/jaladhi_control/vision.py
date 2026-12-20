@@ -25,7 +25,7 @@ CAMERAS = {
         math.radians(a),
     )
     for n, a in (
-        ("depan", 0), ("kiri", 72), ("kanan", -72), ("buritan_kiri", 144), ("buritan_kanan", -144)
+        ("front", 0), ("left", 72), ("right", -72), ("rear_left", 144), ("rear_right", -144)
     )
 }
 HALF_FOV = math.radians(70.42) / 2
@@ -36,7 +36,7 @@ DIP = math.radians(1.76 / 60) * math.sqrt(0.99)
 
 class Detector:
     """YOLOv8n through OpenCV on the processor. Takes the usual ONNX file and the one from
-    vision/siapkan_onnx.py.
+    vision/prepare_onnx.py.
     """
 
     def __init__(self, path, confidence=0.30, overlap=0.5, threads=None):
@@ -198,15 +198,15 @@ def direction(u, v, up, forward):
     )
 
 
-# Edges of the boxes, measured with uji/kalibrasi_kamera.py: size of the box (px) -> how far YOLO
-# puts the lower edge under the true water line; the sides are half a pixel out.
+# Edges of the boxes, measured with evaluation/camera_calibration.py: size of the box (px) -> how
+# far YOLO puts the lower edge under the true water line; the sides are half a pixel out.
 LOWER = {
     0: ([10, 15, 24, 45, 120], [1.1, 1.0, 1.5, 1.7, 2.3]),
     2: ([10, 24, 45, 120], [0.7, 0.8, 1.0, 1.9]),
 }
 CUT_LOWER = 1.5  # px, how much lower still it is when the border of the picture cuts the hull off
 # wind sensors on the stern poles: left, right, top
-OWN_PARTS = {"buritan_kiri": (28, 150, 210), "buritan_kanan": (525, 562, 193)}
+OWN_PARTS = {"rear_left": (28, 150, 210), "rear_right": (525, 562, 193)}
 
 
 def clean(found, name):

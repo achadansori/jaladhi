@@ -5,11 +5,11 @@
 //   /jaladhi/pwm        four PWM values in microseconds; without a message for 1 s all motors
 //                       stop, as the ESC does when its signal is lost
 // Publishes
-//   /jaladhi/daya       thruster battery V, A, state of charge, then rpm of the four T200
+//   /jaladhi/power       thruster battery V, A, state of charge, then rpm of the four T200
 //   /jaladhi/sonar      distance from the Ping2 to the seabed m, confidence %
-//   /jaladhi/angin      apparent wind as the mast sensors see it: speed m/s, direction it comes
+//   /jaladhi/wind      apparent wind as the mast sensors see it: speed m/s, direction it comes
 //                       from in degrees from the bow, clockwise
-//   /jaladhi/kebenaran  true state, only for judging the result: t x y z roll pitch yaw
+//   /jaladhi/truth  true state, only for judging the result: t x y z roll pitch yaw
 //                       vx vy vz p q r depth
 #include <gz/msgs/float_v.pb.h>
 
@@ -83,10 +83,10 @@ public:
     link_ = gz::sim::Link(gz::sim::Model(entity).LinkByName(ecm, "base_link"));
     link_.EnableVelocityChecks(ecm, true);
     node_.Subscribe("/jaladhi/pwm", &VesselSystem::onPwm, this);
-    power_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/daya");
+    power_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/power");
     depth_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/sonar");
-    air_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/angin");
-    truth_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/kebenaran");
+    air_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/wind");
+    truth_ = node_.Advertise<gz::msgs::Float_V>("/jaladhi/truth");
     ready_ = true;
   }
 

@@ -1,0 +1,36 @@
+{
+ "scenario": "overtaken",
+ "label": "Rules 13 and 17: overtaken by a tug that keeps clear",
+ "sea": "strait_calm",
+ "sim_time": 137.9,
+ "hull_clearance": {
+  "tug": 20.53
+ },
+ "rules": {
+  "tug": {
+   "rule": "overtaken",
+   "violation": null
+  }
+ },
+ "waypoint_error": [
+  0.45
+ ],
+ "max_cross_track": 0.2,
+ "position_error_rms": 0.035,
+ "attitude_error_rms_deg": [
+  0.1,
+  0.12,
+  0.99
+ ],
+ "yolo": {
+  "pictures": 2006,
+  "per_second": 14.5,
+  "ms": 66.8,
+  "horizon_found": 0.988,
+  "horizon_correction_px": 0.54
+ },
+ "finished": true,
+ "note": "",
+ "real_time_factor": 0.9,
+ "avoidance": true
+}

@@ -48,7 +48,7 @@ def to_odometry(s, t):
     axes.
     """
     m = Odometry()
-    m.header.stamp, m.header.frame_id, m.child_frame_id = to_stamp(t), "lokal", "base_link"
+    m.header.stamp, m.header.frame_id, m.child_frame_id = to_stamp(t), "local", "base_link"
     p, q, v = m.pose.pose.position, m.pose.pose.orientation, m.twist.twist
     p.x, p.y, p.z = s["x"], s["y"], s["z"]
     q.w, q.x, q.y, q.z = (float(k) for k in quaternion(s["roll"], s["pitch"], s["yaw"]))

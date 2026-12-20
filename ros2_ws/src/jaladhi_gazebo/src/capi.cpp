@@ -1,5 +1,5 @@
 // C interface of the vessel physics and the traffic, so that Python can run them without Gazebo
-// (ctypes, see analysis/simulasi.py).
+// (ctypes, see analysis/simulation.py).
 #include <cstdio>
 #include <jaladhi/dynamics.hpp>
 #include <jaladhi/traffic.hpp>

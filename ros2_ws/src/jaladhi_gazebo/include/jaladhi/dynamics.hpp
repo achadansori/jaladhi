@@ -1,7 +1,7 @@
 // Physics of Jaladhi: sea, hull strips, T200 thrusters, battery, wind. Header only, needs Eigen.
 //
 // The Gazebo plugin (src/vessel_system.cpp), the design study (analysis/) and the Monte Carlo
-// test (uji/cepat.py) all use this file, so what the study shows is what runs in Gazebo.
+// test (evaluation/fast_sim.py) all use this file, so what the study shows is what runs in Gazebo.
 //
 // SI units. World: x east, y north, z up, still water at z = 0. Body: x forward, y port, z up.
 #pragma once
@@ -261,7 +261,7 @@ struct State
 class Vessel {
 public:
   static constexpr int kThrusters = 4;
-  // from data/kapal.csv
+  // from data/vessel.csv
   double mass = 0, spacing = 0, dx = 0, meanDepth = 0.07;
   V3 cg = V3::Zero();
   M3 inertia = M3::Identity();
@@ -287,9 +287,9 @@ public:
 
   void load(const std::string & dir)
   {
-    auto k = readKeys(dir + "/kapal.csv");
+    auto k = readKeys(dir + "/vessel.csv");
     const auto get = [&](const std::string & n) {
-        if (!k.count(n)) {throw std::runtime_error("jaladhi: kapal.csv has no " + n);}
+        if (!k.count(n)) {throw std::runtime_error("jaladhi: vessel.csv has no " + n);}
         return k[n];
       };
     mass = get("mass");
@@ -316,7 +316,7 @@ public:
     battery.capacity = get("battery_ah");
     battery.resistance = get("battery_ohm");
     strips.clear();
-    for (const auto & r : readCsv(dir + "/lambung.csv")) {
+    for (const auto & r : readCsv(dir + "/hull.csv")) {
       strips.push_back({r[0], r[1], r[2], r[3], r[4], r[5]});
     }
     dx = strips[1].x - strips[0].x;
@@ -327,7 +327,7 @@ public:
       }
     }
     resistance.clear();
-    for (const auto & r : readCsv(dir + "/hambatan.csv")) {resistance.push_back({r[0], r[1]});}
+    for (const auto & r : readCsv(dir + "/resistance.csv")) {resistance.push_back({r[0], r[1]});}
     t200.load(dir + "/t200.csv");
   }
 
