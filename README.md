@@ -1,131 +1,129 @@
 # Jaladhi
 
-Jaladhi adalah kapal permukaan tanpa awak (ASV) untuk survei lepas pantai yang menghindari kapal lain menurut aturan COLREG. Repositori ini berisi model 3D kapalnya di FreeCAD, programnya di ROS 2, dan simulasinya di Gazebo, dengan laut, cuaca, dan perahu seperti di perairan Indonesia.
+Jaladhi is an autonomous surface vehicle (ASV) for offshore surveys that keeps clear of other vessels by the COLREG rules. This repository holds its 3D model in FreeCAD, its software in ROS 2 and a simulation in Gazebo, with the sea, the weather and the boats of Indonesian waters.
 
-![Jaladhi memberi jalan kepada perahu yang memotong dari kanan](docs/gambar/menghindar.gif)
+![Jaladhi gives way to a boat crossing from the right](docs/images/avoidance.gif)
 
-*Perahu memotong dari kanan. Menurut Aturan 15 Jaladhi yang memberi jalan, jadi ia belok ke kanan dan lewat di buritan perahu.*
+*A boat crosses from the right. Rule 15 says that Jaladhi has to give way, so it turns right and passes behind the boat.*
 
-Proyek ini membangun ulang [tugas akhir Jaladhi](https://achadansori.com/projects/jaladhi/) di Politeknik Elektronika Negeri Surabaya, penerus [Jalavahana](https://achadansori.com/projects/jalavahana/). Kapal yang pertama panjangnya 90 cm dan sudah diuji di laut dekat Gili Ketapang ([paper](paper/jaladhi-ieee-paper.pdf)). Versi ini lebih besar dan juga menghindari kapal yang bergerak, tetapi **belum pernah dibuat. Semua hasil di sini berasal dari simulasi.**
+The project rebuilds [Jaladhi](https://achadansori.com/projects/jaladhi/), a final-year project at Politeknik Elektronika Negeri Surabaya and the successor of [Jalavahana](https://achadansori.com/projects/jalavahana/). The first vessel was 90 cm long and was tested at sea near Gili Ketapang ([paper](paper/jaladhi-ieee-paper.pdf)). This version is larger and also keeps clear of moving vessels, but **it has never been built. All results here come from simulation.**
 
-**In English:** Jaladhi is an autonomous survey catamaran that keeps clear of other vessels by the COLREG rules, using five cameras (YOLOv8n) and a 2D LiDAR. This repository holds the FreeCAD model, the ROS 2 Jazzy nodes, the Gazebo Harmonic simulation and the test results. This version has only been simulated, not built. The documentation is in Indonesian, the code comments are in English.
+## The vessel
 
-## Kapalnya
+![Jaladhi in FreeCAD](cad/png/jaladhi.png)
 
-![Model Jaladhi di FreeCAD](cad/png/jaladhi.png)
-
-| | |
+| Part | Specification |
 |---|---|
-| Lambung | katamaran 180 × 93 cm, 40 kg |
-| Penggerak | 4 thruster T200 bersudut 45°, kecepatan sampai 2,2 m/s |
-| Penginderaan | 5 kamera C920 melingkar, LiDAR RPLIDAR A2M12, GPS RTK HERE3 |
-| Pengendali | Jetson Nano, Pixhawk 2.4.8, ATmega2560 |
-| Alat survei | echosounder Ping2, sensor kecepatan dan arah angin |
+| Hull | catamaran, 180 × 93 cm, 40 kg |
+| Propulsion | 4 T200 thrusters at 45°, up to 2.2 m/s |
+| Sensing | 5 C920 cameras all around, RPLIDAR A2M12, HERE3 RTK GPS |
+| Control | Jetson Nano, Pixhawk 2.4.8, ATmega2560 |
+| Survey sensors | Ping2 echosounder, wind speed and wind direction |
 
-Angka dari datasheet, pengkabelan, dan sumbernya ada di [docs/perangkat.md](docs/perangkat.md).
+The datasheet values, the wiring and the sources are in [docs/hardware.md](docs/hardware.md).
 
-## Menjalankan simulasi
+## Running the simulation
 
-Yang diperlukan adalah Ubuntu 24.04 dengan [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html). Paket lainnya, termasuk Gazebo Harmonic:
+You need Ubuntu 24.04 with [ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html). Install the other packages, including Gazebo Harmonic:
 
 ```bash
 sudo apt install build-essential git ffmpeg libeigen3-dev python3-colcon-common-extensions python3-flask python3-matplotlib python3-opencv python3-pil python3-pytest python3-scipy ros-jazzy-joy ros-jazzy-ros-base ros-jazzy-ros-gz
 ```
 
-Unduh repositorinya (sekitar 110 MB) dan bangun:
+Download the repository (about 100 MB without the older versions) and build it:
 
 ```bash
-git clone https://github.com/achadansori/jaladhi.git
+git clone --depth 1 https://github.com/achadansori/jaladhi.git
 cd jaladhi/ros2_ws
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
 ```
 
-Lalu jalankan salah satu skenario:
+Then start one of the scenarios:
 
 ```bash
 source install/setup.bash
-ros2 launch jaladhi_gazebo simulasi.launch.py skenario:=silang_kanan
+ros2 launch jaladhi_gazebo simulation.launch.py scenario:=crossing_right
 ```
 
-Buka http://localhost:8080 dan tekan **Muat rute skenario**, **Kirim waypoint**, **Nyalakan motor**, lalu **Otomatis**. Untuk mengemudi sendiri, pilih **Manual** dan pakai tombol panah.
+Open http://localhost:8080 and press **Load scenario route**, **Send waypoints**, **Arm motors** and **Auto**. To steer by hand, choose **Manual** and use the arrow keys.
 
-![Panel web](docs/gambar/panel_web.jpg)
+![Web panel](docs/images/web_panel.jpg)
 
-*Panel web saat Jaladhi memberi jalan kepada perahu dari kanan. Garis oranye adalah rencana jalannya.*
+*The web panel while Jaladhi gives way to a boat from the right. The orange line in front of Jaladhi is its planned path.*
 
-| Skenario | Isi |
+| Scenario | What happens |
 |---|---|
-| `berhadapan` | Aturan 14, perahu datang dari depan |
-| `silang_kanan` | Aturan 15, perahu memotong dari kanan |
-| `silang_kiri_patuh` | Aturan 17, perahu dari kiri memberi jalan |
-| `silang_kiri_bandel` | Aturan 17b, perahu dari kiri tidak memberi jalan |
-| `menyusul` | Aturan 13, menyusul jukung yang pelan |
-| `disusul` | Aturan 13 dan 17, disusul kapal tunda |
-| `survei` | survei bolak-balik dekat anjungan dengan lalu lintas ramai |
-| `paper` | lintasan Tabel IV di paper, diperbesar 4 kali: pelampung dan perahu diam |
+| `head_on` | Rule 14, a boat comes from ahead |
+| `crossing_right` | Rule 15, a boat crosses from the right |
+| `crossing_left_yields` | Rule 17, a boat from the left gives way |
+| `crossing_left_stubborn` | Rule 17b, a boat from the left does not give way |
+| `overtaking` | Rule 13, Jaladhi overtakes a slow jukung (outrigger canoe) |
+| `overtaken` | Rules 13 and 17, a tug overtakes Jaladhi |
+| `survey` | survey lines near a platform in busy traffic |
+| `paper` | the track from Table IV of the paper, four times larger, with a buoy and a boat at rest |
 
-Pilihan lain: `laut:=jawa` mengganti keadaan laut, `hindar:=false` mematikan penghindaran, dan `gui:=false` menjalankan simulasi tanpa jendela Gazebo. Daftar lengkapnya muncul dengan `ros2 launch jaladhi_gazebo simulasi.launch.py --show-args`.
+Some options: `sea:=java` changes the sea state, `avoid:=false` switches the avoidance off, and `gui:=false` runs without the Gazebo window. To list them all, run `ros2 launch jaladhi_gazebo simulation.launch.py --show-args`.
 
-Di laptop dengan Ryzen 7 7730U dan tanpa GPU terpisah, simulasi tanpa jendela Gazebo berjalan 0,6 sampai 0,9 kali waktu nyata.
+On a laptop with a Ryzen 7 7730U and no separate GPU, the simulation runs at 0.6 to 0.9 times real time without the Gazebo window.
 
-## Hasil
+## Results
 
-| Uji | Hasil |
+| Test | Result |
 |---|---|
-| 8 skenario di Gazebo dengan program lengkap | semua selesai tanpa pelanggaran aturan, jarak terdekat ke kapal yang bergerak 13,3 m |
-| 400 pertemuan acak yang diarahkan bertabrakan | 0 tabrakan; dengan penghindaran dimatikan 337 |
-| 200 pertemuan dengan kapal yang berbelok di tengah jalan | 1 tabrakan |
-| 120 survei penuh dengan 2 sampai 4 kapal lewat | 0 tabrakan, semua selesai |
-| YOLOv8n pada 72 gambar simulasi yang tidak ikut dilatih | mAP50 0,886 |
+| 8 scenarios in Gazebo with the complete software | all finished, no rule broken, closest moving vessel 13.3 m away |
+| 400 random encounters on collision course | 0 collisions; 337 with the avoidance switched off |
+| 200 encounters with vessels that turn on the way | 1 collision |
+| 120 full surveys with 2 to 4 passing vessels | 0 collisions, all finished |
+| YOLOv8n on 72 simulated pictures kept out of the training | mAP50 0.886 |
 
-Rincian dan grafiknya ada di [docs/hasil-uji.md](docs/hasil-uji.md). Cara kerja tiap bagian dijelaskan di [docs/metode.md](docs/metode.md).
+The details and charts are in [docs/test-results.md](docs/test-results.md). [docs/methods.md](docs/methods.md) explains how each part works.
 
-Video skenario: [survei](docs/film/survei.mp4), [memotong dari kanan](docs/film/silang_kanan.mp4), [dari kiri tidak memberi jalan](docs/film/silang_kiri_bandel.mp4), [berhadapan](docs/film/berhadapan.mp4). Ada juga [video pengenalan 45 detik](video/jaladhi_story.mp4).
+Videos: [survey](docs/videos/survey.mp4), [crossing from the right](docs/videos/crossing_right.mp4), [a boat from the left that does not give way](docs/videos/crossing_left_stubborn.mp4), [head-on](docs/videos/head_on.mp4), and a [45-second introduction](video/jaladhi_story.mp4). GitHub does not play them in the page; use **View raw** to download them.
 
-## Isi repositori
+## What is where
 
-| Folder | Isi |
+| Folder | Contents |
 |---|---|
-| [cad/](cad) | model FreeCAD Jaladhi dan kapal halangan, dibuat dengan skrip Python |
-| [analysis/](analysis) | studi desain: stabilitas, hambatan, gerak di ombak, kekuatan rangka |
-| [ros2_ws/](ros2_ws) | paket ROS 2: `jaladhi_control` (program kapal), `jaladhi_gazebo` (simulasi), `jaladhi_msgs` |
-| [arduino/](arduino) | program ATmega2560 untuk sensor angin dan kedalaman |
-| [vision/](vision) | dataset, notebook Google Colab, dan model YOLOv8n |
-| [uji/](uji) | skenario Gazebo, pertemuan acak, kalibrasi kamera, dan hasilnya |
-| [video/](video) | video pengenalan dan daftar sumber datanya |
-| [docs/](docs) | [metode](docs/metode.md), [perangkat](docs/perangkat.md), [hasil uji](docs/hasil-uji.md), [cara membuat ulang](docs/membuat-ulang.md) |
-| [paper/](paper) | paper tentang kapal yang pertama |
+| [cad/](cad) | FreeCAD models of Jaladhi and the obstacles, made with Python scripts |
+| [analysis/](analysis) | design study: stability, resistance, motion in waves, frame strength |
+| [ros2_ws/](ros2_ws) | ROS 2 packages: `jaladhi_control` (the vessel's software), `jaladhi_gazebo` (simulation), `jaladhi_msgs` |
+| [arduino/](arduino) | ATmega2560 program for the wind and depth sensors |
+| [vision/](vision) | dataset, Google Colab notebook and the YOLOv8n model |
+| [evaluation/](evaluation) | Gazebo scenarios, random encounters, camera calibration and their results |
+| [video/](video) | introduction video and the sources of its data |
+| [docs/](docs) | [methods](docs/methods.md), [hardware](docs/hardware.md), [test results](docs/test-results.md), [rebuilding from scratch](docs/rebuilding.md) |
+| [paper/](paper) | paper about the first vessel |
 
-## Batasan
+## Limitations
 
-- **Belum pernah di laut.** Sebelum dipakai di kapal asli, model YOLO harus dilatih lagi dengan foto asli.
-- **Kapal yang berbelok dari dekat ke arah Jaladhi** tidak selalu bisa dihindari.
-- **Hanya siang hari dan cuaca terang.** Lampu navigasi, kabut (Aturan 19), kapal yang sedang menangkap ikan, dan kapal layar (Aturan 18) belum ditangani.
-- **Pixhawk di simulasi adalah tiruan**, bukan ArduPilot. Kapal asli memerlukan MAVROS dan adaptor kecil.
-- **Panel web tidak memakai kata sandi.** Bawaannya hanya bisa dibuka dari komputer yang sama.
+- **Never tested at sea.** The YOLO model has to be trained again with real photos before it goes on a real vessel.
+- **Vessels that turn towards Jaladhi at close range** cannot always be avoided.
+- **Only daylight and clear weather.** Navigation lights, fog (Rule 19), vessels engaged in fishing and sailing vessels (Rule 18) are not handled yet.
+- **The Pixhawk in the simulation is a stand-in**, not ArduPilot. A real vessel needs MAVROS and a small adapter.
+- **The web panel has no password.** By default only the computer it runs on can open it.
 
-Daftar lengkapnya ada di [docs/hasil-uji.md](docs/hasil-uji.md#batasan).
+The full list is in [docs/test-results.md](docs/test-results.md#limitations).
 
-## Ikut mengembangkan
+## Contributing
 
-Bantuan yang paling diperlukan: foto perahu Indonesia di laut untuk melatih ulang YOLO, dan adaptor MAVROS supaya programnya bisa dicoba dengan ArduPilot. Cara menguji perubahan dan daftar pekerjaan lain ada di [CONTRIBUTING.md](CONTRIBUTING.md).
+Two things would help most: photos of Indonesian boats at sea for training YOLO again, and a MAVROS adapter so that the software can be tried with ArduPilot. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to test a change and lists more to do.
 
-## Mengutip
+## Citing
 
-Bila memakai proyek ini dalam tulisan ilmiah, sebutkan papernya:
+If you use this project in scientific work, please cite the paper:
 
-> M. A. Ansori, A. Irwansyah, N. Tamami, dan A. Darmawan, "Unmanned Autonomous Surface Vehicle with LiDAR and Vision Based Collision Avoidance for Offshore Renewable Energy Exploration", Politeknik Elektronika Negeri Surabaya.
+> M. A. Ansori, A. Irwansyah, N. Tamami, and A. Darmawan, "Unmanned Autonomous Surface Vehicle with LiDAR and Vision Based Collision Avoidance for Offshore Renewable Energy Exploration", Politeknik Elektronika Negeri Surabaya.
 
-## Lisensi dan sumber data
+## Licence and data sources
 
-Kode, model 3D, dan dokumen di repositori ini berlisensi [MIT](LICENSE), kecuali yang berikut:
+The code, the 3D models and the documents in this repository are under the [MIT licence](LICENSE), except for these:
 
-- **Model deteksi** (`.pt` dan `.onnx`) dilatih dengan [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) dan mengikuti lisensinya, AGPL-3.0. Perhatikan ini bila proyeknya akan dijual atau kodenya ditutup.
-- **Paper**: hak ciptanya pada para penulis.
-- **Ombak dan angin di simulasi** (`analysis/data`): [Open-Meteo](https://open-meteo.com/), CC BY 4.0.
-- **Angin di video** (`video/data/gwa.json`): [Global Wind Atlas 4](https://globalwindatlas.info/), CC BY 4.0. Kreditnya ada di [video/README.md](video/README.md#kredit).
-- **Garis pantai di peta panel** (`pesisir.json`): © kontributor [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL.
-- **Kedalaman laut** (`video/data/gebco_*.npz`): GEBCO Compilation Group (2020), GEBCO 2020 Grid.
+- **Detection model** (`.pt` and `.onnx`): trained with [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), so its licence applies, AGPL-3.0. Keep this in mind if you want to sell the project or close its code.
+- **Paper**: copyright of its authors.
+- **Waves and wind in the simulation** (`analysis/data`): [Open-Meteo](https://open-meteo.com/), CC BY 4.0.
+- **Wind in the video** (`video/data/gwa.json`): [Global Wind Atlas 4](https://globalwindatlas.info/), CC BY 4.0. The credits are in [video/README.md](video/README.md#credits).
+- **Coastline on the map of the web panel** (`coast.json`): © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
+- **Water depth** (`video/data/gebco_*.npz`): GEBCO Compilation Group (2020), GEBCO 2020 Grid.
 
-Metode penghindarannya mengikuti [Johansen, Cristofaro, dan Perez (2016)](https://torarnj.folk.ntnu.no/colregs_cams.pdf). Ukuran perahu halangan diambil dari [tugas akhir ITS tentang perahu Gili Ketapang](https://repository.its.ac.id/81199/1/04411640000010-Undergraduate_Thesis.pdf).
+The avoidance method follows [Johansen, Cristofaro and Perez (2016)](https://torarnj.folk.ntnu.no/colregs_cams.pdf). The size of the fishing boat comes from an [ITS thesis about the boats of Gili Ketapang](https://repository.its.ac.id/81199/1/04411640000010-Undergraduate_Thesis.pdf).

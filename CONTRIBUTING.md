@@ -1,17 +1,17 @@
-# Ikut mengembangkan
+# Contributing
 
-Pertanyaan, laporan kesalahan, dan usulan silakan ditulis di Issues. Untuk perubahan kecil langsung kirim pull request. Untuk perubahan besar, buka issue dulu supaya arahnya bisa dibahas.
+Questions, bug reports and ideas are welcome in the Issues. Small changes can go straight into a pull request. For a large change, please open an issue first so that we can discuss the direction.
 
-## Yang paling diperlukan
+## What would help most
 
-- **Foto laut asli.** Model YOLO baru dilatih dengan gambar Gazebo. Yang dicari: perahu, jukung, kapal tunda, dan pelampung di perairan Indonesia, difoto dari ketinggian sekitar 1 m di atas air, dengan izin untuk dipublikasikan.
-- **Adaptor MAVROS.** `mavros_node` di sini tiruan. Kapal asli memerlukan penerjemah antara pesan di `jaladhi_msgs` dan `mavros_msgs`, lalu uji dengan ArduPilot SITL. Lihat [docs/metode.md](docs/metode.md#pixhawk).
-- **Aturan 18 dan 19.** Kapal yang sedang menangkap ikan, kapal layar, malam hari, dan kabut belum ditangani.
-- **Program Arduino di perangkat asli.** Baru diuji dengan tiruan sensor di komputer.
+- **Real photos of the sea.** The YOLO model has only seen pictures from Gazebo. Wanted: boats, jukungs, tugs and buoys in Indonesian waters, taken from about 1 m above the water, with permission to publish them.
+- **A MAVROS adapter.** The `mavros_node` here is a stand-in. A real vessel needs a translation between the messages in `jaladhi_msgs` and `mavros_msgs`, followed by a test with ArduPilot SITL. See [docs/methods.md](docs/methods.md#pixhawk).
+- **Rules 18 and 19.** Vessels engaged in fishing, sailing vessels, night and fog are not handled yet.
+- **The Arduino program on real hardware.** So far it has only been tested with simulated sensors on a computer.
 
-## Menguji perubahan
+## Testing a change
 
-Jalankan uji satuan setelah tiap perubahan:
+Run the unit tests after every change:
 
 ```bash
 source /opt/ros/jazzy/setup.bash
@@ -19,19 +19,19 @@ source ros2_ws/install/setup.bash
 python3 -m pytest -q ros2_ws/src/jaladhi_control analysis
 ```
 
-Bila perubahannya menyangkut penghindaran, pelacak, atau fisika kapal, bandingkan juga pertemuan acaknya. Undiannya tetap, jadi hasil sebelum dan sesudah bisa dibandingkan kasus demi kasus:
+If the change affects the avoidance, the tracker or the physics of the vessel, compare the random encounters as well. The seeds are fixed, so you can compare the results before and after case by case:
 
 ```bash
-python3 uji/monte_carlo.py --n 100 --mulai 4000 --nama coba
+python3 evaluation/monte_carlo.py --n 100 --start 4000 --name check
 ```
 
-Perintah itu menulis `uji/hasil/coba.json`, yang bisa dibandingkan dengan 100 kasus pertama di `uji/hasil/acak.json`. Tulis hasilnya di pull request: jumlah tabrakan, jarak aman, dan pelanggaran aturan.
+This writes `evaluation/results/check.json`, which you can compare with the first 100 cases in `evaluation/results/random.json`. Put the results in the pull request: collisions, safe distances and broken rules.
 
-Terakhir, jalankan satu skenario di Gazebo, misalnya `python3 uji/jalankan_skenario.py silang_kanan`.
+Finally, run one scenario in Gazebo, for example `python3 evaluation/run_scenario.py crossing_right`.
 
-## Gaya kode
+## Code style
 
-- Komentar dan nama di dalam kode berbahasa Inggris, dokumen dan panel web berbahasa Indonesia.
-- Baris Python paling panjang 99 huruf, tanpa peringatan dari `flake8`.
-- Angka dari datasheet diberi sumber di [docs/perangkat.md](docs/perangkat.md). Angka perkiraan ditandai (k).
-- Bentuk 3D di `ros2_ws/src/jaladhi_gazebo/models` dibuat oleh `cad/export_gazebo.py`. Ubah model CAD-nya, bukan berkas `.obj`-nya.
+- Everything in the repository is in English: code, comments, documents and the web panel.
+- Python lines have at most 99 characters, and `flake8` gives no warnings.
+- Datasheet values have a source in [docs/hardware.md](docs/hardware.md). Estimates are marked (k).
+- `cad/export_gazebo.py` makes the 3D shapes in `ros2_ws/src/jaladhi_gazebo/models`. Change the CAD model, not the `.obj` files.
