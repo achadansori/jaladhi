@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Bila memakai proyek ini dalam tulisan ilmiah, sebutkan papernya.
+title: Jaladhi
+type: software
+authors:
+  - given-names: Muhammad Achad
+    family-names: Ansori
+repository-code: https://github.com/achadansori/jaladhi
+license: MIT
+preferred-citation:
+  type: generic
+  title: >-
+    Unmanned Autonomous Surface Vehicle with LiDAR and Vision Based Collision Avoidance for
+    Offshore Renewable Energy Exploration
+  authors:
+    - given-names: Muhammad Achad
+      family-names: Ansori
+    - given-names: Arif
+      family-names: Irwansyah
+    - given-names: Ni'am
+      family-names: Tamami
+    - given-names: Adytia
+      family-names: Darmawan
+  institution:
+    name: Politeknik Elektronika Negeri Surabaya
+  url: https://github.com/achadansori/jaladhi/blob/main/paper/jaladhi-ieee-paper.pdf
